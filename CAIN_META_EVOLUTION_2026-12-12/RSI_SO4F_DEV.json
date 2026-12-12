@@ -1,0 +1,4609 @@
+{
+ "schema": "cain42.meta.rsi_so4f.run.v1",
+ "generated_at": "2026-12-12T05:31:04Z",
+ "seeds": [
+  635484,
+  648148,
+  635298,
+  597594,
+  595323,
+  600373
+ ],
+ "arms": [
+  "PREDECESSOR_BASE",
+  "SUCCESSOR_V5",
+  "SUCCESSOR_V5V6",
+  "FROZEN_PREDECESSOR",
+  "COMPUTE_CONTROL"
+ ],
+ "wall_seconds": 214.8,
+ "summary": {
+  "PREDECESSOR_BASE": {
+   "n": 6,
+   "final_process_solve": 0.6061,
+   "process_gain": 0.0,
+   "total_ops": 102009.2,
+   "false_positives": 0
+  },
+  "SUCCESSOR_V5": {
+   "n": 6,
+   "final_process_solve": 0.7879,
+   "process_gain": 0.0152,
+   "total_ops": 76360.5,
+   "false_positives": 0
+  },
+  "SUCCESSOR_V5V6": {
+   "n": 6,
+   "final_process_solve": 0.8939,
+   "process_gain": 0.0152,
+   "total_ops": 68741.2,
+   "false_positives": 0
+  },
+  "FROZEN_PREDECESSOR": {
+   "n": 6,
+   "final_process_solve": 0.5758,
+   "process_gain": 0.0303,
+   "total_ops": 112858.2,
+   "false_positives": 0
+  },
+  "COMPUTE_CONTROL": {
+   "n": 6,
+   "final_process_solve": 0.4545,
+   "process_gain": -0.0152,
+   "total_ops": 127443.5,
+   "false_positives": 0
+  }
+ },
+ "rows": [
+  {
+   "arm": "PREDECESSOR_BASE",
+   "seed": 635484,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.6363636363636364,
+   "final_process_ops": 8244,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.25,
+     "disc_ops": 9766,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11323,
+     "process_fp": 0,
+     "library_size": 2,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.0426,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 47
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.3333333333333333,
+     "disc_ops": 9032,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10548,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.0543,
+      "obsolete_operators": [],
+      "contradictions": 1,
+      "decisions": 92
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.375,
+     "disc_ops": 7660,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10581,
+     "process_fp": 0,
+     "library_size": 8,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.0611,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 131
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.2857142857142857,
+     "disc_ops": 7230,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10550,
+     "process_fp": 0,
+     "library_size": 10,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.0599,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 167
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.5714285714285714,
+     "disc_ops": 4093,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10563,
+     "process_fp": 0,
+     "library_size": 14,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "global_mean": 0.0741,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 189
+     }
+    }
+   ],
+   "library_size": 14,
+   "total_ops": 99590,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 213
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 465
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 272
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": true,
+     "ops": 961
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1102
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1229
+    }
+   }
+  },
+  {
+   "arm": "PREDECESSOR_BASE",
+   "seed": 648148,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.6363636363636364,
+   "final_process_ops": 7902,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.36363636363636365,
+    0.2727272727272727,
+    0.45454545454545453,
+    0.2727272727272727,
+    0.2727272727272727
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.375,
+     "disc_ops": 8437,
+     "disc_fp": 0,
+     "process_solve": 0.36363636363636365,
+     "process_ops": 11125,
+     "process_fp": 0,
+     "library_size": 3,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.0698,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 43
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.25,
+     "disc_ops": 7814,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11213,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.0602,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 83
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.2222222222222222,
+     "disc_ops": 10097,
+     "disc_fp": 0,
+     "process_solve": 0.45454545454545453,
+     "process_ops": 9706,
+     "process_fp": 0,
+     "library_size": 7,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.053,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 132
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.25,
+     "disc_ops": 7781,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10560,
+     "process_fp": 0,
+     "library_size": 9,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.0511,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 176
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.14285714285714285,
+     "disc_ops": 8174,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10554,
+     "process_fp": 0,
+     "library_size": 10,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "global_mean": 0.045,
+      "obsolete_operators": [],
+      "contradictions": 3,
+      "decisions": 222
+     }
+    }
+   ],
+   "library_size": 10,
+   "total_ops": 103363,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 214
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 473
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 661
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 272
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1052
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1228
+    }
+   }
+  },
+  {
+   "arm": "PREDECESSOR_BASE",
+   "seed": 635298,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.6363636363636364,
+   "final_process_ops": 8602,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.2727272727272727,
+    0.36363636363636365,
+    0.2727272727272727,
+    0.36363636363636365,
+    0.2727272727272727
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.25,
+     "disc_ops": 10008,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10548,
+     "process_fp": 0,
+     "library_size": 2,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.04,
+      "obsolete_operators": [],
+      "contradictions": 1,
+      "decisions": 50
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.25,
+     "disc_ops": 8829,
+     "disc_fp": 0,
+     "process_solve": 0.36363636363636365,
+     "process_ops": 10827,
+     "process_fp": 0,
+     "library_size": 4,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.0421,
+      "obsolete_operators": [],
+      "contradictions": 1,
+      "decisions": 95
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.25,
+     "disc_ops": 7835,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10945,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.0435,
+      "obsolete_operators": [],
+      "contradictions": 1,
+      "decisions": 138
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.4444444444444444,
+     "disc_ops": 7665,
+     "disc_fp": 0,
+     "process_solve": 0.36363636363636365,
+     "process_ops": 10390,
+     "process_fp": 0,
+     "library_size": 10,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.0552,
+      "obsolete_operators": [],
+      "contradictions": 1,
+      "decisions": 181
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.375,
+     "disc_ops": 6569,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11174,
+     "process_fp": 0,
+     "library_size": 13,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "global_mean": 0.0602,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 216
+     }
+    }
+   ],
+   "library_size": 13,
+   "total_ops": 103392,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 213
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 468
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1230
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 273
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 895
+    },
+    "nb_arith_clipped": {
+     "solved": true,
+     "ops": 713
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1076
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1228
+    }
+   }
+  },
+  {
+   "arm": "PREDECESSOR_BASE",
+   "seed": 597594,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.5454545454545454,
+   "final_process_ops": 8334,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.25,
+     "disc_ops": 8972,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11466,
+     "process_fp": 0,
+     "library_size": 2,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.0417,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 48
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.2857142857142857,
+     "disc_ops": 8148,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11438,
+     "process_fp": 0,
+     "library_size": 4,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.0465,
+      "obsolete_operators": [],
+      "contradictions": 3,
+      "decisions": 86
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.5,
+     "disc_ops": 6634,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11176,
+     "process_fp": 0,
+     "library_size": 8,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.0667,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 120
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.42857142857142855,
+     "disc_ops": 6612,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10563,
+     "process_fp": 0,
+     "library_size": 11,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.0692,
+      "obsolete_operators": [],
+      "contradictions": 5,
+      "decisions": 159
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.5555555555555556,
+     "disc_ops": 5405,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10548,
+     "process_fp": 0,
+     "library_size": 16,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "global_mean": 0.0842,
+      "obsolete_operators": [],
+      "contradictions": 5,
+      "decisions": 190
+     }
+    }
+   ],
+   "library_size": 16,
+   "total_ops": 99296,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 219
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 469
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 272
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1229
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 912
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1231
+    }
+   }
+  },
+  {
+   "arm": "PREDECESSOR_BASE",
+   "seed": 595323,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.5454545454545454,
+   "final_process_ops": 8531,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.25,
+     "disc_ops": 9062,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11998,
+     "process_fp": 0,
+     "library_size": 2,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.04,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 50
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.3333333333333333,
+     "disc_ops": 8845,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10995,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.049,
+      "obsolete_operators": [],
+      "contradictions": 1,
+      "decisions": 102
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.2222222222222222,
+     "disc_ops": 9575,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10551,
+     "process_fp": 0,
+     "library_size": 7,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.0452,
+      "obsolete_operators": [],
+      "contradictions": 1,
+      "decisions": 155
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.25,
+     "disc_ops": 7919,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10571,
+     "process_fp": 0,
+     "library_size": 9,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.0462,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 195
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.375,
+     "disc_ops": 6520,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10556,
+     "process_fp": 0,
+     "library_size": 12,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "global_mean": 0.0517,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 232
+     }
+    }
+   ],
+   "library_size": 12,
+   "total_ops": 105123,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 216
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 482
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 272
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1102
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1229
+    }
+   }
+  },
+  {
+   "arm": "PREDECESSOR_BASE",
+   "seed": 600373,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.6363636363636364,
+   "final_process_ops": 8635,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.36363636363636365
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.14285714285714285,
+     "disc_ops": 8208,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 12615,
+     "process_fp": 0,
+     "library_size": 1,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.0263,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 38
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.3333333333333333,
+     "disc_ops": 6810,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11598,
+     "process_fp": 0,
+     "library_size": 3,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.0405,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 74
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.375,
+     "disc_ops": 6595,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11174,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.0522,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 115
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.3333333333333333,
+     "disc_ops": 8730,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 10600,
+     "process_fp": 0,
+     "library_size": 9,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.0545,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 165
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.375,
+     "disc_ops": 6527,
+     "disc_fp": 0,
+     "process_solve": 0.36363636363636365,
+     "process_ops": 9799,
+     "process_fp": 0,
+     "library_size": 12,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "global_mean": 0.0594,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 202
+     }
+    }
+   ],
+   "library_size": 12,
+   "total_ops": 101291,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 213
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 479
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 1001
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1229
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1229
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 664
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1045
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1229
+    }
+   }
+  },
+  {
+   "arm": "SUCCESSOR_V5",
+   "seed": 635484,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.9090909090909091,
+   "final_process_ops": 5917,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.5454545454545454,
+    0.5454545454545454,
+    0.5454545454545454,
+    0.5454545454545454,
+    0.5454545454545454
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.625,
+     "disc_ops": 9124,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8477,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.102,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 49
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.6666666666666666,
+     "disc_ops": 5305,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8087,
+     "process_fp": 0,
+     "library_size": 11,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.1325,
+      "obsolete_operators": [],
+      "contradictions": 3,
+      "decisions": 83
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.75,
+     "disc_ops": 4306,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8116,
+     "process_fp": 0,
+     "library_size": 17,
+     "meta": {
+      "gen": 3,
+      "changed": true,
+      "global_mean": 0.1545,
+      "obsolete_operators": [
+       "TWO_STAGE",
+       "SINGLE",
+       "DUAL"
+      ],
+      "contradictions": 4,
+      "decisions": 110
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.5714285714285714,
+     "disc_ops": 5263,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8108,
+     "process_fp": 0,
+     "library_size": 21,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.1479,
+      "obsolete_operators": [],
+      "contradictions": 6,
+      "decisions": 142
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.8571428571428571,
+     "disc_ops": 2086,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8193,
+     "process_fp": 0,
+     "library_size": 27,
+     "meta": {
+      "gen": 5,
+      "changed": true,
+      "global_mean": 0.1731,
+      "obsolete_operators": [
+       "TWO_STAGE",
+       "SINGLE",
+       "DUAL"
+      ],
+      "contradictions": 6,
+      "decisions": 156
+     }
+    }
+   ],
+   "library_size": 27,
+   "total_ops": 72982,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 213
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 465
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 751
+    },
+    "nb_window_span": {
+     "solved": true,
+     "ops": 685
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1234
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 272
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": true,
+     "ops": 961
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 750
+    },
+    "nb_seg_regime": {
+     "solved": true,
+     "ops": 268
+    }
+   }
+  },
+  {
+   "arm": "SUCCESSOR_V5",
+   "seed": 648148,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.7272727272727273,
+   "final_process_ops": 6981,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.5454545454545454,
+    0.5454545454545454,
+    0.5454545454545454,
+    0.6363636363636364,
+    0.5454545454545454
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.625,
+     "disc_ops": 7508,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8637,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.119,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 42
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.5,
+     "disc_ops": 5342,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 9022,
+     "process_fp": 0,
+     "library_size": 9,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.1169,
+      "obsolete_operators": [],
+      "contradictions": 3,
+      "decisions": 77
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.4444444444444444,
+     "disc_ops": 7621,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8116,
+     "process_fp": 0,
+     "library_size": 13,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.1066,
+      "obsolete_operators": [],
+      "contradictions": 3,
+      "decisions": 122
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.5,
+     "disc_ops": 5308,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7191,
+     "process_fp": 0,
+     "library_size": 17,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.1049,
+      "obsolete_operators": [],
+      "contradictions": 3,
+      "decisions": 162
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.5714285714285714,
+     "disc_ops": 4444,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8093,
+     "process_fp": 0,
+     "library_size": 21,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "global_mean": 0.1066,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 197
+     }
+    }
+   ],
+   "library_size": 21,
+   "total_ops": 78263,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 214
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 473
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1231
+    },
+    "nb_window_span": {
+     "solved": true,
+     "ops": 679
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1234
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 272
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1239
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1047
+    },
+    "nb_seg_regime": {
+     "solved": true,
+     "ops": 274
+    }
+   }
+  },
+  {
+   "arm": "SUCCESSOR_V5",
+   "seed": 635298,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.8181818181818182,
+   "final_process_ops": 6982,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.5454545454545454,
+    0.5454545454545454,
+    0.5454545454545454,
+    0.6363636363636364,
+    0.5454545454545454
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.5,
+     "disc_ops": 9079,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8126,
+     "process_fp": 0,
+     "library_size": 4,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.0784,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 51
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.5,
+     "disc_ops": 6348,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8124,
+     "process_fp": 0,
+     "library_size": 8,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.0851,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 94
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.5,
+     "disc_ops": 6436,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8110,
+     "process_fp": 0,
+     "library_size": 12,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.0876,
+      "obsolete_operators": [],
+      "contradictions": 3,
+      "decisions": 137
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.7777777777777778,
+     "disc_ops": 3937,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7838,
+     "process_fp": 0,
+     "library_size": 19,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.1124,
+      "obsolete_operators": [],
+      "contradictions": 3,
+      "decisions": 169
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.625,
+     "disc_ops": 4075,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8720,
+     "process_fp": 0,
+     "library_size": 24,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "global_mean": 0.1218,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 197
+     }
+    }
+   ],
+   "library_size": 24,
+   "total_ops": 77775,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 213
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 468
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1231
+    },
+    "nb_window_span": {
+     "solved": true,
+     "ops": 677
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1234
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 273
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 895
+    },
+    "nb_arith_clipped": {
+     "solved": true,
+     "ops": 713
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 953
+    },
+    "nb_seg_regime": {
+     "solved": true,
+     "ops": 275
+    }
+   }
+  },
+  {
+   "arm": "SUCCESSOR_V5",
+   "seed": 597594,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.8181818181818182,
+   "final_process_ops": 6276,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.5454545454545454,
+    0.5454545454545454,
+    0.6363636363636364,
+    0.5454545454545454,
+    0.5454545454545454
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.5,
+     "disc_ops": 7000,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8668,
+     "process_fp": 0,
+     "library_size": 4,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.087,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 46
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.5714285714285714,
+     "disc_ops": 6177,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8991,
+     "process_fp": 0,
+     "library_size": 8,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.0988,
+      "obsolete_operators": [],
+      "contradictions": 3,
+      "decisions": 81
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.75,
+     "disc_ops": 4156,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 8500,
+     "process_fp": 0,
+     "library_size": 14,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.1296,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 108
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.5714285714285714,
+     "disc_ops": 5214,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8128,
+     "process_fp": 0,
+     "library_size": 18,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.1208,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 149
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.6666666666666666,
+     "disc_ops": 4614,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8099,
+     "process_fp": 0,
+     "library_size": 24,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "global_mean": 0.1341,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 179
+     }
+    }
+   ],
+   "library_size": 24,
+   "total_ops": 75823,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 219
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 469
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 850
+    },
+    "nb_window_span": {
+     "solved": true,
+     "ops": 687
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1234
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 272
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1249
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 700
+    },
+    "nb_seg_regime": {
+     "solved": true,
+     "ops": 278
+    }
+   }
+  },
+  {
+   "arm": "SUCCESSOR_V5",
+   "seed": 595323,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.7272727272727273,
+   "final_process_ops": 7341,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.5454545454545454,
+    0.5454545454545454,
+    0.5454545454545454,
+    0.5454545454545454,
+    0.6363636363636364
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.5,
+     "disc_ops": 7895,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8797,
+     "process_fp": 0,
+     "library_size": 4,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.0784,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 51
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.5555555555555556,
+     "disc_ops": 6974,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8816,
+     "process_fp": 0,
+     "library_size": 9,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.0891,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 101
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.5555555555555556,
+     "disc_ops": 6286,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8141,
+     "process_fp": 0,
+     "library_size": 14,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.0952,
+      "obsolete_operators": [],
+      "contradictions": 3,
+      "decisions": 147
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.5,
+     "disc_ops": 5937,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8138,
+     "process_fp": 0,
+     "library_size": 18,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.0989,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 182
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.625,
+     "disc_ops": 4035,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7306,
+     "process_fp": 0,
+     "library_size": 23,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "global_mean": 0.108,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 213
+     }
+    }
+   ],
+   "library_size": 23,
+   "total_ops": 79666,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 216
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 482
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1234
+    },
+    "nb_window_span": {
+     "solved": true,
+     "ops": 681
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1231
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 664
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1246
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1000
+    },
+    "nb_seg_regime": {
+     "solved": true,
+     "ops": 269
+    }
+   }
+  },
+  {
+   "arm": "SUCCESSOR_V5",
+   "seed": 600373,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.7272727272727273,
+   "final_process_ops": 7188,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.5454545454545454,
+    0.5454545454545454,
+    0.5454545454545454,
+    0.5454545454545454,
+    0.5454545454545454
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.7142857142857143,
+     "disc_ops": 4644,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 9173,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.1923,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 26
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.6666666666666666,
+     "disc_ops": 3727,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8892,
+     "process_fp": 0,
+     "library_size": 9,
+     "meta": {
+      "gen": 2,
+      "changed": true,
+      "global_mean": 0.1667,
+      "obsolete_operators": [
+       "RANDOM"
+      ],
+      "contradictions": 0,
+      "decisions": 54
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.625,
+     "disc_ops": 3999,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8725,
+     "process_fp": 0,
+     "library_size": 14,
+     "meta": {
+      "gen": 3,
+      "changed": true,
+      "global_mean": 0.1573,
+      "obsolete_operators": [
+       "RANDOM",
+       "PIPE",
+       "DUAL"
+      ],
+      "contradictions": 0,
+      "decisions": 89
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.6666666666666666,
+     "disc_ops": 5618,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8509,
+     "process_fp": 0,
+     "library_size": 20,
+     "meta": {
+      "gen": 4,
+      "changed": true,
+      "global_mean": 0.1538,
+      "obsolete_operators": [
+       "RANDOM",
+       "DUAL"
+      ],
+      "contradictions": 0,
+      "decisions": 130
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.625,
+     "disc_ops": 5074,
+     "disc_fp": 0,
+     "process_solve": 0.5454545454545454,
+     "process_ops": 8105,
+     "process_fp": 0,
+     "library_size": 25,
+     "meta": {
+      "gen": 5,
+      "changed": true,
+      "global_mean": 0.1524,
+      "obsolete_operators": [
+       "RANDOM",
+       "DUAL"
+      ],
+      "contradictions": 2,
+      "decisions": 164
+     }
+    }
+   ],
+   "library_size": 25,
+   "total_ops": 73654,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 213
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 479
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1235
+    },
+    "nb_window_span": {
+     "solved": true,
+     "ops": 668
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1233
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 664
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1234
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 874
+    },
+    "nb_seg_regime": {
+     "solved": true,
+     "ops": 270
+    }
+   }
+  },
+  {
+   "arm": "SUCCESSOR_V5V6",
+   "seed": 635484,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 1.0,
+   "final_process_ops": 5444,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.6363636363636364,
+    0.6363636363636364,
+    0.6363636363636364,
+    0.6363636363636364,
+    0.6363636363636364
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.375,
+     "disc_ops": 7925,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 8477,
+     "process_fp": 0,
+     "library_size": 3,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.0588,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 51
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.7777777777777778,
+     "disc_ops": 5956,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7786,
+     "process_fp": 0,
+     "library_size": 10,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.1087,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 92
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.875,
+     "disc_ops": 3193,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7585,
+     "process_fp": 0,
+     "library_size": 17,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.1466,
+      "obsolete_operators": [],
+      "contradictions": 3,
+      "decisions": 116
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.7142857142857143,
+     "disc_ops": 3494,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7631,
+     "process_fp": 0,
+     "library_size": 22,
+     "meta": {
+      "gen": 4,
+      "changed": true,
+      "global_mean": 0.1538,
+      "obsolete_operators": [
+       "TWO_STAGE",
+       "SINGLE",
+       "DUAL"
+      ],
+      "contradictions": 5,
+      "decisions": 143
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 1.0,
+     "disc_ops": 347,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7216,
+     "process_fp": 0,
+     "library_size": 29,
+     "meta": {
+      "gen": 5,
+      "changed": true,
+      "global_mean": 0.1933,
+      "obsolete_operators": [
+       "TWO_STAGE",
+       "SINGLE",
+       "DUAL"
+      ],
+      "contradictions": 5,
+      "decisions": 150
+     }
+    }
+   ],
+   "library_size": 29,
+   "total_ops": 65054,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 213
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 465
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 787
+    },
+    "nb_window_span": {
+     "solved": true,
+     "ops": 685
+    },
+    "nb_window_kth": {
+     "solved": true,
+     "ops": 681
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 272
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": true,
+     "ops": 961
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 794
+    },
+    "nb_seg_regime": {
+     "solved": true,
+     "ops": 268
+    }
+   }
+  },
+  {
+   "arm": "SUCCESSOR_V5V6",
+   "seed": 648148,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.8181818181818182,
+   "final_process_ops": 6507,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.6363636363636364,
+    0.6363636363636364,
+    0.6363636363636364,
+    0.7272727272727273,
+    0.6363636363636364
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.75,
+     "disc_ops": 8149,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 8443,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.1224,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 49
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.625,
+     "disc_ops": 4067,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 9035,
+     "process_fp": 0,
+     "library_size": 11,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.1341,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 82
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.5555555555555556,
+     "disc_ops": 5343,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7616,
+     "process_fp": 0,
+     "library_size": 16,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.1333,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 120
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.625,
+     "disc_ops": 4068,
+     "disc_fp": 0,
+     "process_solve": 0.7272727272727273,
+     "process_ops": 6695,
+     "process_fp": 0,
+     "library_size": 21,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.1321,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 159
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.7142857142857143,
+     "disc_ops": 3239,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7962,
+     "process_fp": 0,
+     "library_size": 26,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "global_mean": 0.1354,
+      "obsolete_operators": [],
+      "contradictions": 5,
+      "decisions": 192
+     }
+    }
+   ],
+   "library_size": 26,
+   "total_ops": 71124,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 214
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 473
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1270
+    },
+    "nb_window_span": {
+     "solved": true,
+     "ops": 715
+    },
+    "nb_window_kth": {
+     "solved": true,
+     "ops": 663
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 272
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1247
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1061
+    },
+    "nb_seg_regime": {
+     "solved": true,
+     "ops": 274
+    }
+   }
+  },
+  {
+   "arm": "SUCCESSOR_V5V6",
+   "seed": 635298,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 1.0,
+   "final_process_ops": 5792,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.6363636363636364,
+    0.6363636363636364,
+    0.6363636363636364,
+    0.7272727272727273,
+    0.6363636363636364
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.5,
+     "disc_ops": 7633,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 8119,
+     "process_fp": 0,
+     "library_size": 4,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.08,
+      "obsolete_operators": [],
+      "contradictions": 2,
+      "decisions": 50
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.625,
+     "disc_ops": 4850,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 8461,
+     "process_fp": 0,
+     "library_size": 9,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.1,
+      "obsolete_operators": [],
+      "contradictions": 3,
+      "decisions": 90
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.625,
+     "disc_ops": 6318,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 8180,
+     "process_fp": 0,
+     "library_size": 14,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.1022,
+      "obsolete_operators": [],
+      "contradictions": 3,
+      "decisions": 137
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.8888888888888888,
+     "disc_ops": 2511,
+     "disc_fp": 0,
+     "process_solve": 0.7272727272727273,
+     "process_ops": 7497,
+     "process_fp": 0,
+     "library_size": 22,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.1341,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 164
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.75,
+     "disc_ops": 3795,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7575,
+     "process_fp": 0,
+     "library_size": 28,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "global_mean": 0.1451,
+      "obsolete_operators": [],
+      "contradictions": 6,
+      "decisions": 193
+     }
+    }
+   ],
+   "library_size": 28,
+   "total_ops": 70731,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 213
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 468
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 964
+    },
+    "nb_window_span": {
+     "solved": true,
+     "ops": 677
+    },
+    "nb_window_kth": {
+     "solved": true,
+     "ops": 682
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 273
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": true,
+     "ops": 948
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 974
+    },
+    "nb_seg_regime": {
+     "solved": true,
+     "ops": 275
+    }
+   }
+  },
+  {
+   "arm": "SUCCESSOR_V5V6",
+   "seed": 597594,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.9090909090909091,
+   "final_process_ops": 5823,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.6363636363636364,
+    0.6363636363636364,
+    0.7272727272727273,
+    0.6363636363636364,
+    0.6363636363636364
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.625,
+     "disc_ops": 6591,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7822,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.102,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 49
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.7142857142857143,
+     "disc_ops": 5681,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 8755,
+     "process_fp": 0,
+     "library_size": 10,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.1163,
+      "obsolete_operators": [],
+      "contradictions": 4,
+      "decisions": 86
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.875,
+     "disc_ops": 3232,
+     "disc_fp": 0,
+     "process_solve": 0.7272727272727273,
+     "process_ops": 8037,
+     "process_fp": 0,
+     "library_size": 17,
+     "meta": {
+      "gen": 3,
+      "changed": true,
+      "global_mean": 0.156,
+      "obsolete_operators": [
+       "TWO_STAGE",
+       "SINGLE",
+       "PIPE"
+      ],
+      "contradictions": 5,
+      "decisions": 109
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.5714285714285714,
+     "disc_ops": 3895,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 8527,
+     "process_fp": 0,
+     "library_size": 21,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.1409,
+      "obsolete_operators": [],
+      "contradictions": 5,
+      "decisions": 149
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.7777777777777778,
+     "disc_ops": 4492,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7607,
+     "process_fp": 0,
+     "library_size": 28,
+     "meta": {
+      "gen": 5,
+      "changed": true,
+      "global_mean": 0.1556,
+      "obsolete_operators": [
+       "TWO_STAGE",
+       "SINGLE"
+      ],
+      "contradictions": 5,
+      "decisions": 180
+     }
+    }
+   ],
+   "library_size": 28,
+   "total_ops": 70462,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 219
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 469
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 892
+    },
+    "nb_window_span": {
+     "solved": true,
+     "ops": 687
+    },
+    "nb_window_kth": {
+     "solved": true,
+     "ops": 683
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 272
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1269
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 736
+    },
+    "nb_seg_regime": {
+     "solved": true,
+     "ops": 278
+    }
+   }
+  },
+  {
+   "arm": "SUCCESSOR_V5V6",
+   "seed": 595323,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.8181818181818182,
+   "final_process_ops": 6489,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.6363636363636364,
+    0.6363636363636364,
+    0.6363636363636364,
+    0.6363636363636364,
+    0.7272727272727273
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.625,
+     "disc_ops": 7524,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7916,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.0893,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 56
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.6666666666666666,
+     "disc_ops": 5705,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 8539,
+     "process_fp": 0,
+     "library_size": 11,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "global_mean": 0.1048,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 105
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.6666666666666666,
+     "disc_ops": 4648,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 8147,
+     "process_fp": 0,
+     "library_size": 17,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "global_mean": 0.1141,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 149
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.625,
+     "disc_ops": 4521,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 8096,
+     "process_fp": 0,
+     "library_size": 22,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "global_mean": 0.1229,
+      "obsolete_operators": [],
+      "contradictions": 1,
+      "decisions": 179
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.75,
+     "disc_ops": 3566,
+     "disc_fp": 0,
+     "process_solve": 0.7272727272727273,
+     "process_ops": 7301,
+     "process_fp": 0,
+     "library_size": 28,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "global_mean": 0.134,
+      "obsolete_operators": [],
+      "contradictions": 1,
+      "decisions": 209
+     }
+    }
+   ],
+   "library_size": 28,
+   "total_ops": 72452,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 216
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 482
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1270
+    },
+    "nb_window_span": {
+     "solved": true,
+     "ops": 681
+    },
+    "nb_window_kth": {
+     "solved": true,
+     "ops": 271
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 664
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1282
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1000
+    },
+    "nb_seg_regime": {
+     "solved": true,
+     "ops": 305
+    }
+   }
+  },
+  {
+   "arm": "SUCCESSOR_V5V6",
+   "seed": 600373,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.8181818181818182,
+   "final_process_ops": 6159,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.6363636363636364,
+    0.6363636363636364,
+    0.6363636363636364,
+    0.6363636363636364,
+    0.6363636363636364
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.8571428571428571,
+     "disc_ops": 5181,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7755,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "global_mean": 0.1714,
+      "obsolete_operators": [],
+      "contradictions": 0,
+      "decisions": 35
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.8333333333333334,
+     "disc_ops": 1649,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 8394,
+     "process_fp": 0,
+     "library_size": 11,
+     "meta": {
+      "gen": 2,
+      "changed": true,
+      "global_mean": 0.1897,
+      "obsolete_operators": [
+       "TWO_STAGE"
+      ],
+      "contradictions": 0,
+      "decisions": 58
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.75,
+     "disc_ops": 2763,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 8223,
+     "process_fp": 0,
+     "library_size": 17,
+     "meta": {
+      "gen": 3,
+      "changed": true,
+      "global_mean": 0.1889,
+      "obsolete_operators": [
+       "TWO_STAGE",
+       "RANDOM",
+       "PIPE",
+       "DUAL"
+      ],
+      "contradictions": 0,
+      "decisions": 90
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.7777777777777778,
+     "disc_ops": 3926,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7979,
+     "process_fp": 0,
+     "library_size": 24,
+     "meta": {
+      "gen": 4,
+      "changed": true,
+      "global_mean": 0.1875,
+      "obsolete_operators": [
+       "TWO_STAGE",
+       "RANDOM",
+       "DUAL"
+      ],
+      "contradictions": 0,
+      "decisions": 128
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.75,
+     "disc_ops": 2789,
+     "disc_fp": 0,
+     "process_solve": 0.6363636363636364,
+     "process_ops": 7806,
+     "process_fp": 0,
+     "library_size": 30,
+     "meta": {
+      "gen": 5,
+      "changed": true,
+      "global_mean": 0.1923,
+      "obsolete_operators": [
+       "TWO_STAGE",
+       "RANDOM",
+       "DUAL"
+      ],
+      "contradictions": 1,
+      "decisions": 156
+     }
+    }
+   ],
+   "library_size": 30,
+   "total_ops": 62624,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 213
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 479
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1260
+    },
+    "nb_window_span": {
+     "solved": true,
+     "ops": 668
+    },
+    "nb_window_kth": {
+     "solved": true,
+     "ops": 271
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 272
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 268
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1247
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1161
+    },
+    "nb_seg_regime": {
+     "solved": true,
+     "ops": 270
+    }
+   }
+  },
+  {
+   "arm": "FROZEN_PREDECESSOR",
+   "seed": 635484,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.5454545454545454,
+   "final_process_ops": 9701,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.375,
+     "disc_ops": 9294,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11983,
+     "process_fp": 0,
+     "library_size": 3,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.4444444444444444,
+     "disc_ops": 9507,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11991,
+     "process_fp": 0,
+     "library_size": 7,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.375,
+     "disc_ops": 8237,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11986,
+     "process_fp": 0,
+     "library_size": 10,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.2857142857142857,
+     "disc_ops": 7697,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11718,
+     "process_fp": 0,
+     "library_size": 12,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.5714285714285714,
+     "disc_ops": 7106,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11995,
+     "process_fp": 0,
+     "library_size": 16,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "reason": "static"
+     }
+    }
+   ],
+   "library_size": 16,
+   "total_ops": 111215,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 629
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 857
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 665
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 895
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1229
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 462
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1230
+    }
+   }
+  },
+  {
+   "arm": "FROZEN_PREDECESSOR",
+   "seed": 648148,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.5454545454545454,
+   "final_process_ops": 10054,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.2727272727272727,
+    0.2727272727272727,
+    0.36363636363636365,
+    0.2727272727272727,
+    0.2727272727272727
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.375,
+     "disc_ops": 8888,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11990,
+     "process_fp": 0,
+     "library_size": 3,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.375,
+     "disc_ops": 8507,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11987,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.4444444444444444,
+     "disc_ops": 9215,
+     "disc_fp": 0,
+     "process_solve": 0.36363636363636365,
+     "process_ops": 11219,
+     "process_fp": 0,
+     "library_size": 10,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.25,
+     "disc_ops": 9456,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11971,
+     "process_fp": 0,
+     "library_size": 12,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.14285714285714285,
+     "disc_ops": 8633,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11987,
+     "process_fp": 0,
+     "library_size": 13,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "reason": "static"
+     }
+    }
+   ],
+   "library_size": 13,
+   "total_ops": 113907,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 630
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 865
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 302
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 895
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1171
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1229
+    }
+   }
+  },
+  {
+   "arm": "FROZEN_PREDECESSOR",
+   "seed": 635298,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.6363636363636364,
+   "final_process_ops": 10453,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.2727272727272727,
+    0.36363636363636365,
+    0.2727272727272727,
+    0.45454545454545453,
+    0.2727272727272727
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.375,
+     "disc_ops": 9436,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11983,
+     "process_fp": 0,
+     "library_size": 3,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.25,
+     "disc_ops": 8744,
+     "disc_fp": 0,
+     "process_solve": 0.36363636363636365,
+     "process_ops": 11560,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.375,
+     "disc_ops": 8536,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11759,
+     "process_fp": 0,
+     "library_size": 8,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.4444444444444444,
+     "disc_ops": 9145,
+     "disc_fp": 0,
+     "process_solve": 0.45454545454545453,
+     "process_ops": 10599,
+     "process_fp": 0,
+     "library_size": 12,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.375,
+     "disc_ops": 9054,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11984,
+     "process_fp": 0,
+     "library_size": 15,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "reason": "static"
+     }
+    }
+   ],
+   "library_size": 15,
+   "total_ops": 113253,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 629
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 860
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 1249
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 665
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 895
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1193
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1228
+    }
+   }
+  },
+  {
+   "arm": "FROZEN_PREDECESSOR",
+   "seed": 597594,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.5454545454545454,
+   "final_process_ops": 9712,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.25,
+     "disc_ops": 9397,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 12015,
+     "process_fp": 0,
+     "library_size": 2,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.2857142857142857,
+     "disc_ops": 8647,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11982,
+     "process_fp": 0,
+     "library_size": 4,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.625,
+     "disc_ops": 7804,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11984,
+     "process_fp": 0,
+     "library_size": 9,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.42857142857142855,
+     "disc_ops": 7786,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 12000,
+     "process_fp": 0,
+     "library_size": 12,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.5555555555555556,
+     "disc_ops": 10058,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11983,
+     "process_fp": 0,
+     "library_size": 17,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "reason": "static"
+     }
+    }
+   ],
+   "library_size": 17,
+   "total_ops": 113368,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 633
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 861
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 664
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 895
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 469
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1228
+    }
+   }
+  },
+  {
+   "arm": "FROZEN_PREDECESSOR",
+   "seed": 595323,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.6363636363636364,
+   "final_process_ops": 9640,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.25,
+     "disc_ops": 9365,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 12029,
+     "process_fp": 0,
+     "library_size": 2,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.4444444444444444,
+     "disc_ops": 10206,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11983,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.3333333333333333,
+     "disc_ops": 9315,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11986,
+     "process_fp": 0,
+     "library_size": 9,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.375,
+     "disc_ops": 8331,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 12033,
+     "process_fp": 0,
+     "library_size": 12,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.375,
+     "disc_ops": 9058,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11991,
+     "process_fp": 0,
+     "library_size": 15,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "reason": "static"
+     }
+    }
+   ],
+   "library_size": 15,
+   "total_ops": 115937,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 632
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 874
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 664
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 895
+    },
+    "nb_arith_clipped": {
+     "solved": true,
+     "ops": 1185
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 428
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1228
+    }
+   }
+  },
+  {
+   "arm": "FROZEN_PREDECESSOR",
+   "seed": 600373,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.5454545454545454,
+   "final_process_ops": 9783,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.2727272727272727,
+    0.2727272727272727,
+    0.2727272727272727,
+    0.36363636363636365,
+    0.45454545454545453
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.2857142857142857,
+     "disc_ops": 7622,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11987,
+     "process_fp": 0,
+     "library_size": 2,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.3333333333333333,
+     "disc_ops": 6863,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11991,
+     "process_fp": 0,
+     "library_size": 4,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.375,
+     "disc_ops": 8706,
+     "disc_fp": 0,
+     "process_solve": 0.2727272727272727,
+     "process_ops": 11984,
+     "process_fp": 0,
+     "library_size": 7,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.3333333333333333,
+     "disc_ops": 10177,
+     "disc_fp": 0,
+     "process_solve": 0.36363636363636365,
+     "process_ops": 11335,
+     "process_fp": 0,
+     "library_size": 10,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "reason": "static"
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.375,
+     "disc_ops": 8770,
+     "disc_fp": 0,
+     "process_solve": 0.45454545454545453,
+     "process_ops": 10251,
+     "process_fp": 0,
+     "library_size": 13,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "reason": "static"
+     }
+    }
+   ],
+   "library_size": 13,
+   "total_ops": 109469,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": true,
+     "ops": 629
+    },
+    "nb_state_dd_duration": {
+     "solved": true,
+     "ops": 871
+    },
+    "nb_window_kmax": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1230
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 664
+    },
+    "nb_arith_poly_dd": {
+     "solved": true,
+     "ops": 895
+    },
+    "nb_arith_clipped": {
+     "solved": false,
+     "ops": 1228
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 531
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1229
+    }
+   }
+  },
+  {
+   "arm": "COMPUTE_CONTROL",
+   "seed": 635484,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.45454545454545453,
+   "final_process_ops": 10634,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.09090909090909091
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.125,
+     "disc_ops": 9260,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13780,
+     "process_fp": 0,
+     "library_size": 1,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.1111111111111111,
+     "disc_ops": 11031,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13806,
+     "process_fp": 0,
+     "library_size": 2,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.25,
+     "disc_ops": 8595,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13730,
+     "process_fp": 0,
+     "library_size": 4,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.14285714285714285,
+     "disc_ops": 8441,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13636,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.14285714285714285,
+     "disc_ops": 8583,
+     "disc_fp": 0,
+     "process_solve": 0.09090909090909091,
+     "process_ops": 13140,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "reason": "random"
+     }
+    }
+   ],
+   "library_size": 6,
+   "total_ops": 124636,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": false,
+     "ops": 1215
+    },
+    "nb_state_dd_duration": {
+     "solved": false,
+     "ops": 1301
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 1188
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1289
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1311
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 299
+    },
+    "nb_arith_poly_dd": {
+     "solved": false,
+     "ops": 1319
+    },
+    "nb_arith_clipped": {
+     "solved": true,
+     "ops": 759
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 584
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1319
+    }
+   }
+  },
+  {
+   "arm": "COMPUTE_CONTROL",
+   "seed": 648148,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.45454545454545453,
+   "final_process_ops": 11314,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.09090909090909091,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.25,
+     "disc_ops": 8816,
+     "disc_fp": 0,
+     "process_solve": 0.09090909090909091,
+     "process_ops": 12971,
+     "process_fp": 0,
+     "library_size": 2,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.375,
+     "disc_ops": 9172,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13791,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.1111111111111111,
+     "disc_ops": 11346,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13566,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.0,
+     "disc_ops": 10218,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13779,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.0,
+     "disc_ops": 8899,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13655,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "reason": "random"
+     }
+    }
+   ],
+   "library_size": 6,
+   "total_ops": 127527,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": false,
+     "ops": 1215
+    },
+    "nb_state_dd_duration": {
+     "solved": false,
+     "ops": 1306
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 1181
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1292
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1311
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 1291
+    },
+    "nb_arith_poly_dd": {
+     "solved": false,
+     "ops": 1290
+    },
+    "nb_arith_clipped": {
+     "solved": true,
+     "ops": 749
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 429
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1200
+    }
+   }
+  },
+  {
+   "arm": "COMPUTE_CONTROL",
+   "seed": 635298,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.45454545454545453,
+   "final_process_ops": 10881,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.0,
+    0.0,
+    0.09090909090909091,
+    0.0,
+    0.0
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.125,
+     "disc_ops": 9910,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13879,
+     "process_fp": 0,
+     "library_size": 1,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.25,
+     "disc_ops": 9262,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13770,
+     "process_fp": 0,
+     "library_size": 3,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.25,
+     "disc_ops": 9287,
+     "disc_fp": 0,
+     "process_solve": 0.09090909090909091,
+     "process_ops": 12957,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.1111111111111111,
+     "disc_ops": 11173,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13955,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.125,
+     "disc_ops": 9092,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13671,
+     "process_fp": 0,
+     "library_size": 7,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "reason": "random"
+     }
+    }
+   ],
+   "library_size": 7,
+   "total_ops": 127837,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": false,
+     "ops": 1215
+    },
+    "nb_state_dd_duration": {
+     "solved": false,
+     "ops": 1319
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 1184
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1290
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1200
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 305
+    },
+    "nb_arith_poly_dd": {
+     "solved": false,
+     "ops": 1287
+    },
+    "nb_arith_clipped": {
+     "solved": true,
+     "ops": 783
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1042
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1206
+    }
+   }
+  },
+  {
+   "arm": "COMPUTE_CONTROL",
+   "seed": 597594,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.45454545454545453,
+   "final_process_ops": 11897,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.09090909090909091,
+    0.18181818181818182,
+    0.09090909090909091,
+    0.0,
+    0.0
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.125,
+     "disc_ops": 10281,
+     "disc_fp": 0,
+     "process_solve": 0.09090909090909091,
+     "process_ops": 13692,
+     "process_fp": 0,
+     "library_size": 1,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.14285714285714285,
+     "disc_ops": 8596,
+     "disc_fp": 0,
+     "process_solve": 0.18181818181818182,
+     "process_ops": 12179,
+     "process_fp": 0,
+     "library_size": 2,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.375,
+     "disc_ops": 9560,
+     "disc_fp": 0,
+     "process_solve": 0.09090909090909091,
+     "process_ops": 13099,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.0,
+     "disc_ops": 8898,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13698,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.1111111111111111,
+     "disc_ops": 10992,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13963,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "reason": "random"
+     }
+    }
+   ],
+   "library_size": 6,
+   "total_ops": 126855,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": false,
+     "ops": 1215
+    },
+    "nb_state_dd_duration": {
+     "solved": false,
+     "ops": 1200
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 1204
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1295
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1309
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 1295
+    },
+    "nb_arith_poly_dd": {
+     "solved": false,
+     "ops": 1289
+    },
+    "nb_arith_clipped": {
+     "solved": true,
+     "ops": 803
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1037
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1200
+    }
+   }
+  },
+  {
+   "arm": "COMPUTE_CONTROL",
+   "seed": 595323,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.36363636363636365,
+   "final_process_ops": 11955,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.125,
+     "disc_ops": 9621,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13811,
+     "process_fp": 0,
+     "library_size": 1,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.2222222222222222,
+     "disc_ops": 10794,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 14024,
+     "process_fp": 0,
+     "library_size": 3,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.2222222222222222,
+     "disc_ops": 10149,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13669,
+     "process_fp": 0,
+     "library_size": 5,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.125,
+     "disc_ops": 9815,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13790,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.0,
+     "disc_ops": 10095,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13886,
+     "process_fp": 0,
+     "library_size": 6,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "reason": "random"
+     }
+    }
+   ],
+   "library_size": 6,
+   "total_ops": 131609,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": false,
+     "ops": 1215
+    },
+    "nb_state_dd_duration": {
+     "solved": false,
+     "ops": 1319
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 1184
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1288
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1301
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": false,
+     "ops": 1200
+    },
+    "nb_arith_poly_dd": {
+     "solved": false,
+     "ops": 1287
+    },
+    "nb_arith_clipped": {
+     "solved": true,
+     "ops": 748
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 1044
+    },
+    "nb_seg_regime": {
+     "solved": false,
+     "ops": 1319
+    }
+   }
+  },
+  {
+   "arm": "COMPUTE_CONTROL",
+   "seed": 600373,
+   "gens": 5,
+   "budget": 1200,
+   "final_process_solve": 0.5454545454545454,
+   "final_process_ops": 10761,
+   "final_process_fp": 0,
+   "trajectory": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "disc_solve": 0.2857142857142857,
+     "disc_ops": 7442,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13892,
+     "process_fp": 0,
+     "library_size": 2,
+     "meta": {
+      "gen": 1,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 2,
+     "disc_solve": 0.16666666666666666,
+     "disc_ops": 7411,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13923,
+     "process_fp": 0,
+     "library_size": 3,
+     "meta": {
+      "gen": 2,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 3,
+     "disc_solve": 0.0,
+     "disc_ops": 10190,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13790,
+     "process_fp": 0,
+     "library_size": 3,
+     "meta": {
+      "gen": 3,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 4,
+     "disc_solve": 0.0,
+     "disc_ops": 11389,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13780,
+     "process_fp": 0,
+     "library_size": 3,
+     "meta": {
+      "gen": 4,
+      "changed": false,
+      "reason": "random"
+     }
+    },
+    {
+     "gen": 5,
+     "disc_solve": 0.0,
+     "disc_ops": 9962,
+     "disc_fp": 0,
+     "process_solve": 0.0,
+     "process_ops": 13657,
+     "process_fp": 0,
+     "library_size": 3,
+     "meta": {
+      "gen": 5,
+      "changed": false,
+      "reason": "random"
+     }
+    }
+   ],
+   "library_size": 3,
+   "total_ops": 126197,
+   "final_per_task": {
+    "nb_state_span": {
+     "solved": false,
+     "ops": 1215
+    },
+    "nb_state_dd_duration": {
+     "solved": false,
+     "ops": 1292
+    },
+    "nb_window_kmax": {
+     "solved": true,
+     "ops": 1205
+    },
+    "nb_window_span": {
+     "solved": false,
+     "ops": 1301
+    },
+    "nb_window_kth": {
+     "solved": false,
+     "ops": 1319
+    },
+    "nb_graph_dist": {
+     "solved": true,
+     "ops": 50
+    },
+    "nb_graph_far": {
+     "solved": true,
+     "ops": 1258
+    },
+    "nb_arith_poly_dd": {
+     "solved": false,
+     "ops": 1291
+    },
+    "nb_arith_clipped": {
+     "solved": true,
+     "ops": 749
+    },
+    "nb_seg_changes": {
+     "solved": true,
+     "ops": 466
+    },
+    "nb_seg_regime": {
+     "solved": true,
+     "ops": 615
+    }
+   }
+  }
+ ]
+}

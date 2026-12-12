@@ -1,0 +1,77 @@
+{
+ "schema": "cain42.meta.hypothesis_registry.v1",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-12T05:35:00Z",
+ "baseline": {
+  "package": "CAIN_META_EVOLUTION_2026-12-11",
+  "git_head": "8e318b873edbb8c2e48fd877bd050773098f46c9",
+  "evidence_commit": "c507cb0d450464a8a5a8bb0803d2529d69f4a501"
+ },
+ "hypotheses": [
+  {
+   "id": "H-SO2-ACQ",
+   "question": "Does adding new primitive-invention operators after recurring failure raise empty-library process capability?",
+   "status": "SUPPORTED_BOUNDED",
+   "evidence": "RSI_SO2_CONFIRM_A/B + verify_independent.py",
+   "numbers": {"final_solve_A": 0.8773, "final_solve_B": 0.8818, "gen_gain_A": 0.1818, "gen_gain_B": 0.2227, "full_minus_no_v5": 0.2318},
+   "boundary": "Constructed team-authored benchmark; five executed generations; designed schema families."
+  },
+  {
+   "id": "H-SO3-TIMING",
+   "question": "Does an adaptive policy that selects when to acquire a mechanism beat fixed or random triggers?",
+   "status": "NOT_SUPPORTED",
+   "evidence": "RSI_SO3_CONFIRM_A/B + RSI_SO3_INDEPENDENT_VERIFICATION.json + RSI_SO3_REPORT.md",
+   "numbers": {"A_P1_mean": -0.0076, "A_ops_ratio": 3.771, "B_P1_mean": -0.0076, "B_ops_ratio": 3.754},
+   "boundary": "All six primaries failed on both salts. Acquisition matters; its schedule does not."
+  },
+  {
+   "id": "H-SO4-ACQ",
+   "question": "At a six-generation horizon, does failure-directed mechanism acquisition beat a no-evolution control at no extra compute?",
+   "status": "CONFIRMATORY_PENDING",
+   "evidence": "RSI_SO4_DEV.json; RSI_SO4_CONFIRM_A/B (to be filled)",
+   "numbers_dev": {"full": 0.9091, "no_evolution": 0.6212, "ops_ratio": 0.7477},
+   "boundary": "Dev only until the fresh-seed confirmation is verified."
+  },
+  {
+   "id": "H-SO4-LADDER",
+   "question": "Does extending the mechanism ladder with V7/V8 produce additional compounding?",
+   "status": "NOT_SUPPORTED_DEV",
+   "evidence": "RSI_SO4_DEV.json",
+   "numbers_dev": {"full": 0.9091, "no_v7": 0.9242, "v8_never_reached": true},
+   "boundary": "V7 is not required; V8 is unreached. Residual failures are search-limited."
+  },
+  {
+   "id": "H-SO5-ALLOC",
+   "question": "Does a naive yield-adaptive slice allocator with a retry pass beat the frozen slice?",
+   "status": "NEGATIVE_DEV",
+   "evidence": "RSI_SO5_DEV.json (to be generated)",
+   "numbers_probe": {"adaptive": 0.7273, "fixed": 1.0},
+   "boundary": "Development probe only; not preregistered; preserved as a negative result."
+  },
+  {
+   "id": "H-COMPOUND-5GEN",
+   "question": "Does the process endpoint improve monotonically across at least five generations?",
+   "status": "NOT_ESTABLISHED",
+   "evidence": "RSI_SO2/RSI_SO3/RSI_SO4 trajectories",
+   "boundary": "Curves rise then plateau or dip. No five-successive-generation claim is made."
+  },
+  {
+   "id": "H-EXTERNAL",
+   "question": "Has an unaffiliated researcher independently reproduced a major finding?",
+   "status": "BLOCKED",
+   "evidence": "EXTERNAL_REPRODUCTION_STATUS.md",
+   "numbers": {"external_replications": 0},
+   "boundary": "A published package is not an executed external replication."
+  }
+ ],
+ "claim_tiers": {
+  "first_order_capability": "SUPPORTED_BOUNDED (Stream V2 / HDA-1, prior package)",
+  "second_order_mechanism_evolution": "SUPPORTED_BOUNDED (SO-2)",
+  "third_order_mechanism_selection": "NOT_SUPPORTED (SO-3)",
+  "generational_compounding": "NOT_ESTABLISHED",
+  "higher_order_level4_plus": "NOT_TESTED_IN_THIS_CAMPAIGN",
+  "agi": "NOT_ESTABLISHED",
+  "level_e": "NOT_ESTABLISHED",
+  "external_replication": "ZERO"
+ }
+}

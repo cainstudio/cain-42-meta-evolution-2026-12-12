@@ -18,5 +18,11 @@
   "when_found": "after preregistered confirmatory execution",
   "handling": "Reported as a preserved null: the adaptive trigger pilot cost 3.6-3.8x the fixed-trigger compute and did not improve final process capability.",
   "impact": "No third-order claim. SO-2 remains the highest supported level."
+ },
+ "D4": {
+  "what": "The first SO-4 confirmatory attempt produced 0 valid rows because a concurrent research process overwrote runner_v6.py before execution.",
+  "when_found": "immediately after the run, before any valid result was read",
+  "handling": "Preserved as an execution failure. Re-preregistered SO-4 v2 with isolated filenames and fresh drand seeds. No result from the failed attempt is used.",
+  "impact": "None on the final SO-4 result; the failed attempt is recorded."
  }
 }

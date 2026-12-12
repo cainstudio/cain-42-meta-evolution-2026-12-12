@@ -1,0 +1,160 @@
+{
+ "schema": "cain42.meta.rsi_so4.preregistration.v2",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study": "RSI-SO-4 final: is the later improver better than the earlier improver from identical empty-library starts?",
+ "frozen_at": "2026-12-12T05:34:48Z",
+ "protocol_note": "Supersedes the first SO-4 attempt, whose runner file was overwritten by a concurrent process before any valid row was produced. The failed attempt is preserved as an execution failure, not a result.",
+ "development_disclosure": {
+  "summary": {
+   "PREDECESSOR_BASE": {
+    "n": 6,
+    "final_process_solve": 0.6061,
+    "process_gain": 0.0,
+    "total_ops": 102009.2,
+    "false_positives": 0
+   },
+   "SUCCESSOR_V5": {
+    "n": 6,
+    "final_process_solve": 0.7879,
+    "process_gain": 0.0152,
+    "total_ops": 76360.5,
+    "false_positives": 0
+   },
+   "SUCCESSOR_V5V6": {
+    "n": 6,
+    "final_process_solve": 0.8939,
+    "process_gain": 0.0152,
+    "total_ops": 68741.2,
+    "false_positives": 0
+   },
+   "FROZEN_PREDECESSOR": {
+    "n": 6,
+    "final_process_solve": 0.5758,
+    "process_gain": 0.0303,
+    "total_ops": 112858.2,
+    "false_positives": 0
+   },
+   "COMPUTE_CONTROL": {
+    "n": 6,
+    "final_process_solve": 0.4545,
+    "process_gain": -0.0152,
+    "total_ops": 127443.5,
+    "false_positives": 0
+   }
+  },
+  "dev_seeds": 6
+ },
+ "arms": [
+  "PREDECESSOR_BASE",
+  "SUCCESSOR_V5",
+  "SUCCESSOR_V5V6",
+  "FROZEN_PREDECESSOR",
+  "COMPUTE_CONTROL"
+ ],
+ "primary": [
+  {
+   "id": "P1",
+   "treatment": "SUCCESSOR_V5V6",
+   "control": "PREDECESSOR_BASE",
+   "metric": "final_process_solve",
+   "sesoi": 0.05
+  },
+  {
+   "id": "P2",
+   "treatment": "SUCCESSOR_V5",
+   "control": "PREDECESSOR_BASE",
+   "metric": "final_process_solve",
+   "sesoi": 0.03
+  },
+  {
+   "id": "P3",
+   "treatment": "SUCCESSOR_V5V6",
+   "control": "SUCCESSOR_V5",
+   "metric": "final_process_solve",
+   "sesoi": 0.03
+  },
+  {
+   "id": "P4",
+   "treatment": "SUCCESSOR_V5V6",
+   "control": "FROZEN_PREDECESSOR",
+   "metric": "final_process_solve",
+   "sesoi": 0.05
+  },
+  {
+   "id": "P5",
+   "treatment": "SUCCESSOR_V5V6",
+   "control": "COMPUTE_CONTROL",
+   "metric": "final_process_solve",
+   "sesoi": 0.1
+  }
+ ],
+ "decision_rule": "Each P1-P5: mean paired difference >= SESOI, 95% CI low > 0, total_ops ratio <= 1.30, zero treatment FP, both salts; Holm across P1-P5. Else NOT_SUPPORTED.",
+ "pass_verdict": "SUCCESSOR_IMPROVER_BEATS_PREDECESSOR",
+ "fail_verdict": "SUCCESSOR_IMPROVER_DOES_NOT_BEAT_PREDECESSOR",
+ "salts": {
+  "A": {
+   "drand_round": 6720754,
+   "randomness": "fdc1ab0962025f2c26dba2c304f20b8d7408bbd0e478429886004f0bfb56e299",
+   "seeds": [
+    1113262,
+    1161794,
+    1150634,
+    1111894,
+    1171719,
+    1118159,
+    1109348,
+    1188272,
+    1165415,
+    1163637,
+    1163531,
+    1172839,
+    1123747,
+    1122602,
+    1100472,
+    1119432,
+    1186246,
+    1153404,
+    1164239,
+    1160525
+   ]
+  },
+  "B": {
+   "drand_round": 6720755,
+   "randomness": "94c0b2580a277bf5ffab78af248490bb56375c641d730e4596e4f2b7af66b1b6",
+   "seeds": [
+    1186321,
+    1164587,
+    1213911,
+    1156471,
+    1206826,
+    1169119,
+    1204132,
+    1171440,
+    1188369,
+    1171887,
+    1191529,
+    1171062,
+    1163532,
+    1173469,
+    1150349,
+    1167656,
+    1211783,
+    1150254,
+    1184073,
+    1158972
+   ]
+  }
+ },
+ "seed_derivation": "SHA256('so4f'||randomness||uint32_be(i))[:4] mod 90000 + offset (A:1100000 B:1150000)",
+ "stopping_rule": "every (arm, seed) once; n=20/salt; no optional stopping",
+ "hashed_files": {
+  "cain/meta_v3/so4_runner_firme.py": "83de35f40639b66dfa3cf32612d452f1e586f6da044124eae0edaba3fc6070fb",
+  "cain/meta_v3/so4_experiment_firme.py": "de336a682a137c8ce3a0d9fd218a511476f37955ace52d084147b778f427e52d",
+  "cain/meta_v3/runner_v4.py": "78a730082302de82c631ba6567355413444286564392d6b55e67e7d8f8a631c3",
+  "cain/meta_v3/ops.py": "9399df43ba4f7b48ab0e5616de6b64fd50992774efbad98d353ef6d436650e0a",
+  "cain/meta_v3/policy.py": "67c2d6789dc605c5ff528768a9b4621ef6178558c0c94246731e6f4abb2f6707",
+  "cain/meta_v3/ext3.py": "5461033be218d4d096b7cd713808266d5864d86b1f3a22bfb6da0f70031adb97",
+  "cain/meta_v3/inventor_v5.py": "f68712b61147dc7815fa296cd5d316254b01692ec53227ac62acb1e46241fe32",
+  "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4F_DEV.json": "8affe78486016d82adbe9faad7cdd88cb41ec54ec4ddd6342b2b097f4b98303a"
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "schema": "cain42.meta.rsi_so4.results.v1",
+ "generated_at": "2026-12-12T05:59:45Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "SUCCESSOR_IMPROVER_BEATS_PREDECESSOR",
+ "prereg_sha256": "c7ea9e86743612fdf4af0ea42f1463704bd0c6bf891f7f2a35fd9d5df90d8951",
+ "salts": {
+  "A": {
+   "n": 20,
+   "summary": {
+    "PREDECESSOR_BASE": {
+     "n": 20,
+     "final_process_solve": 0.6273,
+     "process_gain": -0.0091,
+     "total_ops": 98836.9,
+     "false_positives": 0
+    },
+    "SUCCESSOR_V5": {
+     "n": 20,
+     "final_process_solve": 0.8,
+     "process_gain": -0.0136,
+     "total_ops": 74189.4,
+     "false_positives": 0
+    },
+    "SUCCESSOR_V5V6": {
+     "n": 20,
+     "final_process_solve": 0.8818,
+     "process_gain": -0.0045,
+     "total_ops": 67777.1,
+     "false_positives": 0
+    },
+    "FROZEN_PREDECESSOR": {
+     "n": 20,
+     "final_process_solve": 0.6045,
+     "process_gain": -0.0091,
+     "total_ops": 111513.6,
+     "false_positives": 0
+    },
+    "COMPUTE_CONTROL": {
+     "n": 20,
+     "final_process_solve": 0.4455,
+     "process_gain": 0.0227,
+     "total_ops": 124916.2,
+     "false_positives": 0
+    }
+   }
+  },
+  "B": {
+   "n": 20,
+   "summary": {
+    "PREDECESSOR_BASE": {
+     "n": 20,
+     "final_process_solve": 0.6136,
+     "process_gain": 0.0136,
+     "total_ops": 101007.2,
+     "false_positives": 0
+    },
+    "SUCCESSOR_V5": {
+     "n": 20,
+     "final_process_solve": 0.8136,
+     "process_gain": 0.0364,
+     "total_ops": 74817.4,
+     "false_positives": 0
+    },
+    "SUCCESSOR_V5V6": {
+     "n": 20,
+     "final_process_solve": 0.9182,
+     "process_gain": 0.0364,
+     "total_ops": 67607.1,
+     "false_positives": 0
+    },
+    "FROZEN_PREDECESSOR": {
+     "n": 20,
+     "final_process_solve": 0.5909,
+     "process_gain": 0.0,
+     "total_ops": 111296.4,
+     "false_positives": 0
+    },
+    "COMPUTE_CONTROL": {
+     "n": 20,
+     "final_process_solve": 0.4682,
+     "process_gain": -0.0045,
+     "total_ops": 124525.9,
+     "false_positives": 0
+    }
+   }
+  }
+ }
+}

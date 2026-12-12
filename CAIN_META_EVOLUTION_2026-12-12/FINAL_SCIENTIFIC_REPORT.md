@@ -64,6 +64,30 @@ This is the exact boundary: CAIN can add new primitive-invention mechanisms
 (SO-2, supported), but it does not yet reliably improve the policy that chooses
 when/how to improve the improver (SO-3, not supported).
 
+## RSI-SO-4 — successor improver beats predecessor from identical empty starts
+
+Preregistered successor test: every arm starts with an **empty primitive
+library**, the same policy-learning rule, 1200 ops/task and 5 generations. Only
+the improver's operator vocabulary differs.
+
+| Endpoint | Salt A | Salt B |
+|---|---:|---:|
+| Predecessor final | 0.6273 | 0.6136 |
+| Successor V5+V6 final | 0.8818 | 0.9182 |
+| Successor − predecessor (P1) | **+0.2545** | **+0.3045** |
+| V5 − predecessor (P2) | +0.1727 | +0.2000 |
+| V5+V6 − V5 (P3, composition) | **+0.0818** | **+0.1045** |
+| Successor − frozen predecessor | +0.2773 | +0.3273 |
+| Successor − compute control | +0.4364 | +0.4500 |
+| Ops ratio successor/predecessor | **0.686×** | **0.669×** |
+| Successor false positives | 0 | 0 |
+
+**Verdict: `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR`** — all five primary gates
+pass on both salts with Holm correction. This is the direct earlier-improver
+versus later-improver test from identical starting artifacts. It supports
+Gate A/D and a compositional gain (P3); it does not establish third-order
+selection (SO-3 remains NOT_SUPPORTED) or external replication.
+
 ## Gate-by-gate assessment
 
 See `GATE_ASSESSMENT.md` for gates A–J. Summary: first-order, bounded
@@ -96,6 +120,30 @@ experiments were expensive and noisy. No third-order claim is made.
 This is the exact boundary: CAIN can add new primitive-invention mechanisms
 (SO-2, supported), but it does not yet reliably improve the policy that chooses
 when/how to improve the improver (SO-3, not supported).
+
+## RSI-SO-4 — successor improver beats predecessor from identical empty starts
+
+Preregistered successor test: every arm starts with an **empty primitive
+library**, the same policy-learning rule, 1200 ops/task and 5 generations. Only
+the improver's operator vocabulary differs.
+
+| Endpoint | Salt A | Salt B |
+|---|---:|---:|
+| Predecessor final | 0.6273 | 0.6136 |
+| Successor V5+V6 final | 0.8818 | 0.9182 |
+| Successor − predecessor (P1) | **+0.2545** | **+0.3045** |
+| V5 − predecessor (P2) | +0.1727 | +0.2000 |
+| V5+V6 − V5 (P3, composition) | **+0.0818** | **+0.1045** |
+| Successor − frozen predecessor | +0.2773 | +0.3273 |
+| Successor − compute control | +0.4364 | +0.4500 |
+| Ops ratio successor/predecessor | **0.686×** | **0.669×** |
+| Successor false positives | 0 | 0 |
+
+**Verdict: `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR`** — all five primary gates
+pass on both salts with Holm correction. This is the direct earlier-improver
+versus later-improver test from identical starting artifacts. It supports
+Gate A/D and a compositional gain (P3); it does not establish third-order
+selection (SO-3 remains NOT_SUPPORTED) or external replication.
 
 ## Gate-by-gate assessment
 

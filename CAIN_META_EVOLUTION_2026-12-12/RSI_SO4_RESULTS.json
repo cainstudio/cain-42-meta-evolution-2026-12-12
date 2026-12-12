@@ -1,0 +1,296 @@
+{
+ "schema": "cain42.meta.rsi_so4.results.v1",
+ "generated_at": "2026-12-12T06:00:08Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "MECHANISM_ACQUISITION_SUPPORTED_LADDER_EXTENSION_NOT_REQUIRED",
+ "prereg_sha256": "7d09e7cb647266e586fe33447e422241203f23b4979f700bc84b7c527aea3685",
+ "salts": {
+  "A": {
+   "n": 12,
+   "summary": {
+    "FULL_LADDER": {
+     "n": 12,
+     "final_process_solve": 0.8939,
+     "trajectory_mean": [
+      0.5321,
+      0.6026,
+      0.6282,
+      0.5962,
+      0.6603,
+      0.6538
+     ],
+     "gen_gain": 0.1218,
+     "monotone_steps": 3,
+     "acquisition_gens": [
+      1,
+      2,
+      3
+     ],
+     "mean_acquisitions": 2.25,
+     "total_ops": 96900.0,
+     "false_positives": 0
+    },
+    "NO_V7": {
+     "n": 12,
+     "final_process_solve": 0.8939,
+     "trajectory_mean": [
+      0.5321,
+      0.6026,
+      0.6282,
+      0.5962,
+      0.6538,
+      0.6346
+     ],
+     "gen_gain": 0.1026,
+     "monotone_steps": 3,
+     "acquisition_gens": [
+      1,
+      2,
+      3
+     ],
+     "mean_acquisitions": 2.083,
+     "total_ops": 97003.7,
+     "false_positives": 0
+    },
+    "NO_V8": {
+     "n": 12,
+     "final_process_solve": 0.8939,
+     "trajectory_mean": [
+      0.5321,
+      0.6026,
+      0.6282,
+      0.5962,
+      0.6603,
+      0.6538
+     ],
+     "gen_gain": 0.1218,
+     "monotone_steps": 3,
+     "acquisition_gens": [
+      1,
+      2,
+      3
+     ],
+     "mean_acquisitions": 2.25,
+     "total_ops": 96900.0,
+     "false_positives": 0
+    },
+    "NO_EVOLUTION": {
+     "n": 12,
+     "final_process_solve": 0.6212,
+     "trajectory_mean": [
+      0.3141,
+      0.3141,
+      0.3462,
+      0.3269,
+      0.3333,
+      0.3205
+     ],
+     "gen_gain": 0.0064,
+     "monotone_steps": 3,
+     "acquisition_gens": [],
+     "mean_acquisitions": 0.0,
+     "total_ops": 128796.3,
+     "false_positives": 0
+    },
+    "FROZEN_META_NO_UPDATES": {
+     "n": 12,
+     "final_process_solve": 0.6515,
+     "trajectory_mean": [
+      0.3526,
+      0.3333,
+      0.3654,
+      0.3269,
+      0.3269,
+      0.3141
+     ],
+     "gen_gain": -0.0385,
+     "monotone_steps": 2,
+     "acquisition_gens": [],
+     "mean_acquisitions": 0.0,
+     "total_ops": 152665.0,
+     "false_positives": 0
+    },
+    "COMPUTE_MATCHED_SEARCH_CONTROL": {
+     "n": 12,
+     "final_process_solve": 0.4545,
+     "trajectory_mean": [
+      0.1923,
+      0.1667,
+      0.1795,
+      0.1923,
+      0.1603,
+      0.1923
+     ],
+     "gen_gain": 0.0,
+     "monotone_steps": 3,
+     "acquisition_gens": [],
+     "mean_acquisitions": 0.0,
+     "total_ops": 161803.0,
+     "false_positives": 0
+    },
+    "HUMAN_DESIGNED_META": {
+     "n": 12,
+     "final_process_solve": 0.4545,
+     "trajectory_mean": [
+      0.1731,
+      0.1859,
+      0.2051,
+      0.2179,
+      0.1731,
+      0.1923
+     ],
+     "gen_gain": 0.0192,
+     "monotone_steps": 4,
+     "acquisition_gens": [],
+     "mean_acquisitions": 0.0,
+     "total_ops": 157493.4,
+     "false_positives": 0
+    }
+   }
+  },
+  "B": {
+   "n": 12,
+   "summary": {
+    "FULL_LADDER": {
+     "n": 12,
+     "final_process_solve": 0.9091,
+     "trajectory_mean": [
+      0.5641,
+      0.5833,
+      0.6154,
+      0.6218,
+      0.6026,
+      0.6538
+     ],
+     "gen_gain": 0.0897,
+     "monotone_steps": 4,
+     "acquisition_gens": [
+      1,
+      2,
+      3
+     ],
+     "mean_acquisitions": 2.083,
+     "total_ops": 98215.4,
+     "false_positives": 0
+    },
+    "NO_V7": {
+     "n": 12,
+     "final_process_solve": 0.9242,
+     "trajectory_mean": [
+      0.5641,
+      0.5833,
+      0.6218,
+      0.6282,
+      0.6154,
+      0.6538
+     ],
+     "gen_gain": 0.0897,
+     "monotone_steps": 4,
+     "acquisition_gens": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "mean_acquisitions": 2.25,
+     "total_ops": 96977.2,
+     "false_positives": 0
+    },
+    "NO_V8": {
+     "n": 12,
+     "final_process_solve": 0.9091,
+     "trajectory_mean": [
+      0.5641,
+      0.5833,
+      0.6154,
+      0.6218,
+      0.6026,
+      0.6538
+     ],
+     "gen_gain": 0.0897,
+     "monotone_steps": 4,
+     "acquisition_gens": [
+      1,
+      2,
+      3
+     ],
+     "mean_acquisitions": 2.083,
+     "total_ops": 98215.4,
+     "false_positives": 0
+    },
+    "NO_EVOLUTION": {
+     "n": 12,
+     "final_process_solve": 0.6515,
+     "trajectory_mean": [
+      0.3782,
+      0.359,
+      0.3205,
+      0.3526,
+      0.3269,
+      0.3333
+     ],
+     "gen_gain": -0.0449,
+     "monotone_steps": 2,
+     "acquisition_gens": [],
+     "mean_acquisitions": 0.0,
+     "total_ops": 128902.2,
+     "false_positives": 0
+    },
+    "FROZEN_META_NO_UPDATES": {
+     "n": 12,
+     "final_process_solve": 0.6515,
+     "trajectory_mean": [
+      0.3782,
+      0.3397,
+      0.3269,
+      0.3333,
+      0.3141,
+      0.3718
+     ],
+     "gen_gain": -0.0064,
+     "monotone_steps": 2,
+     "acquisition_gens": [],
+     "mean_acquisitions": 0.0,
+     "total_ops": 152344.5,
+     "false_positives": 0
+    },
+    "COMPUTE_MATCHED_SEARCH_CONTROL": {
+     "n": 12,
+     "final_process_solve": 0.4773,
+     "trajectory_mean": [
+      0.1731,
+      0.1795,
+      0.1603,
+      0.1731,
+      0.1795,
+      0.1923
+     ],
+     "gen_gain": 0.0192,
+     "monotone_steps": 4,
+     "acquisition_gens": [],
+     "mean_acquisitions": 0.0,
+     "total_ops": 160422.1,
+     "false_positives": 0
+    },
+    "HUMAN_DESIGNED_META": {
+     "n": 12,
+     "final_process_solve": 0.4621,
+     "trajectory_mean": [
+      0.1859,
+      0.1859,
+      0.1667,
+      0.1795,
+      0.2051,
+      0.1859
+     ],
+     "gen_gain": 0.0,
+     "monotone_steps": 3,
+     "acquisition_gens": [],
+     "mean_acquisitions": 0.0,
+     "total_ops": 157527.5,
+     "false_positives": 0
+    }
+   }
+  }
+ }
+}

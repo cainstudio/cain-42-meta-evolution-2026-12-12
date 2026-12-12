@@ -1,0 +1,261 @@
+{
+ "schema": "cain42.meta.rsi_so4.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study": "RSI-SO-4: does a longer failure-directed mechanism ladder compound, and is the acquisition itself the active ingredient?",
+ "frozen_at": "2026-12-12T05:27:37Z",
+ "designer_disclosure": "Ladder order and V7/V8 schemas designed by the agent from development evidence only. Confirmatory seeds drawn after this freeze. No code or verifier changes after this point.",
+ "development_disclosure": {
+  "summary": {
+   "FULL_LADDER": {
+    "n": 6,
+    "final_process_solve": 0.9091,
+    "trajectory_mean": [
+     0.5256,
+     0.6154,
+     0.5769,
+     0.6026,
+     0.6026,
+     0.6282
+    ],
+    "gen_gain": 0.1026,
+    "monotone_steps": 4,
+    "acquisition_gens": [
+     1,
+     2,
+     3
+    ],
+    "mean_acquisitions": 2.167,
+    "total_ops": 98243.0,
+    "false_positives": 0
+   },
+   "NO_V7": {
+    "n": 6,
+    "final_process_solve": 0.9242,
+    "trajectory_mean": [
+     0.5256,
+     0.6154,
+     0.5769,
+     0.6154,
+     0.6154,
+     0.641
+    ],
+    "gen_gain": 0.1154,
+    "monotone_steps": 4,
+    "acquisition_gens": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "mean_acquisitions": 2.333,
+    "total_ops": 97390.3,
+    "false_positives": 0
+   },
+   "NO_V8": {
+    "n": 6,
+    "final_process_solve": 0.9091,
+    "trajectory_mean": [
+     0.5256,
+     0.6154,
+     0.5769,
+     0.6026,
+     0.6026,
+     0.6282
+    ],
+    "gen_gain": 0.1026,
+    "monotone_steps": 4,
+    "acquisition_gens": [
+     1,
+     2,
+     3
+    ],
+    "mean_acquisitions": 2.167,
+    "total_ops": 98243.0,
+    "false_positives": 0
+   },
+   "NO_EVOLUTION": {
+    "n": 6,
+    "final_process_solve": 0.6212,
+    "trajectory_mean": [
+     0.3077,
+     0.359,
+     0.2949,
+     0.3718,
+     0.3205,
+     0.2949
+    ],
+    "gen_gain": -0.0128,
+    "monotone_steps": 2,
+    "acquisition_gens": [],
+    "mean_acquisitions": 0.0,
+    "total_ops": 131400.0,
+    "false_positives": 0
+   },
+   "FROZEN_META_NO_UPDATES": {
+    "n": 6,
+    "final_process_solve": 0.6667,
+    "trajectory_mean": [
+     0.3846,
+     0.359,
+     0.2949,
+     0.3077,
+     0.359,
+     0.2821
+    ],
+    "gen_gain": -0.1026,
+    "monotone_steps": 2,
+    "acquisition_gens": [],
+    "mean_acquisitions": 0.0,
+    "total_ops": 152560.0,
+    "false_positives": 0
+   },
+   "COMPUTE_MATCHED_SEARCH_CONTROL": {
+    "n": 6,
+    "final_process_solve": 0.4545,
+    "trajectory_mean": [
+     0.1538,
+     0.1795,
+     0.1923,
+     0.1923,
+     0.1795,
+     0.1795
+    ],
+    "gen_gain": 0.0256,
+    "monotone_steps": 4,
+    "acquisition_gens": [],
+    "mean_acquisitions": 0.0,
+    "total_ops": 161486.8,
+    "false_positives": 0
+   },
+   "HUMAN_DESIGNED_META": {
+    "n": 6,
+    "final_process_solve": 0.4394,
+    "trajectory_mean": [
+     0.1795,
+     0.1923,
+     0.1795,
+     0.2051,
+     0.1667,
+     0.1538
+    ],
+    "gen_gain": -0.0256,
+    "monotone_steps": 2,
+    "acquisition_gens": [],
+    "mean_acquisitions": 0.0,
+    "total_ops": 157448.7,
+    "false_positives": 0
+   }
+  },
+  "dev_seeds": 6,
+  "note": "FULL_LADDER and NO_V7 both beat the no-evolution control; V7 did not add value on development. Confirmatory test is run to establish whether the acquisition effect replicates and whether the ladder extension is unnecessary."
+ },
+ "arms": [
+  "FULL_LADDER",
+  "NO_V7",
+  "NO_V8",
+  "NO_EVOLUTION",
+  "FROZEN_META_NO_UPDATES",
+  "COMPUTE_MATCHED_SEARCH_CONTROL",
+  "HUMAN_DESIGNED_META"
+ ],
+ "generations": 6,
+ "budget_per_task": 1200,
+ "v5_trigger": 2,
+ "primary": [
+  {
+   "id": "P1",
+   "treatment": "FULL_LADDER",
+   "control": "NO_EVOLUTION",
+   "metric": "final_process_solve",
+   "sesoi": 0.1
+  },
+  {
+   "id": "P2",
+   "treatment": "FULL_LADDER",
+   "metric": "gen6_minus_gen1",
+   "sesoi": 0.05,
+   "kind": "within_arm"
+  },
+  {
+   "id": "P3",
+   "treatment": "FULL_LADDER",
+   "control": "FROZEN_META_NO_UPDATES",
+   "metric": "final_process_solve",
+   "sesoi": 0.1
+  },
+  {
+   "id": "P4",
+   "treatment": "FULL_LADDER",
+   "control": "COMPUTE_MATCHED_SEARCH_CONTROL",
+   "metric": "final_process_solve",
+   "sesoi": 0.1
+  },
+  {
+   "id": "P5",
+   "treatment": "NO_V7",
+   "control": "FULL_LADDER",
+   "metric": "final_process_solve",
+   "kind": "non_inferiority",
+   "margin": 0.03,
+   "hypothesis": "The V7 family is not required: dropping it does not reduce the endpoint by more than the 0.03 margin."
+  }
+ ],
+ "compute_gate": "FULL_LADDER total_ops / NO_EVOLUTION total_ops <= 1.00 (acquisition must be at least as efficient).",
+ "decision_rule": "P1-P4 require mean >= SESOI, one-sided 95% CI low > 0, zero treatment false positives, and the compute gate. P5 requires the one-sided 95% CI low of (NO_V7 - FULL_LADDER) > -0.03. Holm across P1-P5 at alpha 0.05. All gates must pass on BOTH salts.",
+ "pass_verdict": "MECHANISM_ACQUISITION_SUPPORTED_LADDER_EXTENSION_NOT_REQUIRED",
+ "fail_verdict": "MECHANISM_ACQUISITION_NOT_REPLICATED",
+ "salts": {
+  "A": {
+   "drand_round": 6720740,
+   "randomness": "250204be2dece4330861b5c084bc57e70b09f52d8f586d4a61a6a9dd0ecac066",
+   "seeds": [
+    1163720,
+    1157779,
+    1147890,
+    1120670,
+    1160798,
+    1120103,
+    1116316,
+    1151682,
+    1186121,
+    1124219,
+    1174045,
+    1167041
+   ]
+  },
+  "B": {
+   "drand_round": 6720741,
+   "randomness": "81208e1be2f99176215c5bf163ff40c8e19999763a3829b6f479d519989bcf8d",
+   "seeds": [
+    1228885,
+    1184486,
+    1220656,
+    1220553,
+    1207347,
+    1152981,
+    1154225,
+    1215303,
+    1178739,
+    1158099,
+    1232707,
+    1151925
+   ]
+  }
+ },
+ "seed_derivation": "SHA256('so4'||randomness||uint32_be(i))[:4] mod 90000 + offset (A:1100000 B:1150000)",
+ "stopping_rule": "every (arm, seed) once; n=12 per salt; no optional stopping",
+ "hashed_files": {
+  "cain/meta_v3/runner_v5.py": "73e4bb35fc5ae07e168b8a4482def51e3e22014363f5a8d1aa2c952e6ccd1254",
+  "cain/meta_v3/run_experiment_v5.py": "3dc4266aa854f7719c3a393a356dc6f70b2775367c800d28815a6fd3a1df4fae",
+  "cain/meta_v3/runner_v4.py": "78a730082302de82c631ba6567355413444286564392d6b55e67e7d8f8a631c3",
+  "cain/meta_v3/ops.py": "9399df43ba4f7b48ab0e5616de6b64fd50992774efbad98d353ef6d436650e0a",
+  "cain/meta_v3/policy.py": "67c2d6789dc605c5ff528768a9b4621ef6178558c0c94246731e6f4abb2f6707",
+  "cain/meta_v3/ext3.py": "5461033be218d4d096b7cd713808266d5864d86b1f3a22bfb6da0f70031adb97",
+  "cain/meta_v3/ext4.py": "9fe7946798c49bcc7fc5c97065dad7e445b3abac4f573e30c4d5131426243c13",
+  "cain/meta_v3/inventor_v5.py": "f68712b61147dc7815fa296cd5d316254b01692ec53227ac62acb1e46241fe32",
+  "cain/meta_v3/inventor_v7.py": "5fab60f642f7f23a12c8e490a285699ee111f17fe310c4d6574659c876106aa8",
+  "cain/meta_v3/newbench.py": "e87900c61d01f37ff0cfa95af8b331abc8eb1a7fee3ba129a21bcc9c1f8ae7d2",
+  "cain/meta_v3/newbench2.py": "b85401d7c8b61b712a4dcb13234428be7453ef8697762c5e496c5b422240c9c3",
+  "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_DEV.json": "a01eb90cfb7071f7a8e93cc4a4143d55d66ed7d91a6cde138fe16e45c972a521"
+ }
+}

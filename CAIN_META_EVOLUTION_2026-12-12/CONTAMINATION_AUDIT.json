@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.meta.contamination_audit.v1",
+ "generated_at": "2026-12-12T05:28:53Z",
+ "held_out_ids": [
+  "nb_arith_clipped",
+  "nb_arith_poly_dd",
+  "nb_graph_dist",
+  "nb_graph_far",
+  "nb_seg_changes",
+  "nb_seg_regime",
+  "nb_state_dd_duration",
+  "nb_state_span",
+  "nb_window_kmax",
+  "nb_window_kth",
+  "nb_window_span"
+ ],
+ "checks": {
+  "held_out_vs_so2_discovery": [],
+  "held_out_vs_so2_probe": [],
+  "held_out_vs_so4_discovery": [],
+  "held_out_vs_so4_probe": [],
+  "disjoint_ok": true,
+  "seed_namespaces": {
+   "discovery_offset_max": 600,
+   "probe_offset_min": 700000,
+   "final_offset_min": 900000,
+   "disjoint_ok": true
+  },
+  "so2_frozen_hashes": {
+   "cain/meta_v3/__init__.py": true,
+   "cain/meta_v3/baseline.py": true,
+   "cain/meta_v3/ops.py": true,
+   "cain/meta_v3/policy.py": true,
+   "cain/meta_v3/runner.py": true,
+   "cain/meta_v3/newbench.py": true,
+   "cain/meta_v3/ext3.py": true,
+   "cain/meta_v3/inventor_v5.py": true,
+   "cain/meta_v3/run_experiment.py": true,
+   "CAIN42_RSI_2026-12-12/CAIN_NEW_PRIMITIVE_REGISTRY.json": true,
+   "CAIN_META_EVOLUTION_BASELINE/baseline.json": true
+  },
+  "so2_frozen_ok": true,
+  "preregistrations": {
+   "RSI_SO2_PREREGISTRATION": {
+    "present": true,
+    "sha256": "1710fdda7fe1c3dfc5e0d20471bf7acfc9dbc3d2aa6b89d9a4868cdbc252fc32",
+    "tsa_ok": true
+   },
+   "RSI_SO3_PREREGISTRATION": {
+    "present": true,
+    "sha256": "0f893cff16af035447a37ab4a4dfc6057abd5ebe8cb71aa1d0e0318803341505",
+    "tsa_ok": true
+   },
+   "RSI_SO4_PREREGISTRATION": {
+    "present": true,
+    "sha256": "7d09e7cb647266e586fe33447e422241203f23b4979f700bc84b7c527aea3685",
+    "tsa_ok": true
+   }
+  },
+  "all_tokens_ok": true
+ },
+ "verdict": "PASS"
+}

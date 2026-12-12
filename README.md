@@ -13,6 +13,8 @@
 > - False positives: **0**
 > - Verdict: **SECOND_ORDER_MECHANISM_EVOLUTION_SUPPORTED**
 >
+> **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
+>
 > **RSI-SO-3 boundary:** the preregistered third-order test (adaptive selection of the improvement trigger) is **NOT SUPPORTED**. Adaptive used 3.6–3.8× the compute of fixed triggers and did not improve final process capability. No third-order claim is made.
 >
 > This is **not** third-order RSI, not AGI, and not externally replicated. The

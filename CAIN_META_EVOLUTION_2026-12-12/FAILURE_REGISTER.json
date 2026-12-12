@@ -43,6 +43,13 @@
    "what": "Adaptive selection of the V5/V6 recurrence trigger did not beat fixed triggers and cost ~3.7x compute.",
    "handling": "Preregistered SO-3 executed; verdict THIRD_ORDER_MECHANISM_SELECTION_NOT_SUPPORTED.",
    "status": "negative_result_preserved"
+  },
+  {
+   "id": "F-SO4-OVERWRITE",
+   "severity": "execution_failure",
+   "what": "Concurrent process overwrote runner_v6.py before the first SO-4 run, producing 100 errors/salt.",
+   "handling": "Failed attempt preserved; SO-4 v2 re-preregistered with isolated filenames and fresh seeds.",
+   "status": "recovered_with_new_preregistration"
   }
  ]
 }
