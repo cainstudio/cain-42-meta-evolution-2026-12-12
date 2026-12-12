@@ -611,6 +611,23 @@ The HO-17 residual gap was run-length/stateful structure. A small general atom
 class closes it at ~1% cost. First-order, hand-specified, disclosed. The 8-domain
 suite is now ~99.9% solved and therefore **saturated** for this architecture.
 
+## 4ac. Harder distribution-shift suite — 1.000 at 0.25× ops
+
+Same public templates, inputs 24–40 long, values −50..50, hidden 32–56, 16 fresh
+seeds:
+
+| Arm | Solve | Ops | FP |
+|---|---:|---:|---:|
+| ALL + new atoms | **1.0000** | 9,754 | 0 |
+| CM | 0.3672 | 39,570 | 0 |
+
+- **+0.6328** (95% CI +0.5979 to +0.6677), **16/16 wins**, ops **0.2465×**, 0 FP.
+- Per-domain solve 1.00 on all eight.
+
+The programs are exact algorithms, not scale-fitted: longer/wider inputs do not
+break them. This tests input-scale generalization, **not** new function classes;
+the current template suite is saturated.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
