@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Novel function class — zero coverage (2026-12-12):** on eight predeclared functions requiring sorting/selection, number theory, or DP (`inv_count`, `gcd_list`, `prime_count`, `lis_len`, `mode_freq`, `inc_run_longest`, `local_min_count`, `alt_sum`), the architecture solves **0.0000** (CM also 0.0000; 16 seeds; 0 FP) → `NOVEL_CLASS_LIMIT`. The ~100% template-suite result is **catalog coverage, not general synthesis**. Capability is a direct function of the primitive catalog; the recursive layer cannot compensate. External replication remains 0.
+>
 > **Atom transfer boundary (2026-12-12):** the six new atoms produce **0 new solves** on the four LODO domains: ALL 0.7385 vs ALL+atoms 0.7313 (Δ **−0.0073**, 95% CI −0.0285 to +0.0139; 9 wins / 10 losses; ops 1.0341×) → `ATOM_TRANSFER_FAIL`. The +5-point gain on the 8-domain suite is **suite-specific coverage**, not a general primitive improvement. External replication remains 0.
 >
 > **Harder distribution shift (2026-12-12):** same public templates with inputs 24–40 long, values −50..50, hidden 32–56: ALL + new atoms scores **1.0000 vs CM 0.3672** (**+0.6328**, 95% CI +0.5979 to +0.6677; **16/16 wins**) at **0.2465×** ops, 0 FP. The programs are exact algorithms, not scale-fitted. This tests input-scale generalization, **not** new function classes; the template suite is saturated. External replication remains 0.

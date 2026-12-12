@@ -643,6 +643,23 @@ The six atoms produce zero new solves on the LODO family. Their +5-point gain on
 the 8-domain suite is **suite-specific coverage**, not a general primitive
 improvement. The honest boundary of HO-22: a targeted fix, not general reasoning.
 
+## 4ae. Novel function class — zero coverage (decisive boundary)
+
+Eight predeclared functions requiring sorting/selection, number theory, or DP,
+16 fresh seeds:
+
+| Arm | Solve | Ops |
+|---|---:|---:|
+| ALL + new atoms | **0.0000** | 3,049 |
+| CM | **0.0000** | 6,097 |
+
+Per-task solve 0.00 on all eight. **`NOVEL_CLASS_LIMIT`.**
+
+The ~100% template-suite result is **catalog coverage, not general synthesis**.
+On a new function class the architecture has zero capability. This is the
+program's most important boundary: capability is a direct function of the
+primitive catalog; the recursive layer cannot compensate for a missing class.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
