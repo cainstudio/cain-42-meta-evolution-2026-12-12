@@ -1,6 +1,6 @@
 {
  "schema": "cain42.meta.publication_audit.v1",
- "generated_at": "2026-12-12T01:08:21Z",
+ "generated_at": "2026-12-12T01:11:31Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "verified_artifacts": [
   "RSI_SO2_PREREGISTRATION.json",
@@ -22,6 +22,13 @@
   "unbounded compounding",
   "broad intelligence"
  ],
- "external_surfaces": [],
+ "external_surfaces": [
+  "https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12",
+  "https://huggingface.co/datasets/vicentenoriega/cain42-meta-evolution-2026-12-12",
+  "https://huggingface.co/spaces/vicentenoriega/cain42-meta-evolution",
+  "https://cainstudio.online/public-disclosure-2026-12-12-meta.html",
+  "https://mcpgate.online/public-disclosure-2026-12-12-meta.html",
+  "https://clawx.click/public-disclosure-2026-12-12-meta.html"
+ ],
  "note": "Populated by the publication step after live URL checks."
 }

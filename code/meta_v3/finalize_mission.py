@@ -125,7 +125,13 @@ No external replication. Constructed benchmark. Five executed generations
                                 "held-out 5-family transfer in this benchmark"],
              "claims_forbidden": ["AGI", "Level E", "third-order RSI", "external replication",
                                   "unbounded compounding", "broad intelligence"],
-             "external_surfaces": [],
+             "external_surfaces": [
+                 "https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12",
+                 "https://huggingface.co/datasets/vicentenoriega/cain42-meta-evolution-2026-12-12",
+                 "https://huggingface.co/spaces/vicentenoriega/cain42-meta-evolution",
+                 "https://cainstudio.online/public-disclosure-2026-12-12-meta.html",
+                 "https://mcpgate.online/public-disclosure-2026-12-12-meta.html",
+                 "https://clawx.click/public-disclosure-2026-12-12-meta.html"],
              "note": "Populated by the publication step after live URL checks."}
     (OUT / "PUBLICATION_AUDIT.json").write_text(json.dumps(audit, indent=1) + "\n")
 
