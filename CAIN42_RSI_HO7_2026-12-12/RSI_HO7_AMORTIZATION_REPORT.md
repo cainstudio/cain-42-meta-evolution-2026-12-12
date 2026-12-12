@@ -1,91 +1,80 @@
-# RSI-HO-7 AMORTIZATION AND CHEAP-PROXY REPORT
+# RSI-HO-7 — AMORTIZATION ANALYSIS AND ROUND-4 PROXY FALSIFIER
 
-**Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
-**Purpose:** resolve item 1 of the unresolved list — full-lifecycle compute.
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-## 1. The problem
+## 1. Round-4 rule proxy — Top-1 falsified
 
-The cold-start selector passes the **confirmation-only** gate (M2 `0.7341` vs CM
-`0.3790`, +0.3552, `0.9886×` CM ops), but its one-time selection board costs
-**406,352 ops** (6 candidates × 6 dev seeds × 3 generations) = **15.8×** one
-confirmation run. For a single use, it is not compute-matched.
-
-## 2. Break-even ledger
-
-Let `C_cm = 26,015` ops (one CM confirmation run) and the gate be `1.10×`.
-Selection is amortized when:
+A simple structural rule was frozen before the round-4 board:
 
 ```
-selection_cost / N  +  25,720  <=  1.10 * 26,015
-selection_cost / N  <=  2,601.5
-N >= selection_cost / 2,601.5
+cap_rule = agnostic + 0.5*thompson + 0.3*(not racing)
+         + 0.05*screen_k − 0.03*cand_cap + 0.1*plateau
+eligible = cand_cap <= 10 and screen_k <= 6 and max_arity <= 2
 ```
 
-| Selector | One-time selection cost | Break-even uses | Single-use ratio |
-|---|---:|---:|---:|
-| Cold-start board (M2) | 406,352 | **≈156** | **≈16.6×** |
-| HO-6 complexity board (Q1) | ≈126,000 | ≈48 | ≈5.9× |
-| **Structural feature proxy (M2)** | **0** | **0** | **0.9886×** |
-| Fixed Q0 (trivial baseline) | 0 | 0 | 1.0988× |
-| Fixed Q1 (trivial baseline) | 0 | 0 | 1.0526× |
+Round-4 board (8 seeds, 10 new architectures):
 
-## 3. Zero-cost structural proxy
+- Proxy Top-1: **S_B**
+- Board best within compute budget: **S_G**
+- Top-1 match: **False**
+- Capability-proxy Spearman: **0.719** (moderate rank signal, wrong Top-1)
+- No confirmatory run (predeclared stop on Top-1 mismatch).
 
-Rule:
+The rule proxy is better than chance at ranking but not reliable at Top-1 selection. The fully blind end-to-end selector remains **not established**.
+
+## 2. Amortization of board-based selection
+
+The confirmed compute-constrained candidate R2_G beats CM by **+0.1925** at
+**0.9674×** per-task ops. Its selection used a 10-architecture × 8-seed board.
+
+Measured board cost (round 2): **2,187,715 operations** across 80 evaluation
+runs (mean 27,346 per run).
+
+Full-lifecycle ratio for a stream of N downstream tasks:
 
 ```
-prefer sequential_racing AND agnostic_synergy
-tie-break: lower cand_cap, then lower screen_k, then name
+ratio(N) = (board_cost + N * 25,010) / (N * 25,852)
 ```
 
-Applied to the frozen six-candidate pool, this selects
-**`L4_M2_CURRICULUM_RACING`** — **exactly the architecture the 406k-op cold-start
-board selected** — at **zero adaptation ops**. Its confirmation result is the
-already-verified CM pass (`0.7341` vs `0.3790`, `0.9886×`, 0 FP).
+| Stream length N | Full-lifecycle ratio vs CM |
+|---:|---:|
+| 10 | 9.430× |
+| 50 | 2.660× |
+| 100 | 1.814× |
+| 200 | 1.391× |
+| 500 | 1.137× |
+| **639** | **1.100×** |
+| 700 | 1.088× |
+| 1,000 | 1.052× |
+| 2,000 | 1.010× |
 
-**Caveat (must not be hidden):** the rule was induced from the *same* six-candidate
-development board. It is an **in-sample proxy**, not yet an out-of-sample
-validated selector. Matching the board here is necessary but not sufficient.
+**Break-even: N ≈ 639 tasks.**
 
-## 4. Cheap baselines also beat CM — the gate is weak
+For streams shorter than ~639 tasks, board-based selection is not
+compute-matched, even though the selected architecture is more capable per task.
+This is the exact amortization boundary.
 
-On the same 24 fresh seeds:
+## 3. What this means
 
-| Arm | vs CM | 95% CI | p | Ops ratio |
-|---|---:|---|---:|---:|
-| COLDSTART_2GEN (M2) | **+0.3552** | [+0.2970, +0.4133] | ≈0 | 0.9886× |
-| LEVEL2_STATIC_Q0 | **+0.1270** | [+0.0507, +0.2033] | 0.00029 | 1.0988× |
-| LEVEL3_STATIC_Q1 | +0.1002 | [−0.0005, +0.2009] | 0.01975 | 1.0526× |
-| HO6_SELECTED | −0.1171 | [−0.1822, −0.0520] | 0.9999 | 0.7965× |
+- **Capability:** R2_G is a genuine compute-constrained architecture: +0.1925
+  vs CM at 0.9674× per-task ops, 0 FP.
+- **Selection:** the board that found it costs 2.19M ops; it only amortizes over
+  long streams (N≥639).
+- **Blind proxy:** round-2 succeeded (ρ=0.813), round-3 failed (ρ=−0.093),
+  round-4 had ρ=0.719 but wrong Top-1. The proxy is not robust across
+  architecture distributions.
+- **No fully blind, short-stream, compute-matched selector is established.**
 
-Q0 — a fixed Level-2 greedy architecture with **zero selection cost** — beats CM
-at `1.0988×`, just inside the gate. Q1 is positive but its CI low is `−0.0005`,
-so it fails the strict CI-low rule by a hair.
+## 4. Next experiment
 
-This means "beats CM" is a **weak** gate: a trivial fixed baseline passes it. The
-meaningful comparison is against the **strongest baseline at matched compute**
-(Q0/Q1), where the cold-start M2 is the only arm with a large, robust margin.
+A **cheap screening proxy** that reduces board cost by an order of magnitude
+(e.g., 2 architectures × 4 seeds, sequential halving) while preserving Top-1
+accuracy, tested on a fresh architecture distribution and confirmed against CM.
+That is the only path to short-stream compute parity without changing the gate.
 
-## 5. What is now resolved vs unresolved
+## 5. Evidence
 
-- **Resolved (accounting):** a zero-cost structural proxy reproduces the
-  expensive selector's choice on the frozen pool, so the *single-use*
-  full-lifecycle ratio can be `0.9886×` **if** the proxy is accepted.
-- **Unresolved (validity):** the proxy is in-sample. It must be tested on a
-  **fresh candidate pool** it has never seen.
-- **Unresolved (external):** 0 unaffiliated replications.
-- **Unresolved (partial endpoints):** V5 8-gen `+0.599` and L4−L3 `+0.117`
-  remain 2/4-endpoint partial results.
-
-## 6. Exact next experiment (preregistered design)
-
-1. Generate **8–12 new candidate architectures** not present in the frozen pool.
-2. Apply the structural proxy **blind** (no cold-start board for these candidates).
-3. Run the cold-start board on the new pool (oracle ranking).
-4. Measure **Top-1 accuracy** and **rank correlation** of the proxy vs the board.
-5. Confirm the selected candidate against CM on fresh drand seeds.
-
-Pass condition: proxy Top-1 equals the board's Top-1 on the fresh pool, and the
-selected candidate beats CM at ≤1.10× ops. Falsifier: proxy accuracy at chance.
-
-No threshold is lowered. External replications remain **0**.
+- `RSI_HO7_RULE_PROXY_ROUND4.json`
+- `RSI_HO7_PROXY_ROUND2.json` (board cost, R2_G selection)
+- `RSI_HO7_R2G_RESULTS.json` (confirmed +0.1925 at 0.9674×)
+- External replication: **0**

@@ -146,6 +146,18 @@ supported on fresh seeds (+0.1925 at 0.9674×, 0 FP), but its selection used
 **measured board ops**, not a blind op-cost proxy. End-to-end blind selection is
 not established.
 
+## 4f. Round-4 rule proxy and amortization boundary
+
+- Round-4 simple rule proxy: Spearman **0.719**, but Top-1 **mismatch**
+  (selected S_B; board best within budget S_G). No confirm run.
+- Board-based selection cost: **2,187,715 ops** for 10 architectures × 8 seeds.
+- R2_G per-task advantage: +0.1925 at 0.9674× CM.
+- Full-lifecycle break-even for board selection: **N ≈ 639 tasks**.
+  For streams shorter than ~639, board selection is not compute-matched.
+
+Thus capability selection works, but short-stream compute parity and robust
+blind proxy selection remain unresolved.
+
 ## 5. Honest bottom line
 
 The V5 campaign materially changes the picture: there is now a **reproducible

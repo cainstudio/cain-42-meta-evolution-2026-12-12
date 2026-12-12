@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **RSI-HO-7 round 4 + amortization (2026-12-12):** rule proxy Spearman **0.719** but **Top-1 mismatch**; board selection breaks even only at **N≈639** downstream tasks. R2_G remains **+0.1925 at 0.9674×** per-task, 0 FP. Short-stream compute parity and robust blind selection remain unresolved.
+>
 > **RSI-HO-7 fully blind proxy (round 3, 2026-12-12):** **FAILED** out-of-sample — Top-1 mismatch, capability proxy Spearman **−0.093** (chance), ops proxy **0.515**. No confirmatory run. R2_G remains supported (+0.1925 at 0.967×) but its selection used measured board ops.
 >
 > **RSI-HO-7 proxy (2026-12-12):** out-of-sample structural proxy predicts architecture capability rank (**Spearman 0.813**, Top-1 match). Capability Top-1 R2_B beat CM by +0.4013 but cost 1.150× ops. Compute-constrained candidate **R2_G beats CM +0.1925 (95% CI +0.1281 to +0.2568) at 0.9674× ops, 0 FP** → `PROXY_R2G_SUPPORTED`. Full blind op-cost proxy remains open.
