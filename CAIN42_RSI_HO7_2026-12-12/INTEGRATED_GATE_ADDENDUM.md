@@ -459,6 +459,22 @@ This establishes that the evidence is independently runnable and re-executable.
 It does **not** establish external replication: no unaffiliated team has executed
 the kit. The external replication count remains **0**.
 
+## 4u. Depth-4 composition — not supported at equal budget
+
+Equal-budget test (24 fresh seeds, 42 tasks):
+
+| Arm | Solve | Ops | FP | d4 solves |
+|---|---:|---:|---:|---:|
+| A: engine budget 1000 | **0.7688** | 24,819 | 0 | 0 |
+| B: engine 600 + depth-4 (400 ops) | 0.6131 | 23,787 | 0 | 54 |
+
+- B − A: **−0.1558** (95% CI −0.1834 to −0.1281), **0/24 wins**.
+- Ops ratio 0.9584× → **`DEPTH4_NOT_SUPPORTED`**.
+
+Depth-4 does solve 54 instances, but the engine's curated depth-3 recipes are far
+more efficient per op. "Composition is load-bearing" does not imply "more depth
+is better": the value is in **targeted** composition, not brute depth.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

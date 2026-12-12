@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Depth-4 composition (2026-12-12):** equal-budget test — engine budget 1000 vs engine 600 + depth-4 chains (400 ops). A scores **0.7688**, B **0.6131** (B − A **−0.1558**, 95% CI −0.1834 to −0.1281, **0/24 wins**, ops 0.9584×) → `DEPTH4_NOT_SUPPORTED`. Depth-4 solves 54 instances, but curated depth-3 search is more efficient per op. Composition is load-bearing; **brute depth is not** the answer. External replication remains 0.
+>
 > **Reproduction kit v2 (2026-12-12, tested):** the earlier kit was non-functional (wrong paths, new seeds). v2 provides `verify_all.sh` (offline, zero CAIN imports → **ALL VERIFIERS PASS**) and `reproduce_strongest.sh` (re-executes E4 and M2 with the **frozen drand seeds** into a sandbox → **REPRODUCTION MATCH**: E4 +0.6040 at 0.9227×, M2 +0.4355 at 0.9621×). This makes the evidence independently runnable; it is **not** an external replication. Unaffiliated external replications remain **0**.
 >
 > **Ablation replication (2026-12-12):** on the broader 8-domain set with 16 fresh seeds, FULL 0.6387 → −composition **0.1250** (Δ **−0.5137**), EMPTY 0.0000. The load-bearing role of composition replicates with a larger effect; on these domains the no-lever arm has zero search candidates. The compositional-depth direction is being pursued in the parallel v9 lineage and is not claimed here.
