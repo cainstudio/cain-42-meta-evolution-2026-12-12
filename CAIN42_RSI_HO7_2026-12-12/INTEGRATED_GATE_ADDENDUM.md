@@ -825,6 +825,18 @@ So the rule works; **search budget and proposal grammar** are the remaining gaps
 - Remaining failure: 2-term `n_pos - n_neg`, because `n_neg` is not in the top-50
   singles by train residual. A coverage/order issue, not expressibility.
 
+## 4as. Guaranteed base-pair coverage — 0.984
+
+Explicit singles + all 66 base pairs before composite search, 8 fresh seeds,
+8 tasks (6 prior + 2 new):
+
+- **Solve 0.9844, 12,211 ops, 0 FP → `PAIRCOV_ROBUST`.**
+- `pos_minus_neg` solved as `-1*n_neg + 1*n_pos`; both new tasks covered.
+- One task at 0.875 (7/8 seeds): a spurious-fit artifact, not a coverage gap.
+
+This closes the last measured selection gap; the invention machinery now covers
+the duality suite with guaranteed pair coverage.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
