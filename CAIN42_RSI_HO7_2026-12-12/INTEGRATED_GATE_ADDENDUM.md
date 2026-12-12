@@ -628,6 +628,21 @@ The programs are exact algorithms, not scale-fitted: longer/wider inputs do not
 break them. This tests input-scale generalization, **not** new function classes;
 the current template suite is saturated.
 
+## 4ad. New atoms do not transfer to the LODO family
+
+24 fresh seeds, 40 tasks:
+
+| Arm | Solve | Ops | New solves |
+|---|---:|---:|---:|
+| ALL | 0.7385 | 13,718 | 0 |
+| ALL + new atoms | 0.7313 | 14,186 | 0 |
+
+- **−0.0073** (95% CI −0.0285 to +0.0139), 9/10, ops 1.0341× → **`ATOM_TRANSFER_FAIL`**.
+
+The six atoms produce zero new solves on the LODO family. Their +5-point gain on
+the 8-domain suite is **suite-specific coverage**, not a general primitive
+improvement. The honest boundary of HO-22: a targeted fix, not general reasoning.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

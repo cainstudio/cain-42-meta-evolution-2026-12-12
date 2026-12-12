@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Atom transfer boundary (2026-12-12):** the six new atoms produce **0 new solves** on the four LODO domains: ALL 0.7385 vs ALL+atoms 0.7313 (Δ **−0.0073**, 95% CI −0.0285 to +0.0139; 9 wins / 10 losses; ops 1.0341×) → `ATOM_TRANSFER_FAIL`. The +5-point gain on the 8-domain suite is **suite-specific coverage**, not a general primitive improvement. External replication remains 0.
+>
 > **Harder distribution shift (2026-12-12):** same public templates with inputs 24–40 long, values −50..50, hidden 32–56: ALL + new atoms scores **1.0000 vs CM 0.3672** (**+0.6328**, 95% CI +0.5979 to +0.6677; **16/16 wins**) at **0.2465×** ops, 0 FP. The programs are exact algorithms, not scale-fitted. This tests input-scale generalization, **not** new function classes; the template suite is saturated. External replication remains 0.
 >
 > **New primitive class (2026-12-12):** six **predeclared** run-length/stateful atoms (`rle_lengths`, `rle_values`, `ewma_3`, `ewma_5`, `cusum_pos`, `cusum_neg`), composed with the frozen reducers, raise the 8-domain solve from **0.9424 to 0.9980** (+0.0557, 95% CI +0.0482 to +0.0631; **16/16 wins**) at **1.0092×** ops, 0 FP; replication **+0.0475** (95% CI +0.0410 to +0.0540; **24/24**) at 1.0077×. Pooled 40 seeds: **0.947 → 0.998, +0.0507 at ~1.008×**, 40/40 wins. The HO-17 coverage gap was run-length/stateful structure. First-order, hand-specified; the 8-domain suite is now **saturated** (~99.9%). External replication remains 0.
