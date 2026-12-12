@@ -233,6 +233,27 @@ The Level-5 plateau is **not** an artifact of the 850 task budget. L5 discovers
 no more useful levers than L4 (5.59 vs 5.66) and does not transfer better.
 Higher-order gain beyond Level 4 remains **not established**.
 
+## 4j. HO7-M2 compute gate repaired — strongest capability result, now under budget
+
+Frozen M2@850: +0.4182 but **1.1206×** → NOT_SUPPORTED (preserved).
+
+New variant M2_AB600 (task budget 600, meta 5200), 48 fresh seeds:
+
+| Arm | Unseen-5 | Full ops | FP |
+|---|---:|---:|---:|
+| **M2_AB600** | **0.7882** | 25,241 | 0 |
+| COMPUTE_MATCHED | 0.3527 | 26,236 | 0 |
+
+- **+0.4355** (95% CI +0.3874 to +0.4837), **46/48 wins**, ops **0.9621×**, 0 FP.
+- Internal replication, 48 disjoint seeds: **+0.4221** (CI +0.3824 to +0.4618),
+  **46/48 wins**, ops **0.9774×**, 0 FP.
+- Pooled 96 seeds: **+0.4288 at 0.9698× ops, 92/96 wins, 0 FP**.
+- Verdict: **`HO7_M2_AB600_BEATS_CM_PASS`** / **`HO7_M2_AB600_REPLICATED`**.
+
+The adaptive per-task budget is now validated on two independent architecture
+families (HO5 L4 and HO7 M2). It is an efficiency primitive, not a capability
+invention: it removes redundant search.
+
 ## 5. Honest bottom line
 
 The V5 campaign materially changes the picture: there is now a **reproducible

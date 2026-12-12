@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **HO7-M2 repair (2026-12-12):** `M2_AB600` (task budget 600) beats the compute-matched nonrecursive control by **+0.4355** (95% CI +0.3874 to +0.4837; **46/48 wins**) at **0.9621×** ops, 0 FP. Internal replication on 48 disjoint seeds: **+0.4221** (95% CI +0.3824 to +0.4618; **46/48**) at **0.9774×**, 0 FP. Pooled 96 seeds: **+0.4288 at 0.9698×, 92/96 wins, 0 FP**. The frozen M2@850 failure (1.1206×) is preserved. External replication remains 0.
+>
 > **HO5 Level-5 check (2026-12-12):** under the same adaptive budget, L5 − L4 = **+0.00098** (95% CI −0.0010 to +0.0030; **1/32 wins**), ops 0.9869×. The Level-5 plateau is **robust**, not an artifact of the task budget. Higher-order gain beyond Level 4 remains **not established**.
 >
 > **HO5-E4 repair (2026-12-12):** a new variant `L4_AB720` (frozen L4 architecture, task budget 720) passes the frozen E4 gate: **+0.6040** vs the universal compute-matched nonrecursive control (95% CI +0.5559 to +0.6521; **32/32 wins**) at **0.9227×** ops, 0 FP. Internal replication on 32 disjoint seeds: **+0.6162** (95% CI +0.5894 to +0.6430; **32/32**) at **0.9233×**, 0 FP. Pooled 64 seeds: **+0.6101 at 0.9230×, 64/64 wins, 0 FP**. The frozen L4@850 E4 failure (1.0508×) is preserved unchanged. L5−L4 remains 0. External replication remains 0.
