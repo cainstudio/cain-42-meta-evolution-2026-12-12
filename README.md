@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **MDL selector — selector line closed (2026-12-12):** MDL ranking over 30 exact fits gives **0.7917** at 11,984 ops/task (0 FP), identical coverage to HO-50 at 20% more compute. Six selector variants are now tested (greedy 0.50, hierarchical 0.63–0.83, OMP 0.77, agreement 0.73, bootstrap 0.71, MDL 0.79); **none reaches 0.90**. The preregistered falsifier is met: **the selector line is closed**. The limit is small-sample selection (~22 visible examples). Best: HO-50, 0.792 at ~10k ops/task. External replication remains 0.
+>
 > **Bootstrap-ensemble selector (2026-12-12):** collecting exact fits and choosing the most coefficient-stable across 5 bootstrap refits gives **0.7083** at 14,314 ops/task (0 FP), **worse** than HO-50 (0.792). Five selector variants are now measured (greedy 0.50, hierarchical 0.63–0.83, OMP 0.77, agreement 0.73, bootstrap 0.71); the simplest top-60 first-fit is best. Selector tuning has reached diminishing returns under ~22 visible examples. External replication remains 0.
 >
 > **Selector stabilization attempt (2026-12-12):** ranking by holdout agreement plus tighter coefficients did **not** help. v1 exhausted the budget in the prefilter (0/6, 24k ops/task); v2 (top-200 shortlist) reached only **0.729** at 11,222 ops/task, below HO-50 (0.792), with `tree_flag` 1.00→0.75 and `deg_var` 0.25→0.00. **HO-50 remains the best measured configuration**; no threshold was changed. External replication remains 0.

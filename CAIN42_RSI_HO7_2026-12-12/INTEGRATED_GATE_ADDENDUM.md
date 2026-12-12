@@ -969,6 +969,18 @@ Five selector variants now measured (greedy 0.50, hierarchical 0.63–0.83, OMP
 best at 0.79. **Selector tuning has reached diminishing returns under ~22 visible
 examples.**
 
+## 4bf. MDL selector — 0.792, selector line closed
+
+MDL ranking over 30 exact fits: **0.7917, 11,984 ops/task, 0 FP → `MDL_PARTIAL`**.
+Identical coverage to HO-50 at 20% more compute.
+
+Six selector variants tested (greedy 0.50, hierarchical 0.63–0.83, OMP 0.77,
+agreement 0.73, bootstrap 0.71, MDL 0.79); **none reaches 0.90**. The
+preregistered falsifier is met: **the selector line is closed**. The limit is
+small-sample selection, not selection algorithm.
+
+Best configuration remains **HO-50: 0.792 at ~10k ops/task**.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
