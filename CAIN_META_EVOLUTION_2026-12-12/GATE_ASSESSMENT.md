@@ -9,6 +9,7 @@ Status: **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED*
 | C. Knowledge inheritance | **SUPPORTED (narrow)** | FULL − NO_INHERITANCE +0.1273 (A) / +0.1591 (B) | Failure-memory ablation was null; inheritance benefit is operator/policy persistence |
 | D. Meta-discovery transfer | **SUPPORTED (bounded)** | Held-out 5-family benchmark; FULL vs frozen/control/human | One constructed substrate; no broad-intelligence claim |
 | E. Second-order recursive improvement | **SUPPORTED (bounded scope)** | Mechanism acquisition after recurring failure; FULL − NO_V5 +0.2318 both salts; gen gain +0.1818/+0.2227 | Exactly the definition in `RSI_SO2_PREREGISTRATION.md`; not third-order |
+| E2. Third-order mechanism selection | **NOT SUPPORTED** | Preregistered SO-3: adaptive trigger selection 0.8712/0.8788 vs fixed 0.8788/0.8939; 3.6–3.8× compute | No third-order claim; exact boundary preserved |
 | F. Generational compounding | **PARTIAL** | Two acquisitions (V5, V6); process curve is stepwise, then plateaus | No smooth acceleration; 5 executed generations |
 | G. Cross-domain transfer | **PARTIAL** | 11 held-out tasks, 5 families, per-family differences | Same benchmark family authorship; not external |
 | H. Autonomous scientific discovery | **PARTIAL / SCAFFOLD** | One executed observe→hypothesis→experiment→revise→inherit loop | Not an independent scientist; no autonomous paper/peer review |

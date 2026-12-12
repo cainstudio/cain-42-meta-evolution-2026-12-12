@@ -48,6 +48,22 @@ mechanism evolution in a bounded experimental scope.
   were null.
 - AGI, Level E, or independent external validation.
 
+## RSI-SO-3 boundary — third-order not supported
+
+The preregistered SO-3 campaign tested whether CAIN can improve the mechanism
+that decides **when** to add a new primitive-invention mechanism. The adaptive
+arm ran a pilot over recurrence triggers 1/2/3, charged the pilot compute, and
+then ran the 5-generation loop.
+
+Result: **THIRD_ORDER_MECHANISM_SELECTION_NOT_SUPPORTED** on both salts.
+Adaptive final: 0.8712 (A) / 0.8788 (B); best fixed: 0.8788 (A) / 0.8939 (B).
+Adaptive used **3.6–3.8×** the fixed-trigger total operations because the pilot
+experiments were expensive and noisy. No third-order claim is made.
+
+This is the exact boundary: CAIN can add new primitive-invention mechanisms
+(SO-2, supported), but it does not yet reliably improve the policy that chooses
+when/how to improve the improver (SO-3, not supported).
+
 ## Gate-by-gate assessment
 
 See `GATE_ASSESSMENT.md` for gates A–J. Summary: first-order, bounded
@@ -64,6 +80,22 @@ executed **5 generations**. This was discovered after the confirmatory results
 were complete. No code or result was changed. Five generations exceeds the
 mission minimum, and P5 is computed as gen5 minus gen1. No sixth-generation
 claim is made.
+
+## RSI-SO-3 boundary — third-order not supported
+
+The preregistered SO-3 campaign tested whether CAIN can improve the mechanism
+that decides **when** to add a new primitive-invention mechanism. The adaptive
+arm ran a pilot over recurrence triggers 1/2/3, charged the pilot compute, and
+then ran the 5-generation loop.
+
+Result: **THIRD_ORDER_MECHANISM_SELECTION_NOT_SUPPORTED** on both salts.
+Adaptive final: 0.8712 (A) / 0.8788 (B); best fixed: 0.8788 (A) / 0.8939 (B).
+Adaptive used **3.6–3.8×** the fixed-trigger total operations because the pilot
+experiments were expensive and noisy. No third-order claim is made.
+
+This is the exact boundary: CAIN can add new primitive-invention mechanisms
+(SO-2, supported), but it does not yet reliably improve the policy that chooses
+when/how to improve the improver (SO-3, not supported).
 
 ## Gate-by-gate assessment
 

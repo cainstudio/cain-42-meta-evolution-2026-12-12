@@ -1,6 +1,6 @@
 {
  "schema": "cain42.meta.deviations.v1",
- "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "D1": {
   "what": "The preregistration text specified 6 generations, but the frozen runner constant was GENS=5. The confirmatory run therefore executed 5 generations.",
   "when_found": "while assembling the final report, after confirmatory results were complete",
@@ -14,9 +14,9 @@
   "impact": "None on the primary decision; recorded for completeness."
  },
  "D3": {
-  "what": "RSI-SO-3 was preregistered but not executed.",
-  "when_found": "by design",
-  "handling": "No SO-3 claim is made. It remains blocked by resource isolation and is documented.",
-  "impact": "The supported claim is second-order mechanism evolution (SO-2), not third-order improvement."
+  "what": "RSI-SO-3 was executed and returned THIRD_ORDER_MECHANISM_SELECTION_NOT_SUPPORTED.",
+  "when_found": "after preregistered confirmatory execution",
+  "handling": "Reported as a preserved null: the adaptive trigger pilot cost 3.6-3.8x the fixed-trigger compute and did not improve final process capability.",
+  "impact": "No third-order claim. SO-2 remains the highest supported level."
  }
 }

@@ -1,0 +1,200 @@
+{
+ "schema": "cain42.meta.rsi_so3.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study": "RSI-SO-3: can CAIN improve the mechanism that decides when/how to improve the meta-discovery mechanism?",
+ "frozen_at": "2026-12-12T05:02:17Z",
+ "designer_disclosure": "Trigger-selection policies designed by Claude from development seeds only. Confirm seeds drawn after this freeze. No code/verifier changes after this point.",
+ "development_disclosure": {
+  "summary": {
+   "FIXED_TRIGGER_1": {
+    "n": 6,
+    "final_process_solve": 0.9242,
+    "process_gain": 0.0,
+    "total_ops": 61777.5,
+    "v5_unlock_rate": 1.0,
+    "v6_unlock_rate": 1.0,
+    "false_positives": 0,
+    "triggers": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "FIXED_TRIGGER_2": {
+    "n": 6,
+    "final_process_solve": 0.9242,
+    "process_gain": 0.1212,
+    "total_ops": 64407.7,
+    "v5_unlock_rate": 1.0,
+    "v6_unlock_rate": 1.0,
+    "false_positives": 0,
+    "triggers": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "FIXED_TRIGGER_3": {
+    "n": 6,
+    "final_process_solve": 0.8939,
+    "process_gain": 0.3485,
+    "total_ops": 68466.3,
+    "v5_unlock_rate": 1.0,
+    "v6_unlock_rate": 1.0,
+    "false_positives": 0,
+    "triggers": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   "ADAPTIVE_TRIGGER": {
+    "n": 6,
+    "final_process_solve": 0.9091,
+    "process_gain": 0.2727,
+    "total_ops": 67680.8,
+    "v5_unlock_rate": 1.0,
+    "v6_unlock_rate": 1.0,
+    "false_positives": 0,
+    "triggers": [
+     3,
+     2,
+     2,
+     3,
+     3,
+     3
+    ]
+   },
+   "RANDOM_TRIGGER": {
+    "n": 6,
+    "final_process_solve": 0.9242,
+    "process_gain": 0.197,
+    "total_ops": 64963.2,
+    "v5_unlock_rate": 1.0,
+    "v6_unlock_rate": 1.0,
+    "false_positives": 0,
+    "triggers": [
+     3,
+     1,
+     1,
+     1,
+     2,
+     3
+    ]
+   },
+   "NO_V5_EVOLUTION": {
+    "n": 6,
+    "final_process_solve": 0.6515,
+    "process_gain": 0.0,
+    "total_ops": 87070.8,
+    "v5_unlock_rate": 0.0,
+    "v6_unlock_rate": 0.0,
+    "false_positives": 0,
+    "triggers": [
+     999,
+     999,
+     999,
+     999,
+     999,
+     999
+    ]
+   }
+  },
+  "dev_seeds": 6,
+  "note": "Adaptive pilot did not beat the best fixed trigger on development; confirmatory test proceeds to establish the boundary."
+ },
+ "arms": [
+  "FIXED_TRIGGER_1",
+  "FIXED_TRIGGER_2",
+  "FIXED_TRIGGER_3",
+  "ADAPTIVE_TRIGGER",
+  "RANDOM_TRIGGER",
+  "NO_V5_EVOLUTION"
+ ],
+ "primary": [
+  {
+   "id": "P1",
+   "treatment": "ADAPTIVE_TRIGGER",
+   "control": "FIXED_TRIGGER_1",
+   "metric": "final_process_solve",
+   "sesoi": 0.03
+  },
+  {
+   "id": "P2",
+   "treatment": "ADAPTIVE_TRIGGER",
+   "control": "FIXED_TRIGGER_2",
+   "metric": "final_process_solve",
+   "sesoi": 0.03
+  },
+  {
+   "id": "P3",
+   "treatment": "ADAPTIVE_TRIGGER",
+   "control": "RANDOM_TRIGGER",
+   "metric": "final_process_solve",
+   "sesoi": 0.03
+  }
+ ],
+ "compute_gate": "ADAPTIVE total_ops (including pilot experiments) / control total_ops <= 1.30",
+ "decision_rule": "P1 and P2 must pass on BOTH salts (mean >= SESOI, CI low > 0, compute ratio <= 1.30, zero treatment FP), Holm across P1-P3. Otherwise THIRD_ORDER_MECHANISM_SELECTION_NOT_SUPPORTED.",
+ "pass_verdict": "THIRD_ORDER_MECHANISM_SELECTION_SUPPORTED",
+ "fail_verdict": "THIRD_ORDER_MECHANISM_SELECTION_NOT_SUPPORTED",
+ "salts": {
+  "A": {
+   "drand_round": 6720689,
+   "randomness": "1bfc291496e4acc68a6cba451e200e3d5a18e70ccbf291af703db48e75698f6f",
+   "seeds": [
+    924102,
+    907972,
+    938733,
+    923722,
+    938043,
+    982890,
+    960040,
+    936984,
+    926674,
+    970088,
+    970856,
+    922915
+   ]
+  },
+  "B": {
+   "drand_round": 6720690,
+   "randomness": "37c94e53c2b3d4d6582a4a1f377c88e8f64ae5fcdbb088cc49e593b5ac18ad55",
+   "seeds": [
+    988321,
+    1028946,
+    970456,
+    1035221,
+    970829,
+    1035934,
+    1004984,
+    958593,
+    978859,
+    975056,
+    956210,
+    1010190
+   ]
+  }
+ },
+ "seed_derivation": "SHA256('so3'||randomness||uint32_be(i))[:4] mod 90000 + offset (A:900000 B:950000)",
+ "stopping_rule": "every (arm, seed) once; n=12 per salt; no optional stopping",
+ "hashed_files": {
+  "cain/meta_v3/runner_v4.py": "78a730082302de82c631ba6567355413444286564392d6b55e67e7d8f8a631c3",
+  "cain/meta_v3/run_experiment_v4.py": "b82c217932eecc9b18f75b1c9eff73aaf79c444a9df10313695dbb1fafbc8e46",
+  "cain/meta_v3/runner.py": "d572f80ea73c91a219817b6c75c85b52814588c5db958abcadb07e84ef49dff5",
+  "cain/meta_v3/ops.py": "9399df43ba4f7b48ab0e5616de6b64fd50992774efbad98d353ef6d436650e0a",
+  "cain/meta_v3/policy.py": "67c2d6789dc605c5ff528768a9b4621ef6178558c0c94246731e6f4abb2f6707",
+  "cain/meta_v3/ext3.py": "5461033be218d4d096b7cd713808266d5864d86b1f3a22bfb6da0f70031adb97",
+  "cain/meta_v3/inventor_v5.py": "f68712b61147dc7815fa296cd5d316254b01692ec53227ac62acb1e46241fe32",
+  "CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_DEV.json": "4f990d8b24d9af62cb2076f0faa1d19647871e8adb574c0fe0ad59940e0f3fcd"
+ }
+}

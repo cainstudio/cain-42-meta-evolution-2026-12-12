@@ -36,6 +36,13 @@
    "what": "Constructed 5-family benchmark authored by the same team.",
    "handling": "Stated as a limit; no broad-intelligence claim.",
    "status": "open"
+  },
+  {
+   "id": "F-SO3-NULL",
+   "severity": "null_result",
+   "what": "Adaptive selection of the V5/V6 recurrence trigger did not beat fixed triggers and cost ~3.7x compute.",
+   "handling": "Preregistered SO-3 executed; verdict THIRD_ORDER_MECHANISM_SELECTION_NOT_SUPPORTED.",
+   "status": "negative_result_preserved"
   }
  ]
 }

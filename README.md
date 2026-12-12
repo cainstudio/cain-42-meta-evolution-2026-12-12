@@ -13,6 +13,8 @@
 > - False positives: **0**
 > - Verdict: **SECOND_ORDER_MECHANISM_EVOLUTION_SUPPORTED**
 >
+> **RSI-SO-3 boundary:** the preregistered third-order test (adaptive selection of the improvement trigger) is **NOT SUPPORTED**. Adaptive used 3.6–3.8× the compute of fixed triggers and did not improve final process capability. No third-order claim is made.
+>
 > This is **not** third-order RSI, not AGI, and not externally replicated. The
 > HDA-1 +0.0756/+0.0589 and V2 +0.1389/+0.1478 are first-order task-solving
 > gains and are not conflated with this process result.
@@ -47,7 +49,8 @@ are charged.
 | `verify_independent.py` | Zero-CAIN-import verifier |
 | `CAIN_META_EVOLUTION_BASELINE/` | HDA-1/V2/RSI-SO-1 baseline audit and recalculation |
 | `CAIN_META_EVOLUTION_2026-12-12/DEVIATIONS.json` | D1: 5 executed generations vs 6 in prereg text; no 6th-gen claim |
-| `CAIN_META_EVOLUTION_2026-12-12/FAILURE_REGISTER.json` | Nulls, blocked SO-3, control FP, limits |
+| `CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_REPORT.md` | Third-order boundary: trigger selection not supported |
+| `CAIN_META_EVOLUTION_2026-12-12/FAILURE_REGISTER.json` | Nulls, SO-3 failure, control FP, limits |
 
 ## Reproduction
 
