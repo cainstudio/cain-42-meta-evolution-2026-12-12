@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Catalog coverage ceiling (2026-12-12):** with all 10 levers and exhaustive search, the engine saturates at **0.8512** on the protected 5-domain set (budget 3,000 and 6,000 both spend 11,738 ops and give the same solve → candidate space exhausted). Meta-discovered maps reach only 0.57–0.79, so the **discovery gap** is the main opportunity; ~15% of tasks are unreachable with the current atoms (8 templates). The unreachable IDs are protected evaluation tasks, so no primitive is designed to them. External replication remains 0.
+>
 > **Learned sub-program library (2026-12-12):** mining 6 recurring compositions from 4 dev seeds and adding them as reusable atoms gives **0.6290** vs engine-1000 **0.7599** (Δ −0.1310) at 0.739× ops — higher capability per op (+12%) but lower absolute capability. Equal-op top-up (engine 600 + library + engine to 1000) still trails: **0.7093 vs 0.7778** (Δ −0.0685, 95% CI −0.0922 to −0.0447; 2/24 wins, ops 0.9882×) → `TOPOUT_NOT_SUPPORTED`. The mined compositions are largely redundant with the engine's own search. External replication remains 0.
 >
 > **Depth-4 composition (2026-12-12):** equal-budget test — engine budget 1000 vs engine 600 + depth-4 chains (400 ops). A scores **0.7688**, B **0.6131** (B − A **−0.1558**, 95% CI −0.1834 to −0.1281, **0/24 wins**, ops 0.9584×) → `DEPTH4_NOT_SUPPORTED`. Depth-4 solves 54 instances, but curated depth-3 search is more efficient per op. Composition is load-bearing; **brute depth is not** the answer. External replication remains 0.

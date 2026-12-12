@@ -494,6 +494,27 @@ compositions are largely redundant with the engine's own search, and a fresh
 top-up pass pays rediscovery cost. Learned abstraction, as implemented, is **not
 supported**.
 
+## 4w. Catalog coverage ceiling — exhaustive at 0.8512
+
+All 10 levers enabled, protected 5-domain set (42 tasks, 4 seeds):
+
+| Budget | Solve | Ops | Unsolved templates |
+|---:|---:|---:|---:|
+| 1,000 | 0.8452 | 9,847 | 9 |
+| 3,000 | **0.8512** | 11,738 | 8 |
+| 6,000 | **0.8512** | 11,738 | 8 |
+
+Ops and solve are identical at 3,000 and 6,000 → the candidate space is
+**exhausted**. Two gaps:
+
+- **Discovery gap (large):** meta search reaches 0.57–0.79 with 4–5 levers, while
+  all levers reach 0.8512. Most of the loss is lever discovery, not atoms.
+- **Coverage gap (~15%):** eight templates are unreachable at any budget.
+
+Integrity boundary: the unreachable IDs are protected evaluation tasks; primitives
+will **not** be designed to them. New atoms must follow public domain-level
+structure only.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
