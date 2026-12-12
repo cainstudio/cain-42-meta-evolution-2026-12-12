@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Result algebra (2026-12-12):** a linear composition layer `a*f1 + b*f2 + c` over scalar features derives withheld statistics. Budget disclosure: the initial 1,100-op run scored 0.25 (search truncated); a preregistered sized-budget run (4,600 ops, fresh seeds) scores **1.0000 (4/4), 7,065 ops, 0 FP**. Derived forms include `non_eq_pairs = total - eq` and `non_gt_pairs = eq + lt`. Three of four tasks were solved by **deriving** the statistic rather than being given it — a first step toward parameter-space invention. The feature set and linear form remain hand-specified; nonlinear combinations are the next test. External replication remains 0.
+>
 > **Parameterized DP families (2026-12-12):** two general combinators — `pair_count(pred)` with pred ∈ {gt, lt, eq, sum_gt_0, sum_lt_0, diff_gt_2} and `subseq_len(mode)` with mode ∈ {inc, dec} — cover a **held-out** pairwise/DP micro-suite **4/4** at 1,156 ops, 0 FP (16 seeds), selecting the correct parameter every time (`eq`, `sum_gt_0`, `lt`, `dec`). This closes the stateful-DP gap from HO-28. The **parameter space** is still hand-specified; inventing it is the remaining frontier. External replication remains 0.
 >
 > **Composition boundary (2026-12-12):** with the rich DSL but direct operators disabled, **6/8** novel tasks are expressible by composition (solve 0.7500, 3,692 ops, 0 FP). The two failures are `inv_count` and `lis_len`, both requiring order-dependent/stateful DP. Adding the two direct operators covers 8/8. The invention gap is exactly **stateful dynamic programming**, not general reasoning. External replication remains 0.

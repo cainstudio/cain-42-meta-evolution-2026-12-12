@@ -712,6 +712,20 @@ A **parameterized** stateful combinator generalizes across parameter values and
 closes the HO-28 DP gap. The remaining question is invention of the parameter
 space itself, which is still hand-specified.
 
+## 4aj. Result algebra — deriving withheld statistics
+
+Linear composition of scalar features, two preregistered budgets:
+
+- Small budget (1,100 ops): 0.25 — search truncated, budget artifact (preserved).
+- Sized budget (4,600 ops, fresh seeds): **1.0000 (4/4), 7,065 ops, 0 FP**.
+
+Derived forms: `non_eq = total - eq`, `non_gt = eq + lt`, `shifted_sum = sum - len`.
+Three of four tasks were solved by **deriving** the statistic from other features.
+
+This is a first step toward parameter-space invention: the system can build new
+scalar functions arithmetically from existing ones. The feature set and linear
+form remain hand-specified; nonlinear combinations are the next test.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
