@@ -276,6 +276,26 @@ Pooled 96 seeds: **+0.2021 at 0.6910× ops, 72/96 wins, 0 FP.**
 Annealed per-generation budgets (850→720→600) gave no dev advantage and were
 not promoted. Preserved in `RSI_HO7_ANNEAL_DEV.json`.
 
+## 4l. SBAB failure and the selection measurement-power limit
+
+SBAB (2→1→2→3 seeds staged board at meta 2400 / task 720) cost **0.4537×** the
+full board but selected V_K (0.482) instead of the oracle V_A (0.574):
+**Top-1 mismatch**.
+
+Quantified cause (from the full 12×8 board):
+
+- pooled within-arm across-seed SD of solve: **0.181**;
+- binomial floor at 42 tasks: 0.077 → instance-difficulty variance dominates;
+- median paired-difference SD: **0.156**;
+- 95% CI half-width at 2/3/8 seeds: **0.250 / 0.204 / 0.125** — as large as the
+  whole between-arm spread (0.247) at low seed counts;
+- seeds per arm needed for 80% power: **~569** for a 0.03 gap, **~205** for 0.05,
+  **~52** for 0.10.
+
+So cheap selection is a **measurement-power problem**, not a selector-design
+problem. It explains rounds 1/3/4/6 and SBAB as one phenomenon. Reliable
+selection and a 1.10× compute overhead are in direct tension.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

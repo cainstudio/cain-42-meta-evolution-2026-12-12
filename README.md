@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Selection measurement-power limit (2026-12-12):** the cheapest staged board (SBAB) ran at **45.4%** of full board cost and still mis-selected (V_K 0.482 vs oracle V_A 0.574). Measured cause: within-arm across-seed SD **0.181**, median paired SD **0.156**, 95% CI half-width **0.250** at 2 seeds vs a between-arm spread of 0.247. Detecting a 0.05 gap needs **~205 seeds/arm**. Cheap selection fails because of measurement power, not selector design. This unifies rounds 1/3/4/6/SBAB. External replication remains 0.
+>
 > **Composed efficiency primitives (2026-12-12):** `R2G_COMP` = meta budget 2400 + task budget 720 beats the compute-matched control by **+0.1900** (95% CI +0.1145 to +0.2654; 33/48) at **0.6546×** ops, 0 FP; replication **+0.2143** (39/48) at **0.7274×**. Pooled 96 seeds: **+0.2021 at 0.6910×, 72/96 wins, 0 FP**. Selection break-even falls to **N≈187–228** (from 561). Annealed per-generation budgets gave no dev advantage and were not promoted. External replication remains 0.
 >
 > **HO7-M2 repair (2026-12-12):** `M2_AB600` (task budget 600) beats the compute-matched nonrecursive control by **+0.4355** (95% CI +0.3874 to +0.4837; **46/48 wins**) at **0.9621×** ops, 0 FP. Internal replication on 48 disjoint seeds: **+0.4221** (95% CI +0.3824 to +0.4618; **46/48**) at **0.9774×**, 0 FP. Pooled 96 seeds: **+0.4288 at 0.9698×, 92/96 wins, 0 FP**. The frozen M2@850 failure (1.1206×) is preserved. External replication remains 0.
