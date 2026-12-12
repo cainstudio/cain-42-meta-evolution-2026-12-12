@@ -536,6 +536,23 @@ static, hand-specified rich catalog is more capable and ~2.5× cheaper than the
 recursive discovery arms. This is a first-order capability result and a direct
 negative for the recursive-selection component; it does not establish RSI or AGI.
 
+## 4y. Static all-lever engine transfers across domain families
+
+24 fresh seeds per set:
+
+| Test | ALL solve | CM solve | Δ | Ops ratio | Wins | FP |
+|---|---:|---:|---:|---:|---:|---:|
+| 4 never-probed domains (40 tasks) | **0.7427** | 0.2917 | **+0.4510** | **0.5318×** | 24/24 | 0 |
+| 8-domain set (64 tasks) | **0.9440** | 0.3835 | **+0.5605** | **0.3020×** | 24/24 | 0 |
+
+Per-domain ALL solve reaches 1.00 on symbolic logic, physics, and causal
+reasoning; 0.84–0.99 on the others.
+
+This confirms HO-18 across domain families: the static all-lever engine is the
+strongest capability-per-op architecture in the program. The recursive discovery
+arms (0.78–0.80 at ~25k ops) are dominated. Hand-specified configuration,
+first-order result, not RSI; external replication 0.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
