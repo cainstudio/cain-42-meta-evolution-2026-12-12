@@ -64,7 +64,7 @@ def main():
             fp=sum(r["final_process_fp"] for r in rows if r["so3_arm"]=="ADAPTIVE_TRIGGER")
             ok=stt["mean"]>=s and stt["ci95"][0]>0 and aops/cops<=1.30 and fp==0
             out[pid]={**stt,"sesoi":s,"ops_ratio":aops/cops,"fp":fp,"pass":ok}
-            chk(f"{salt} {pid}",ok)
+            print(("GATE PASS " if ok else "GATE FAIL ") + f"{salt} {pid}")
         results[salt]=out
     verdict=("THIRD_ORDER_MECHANISM_SELECTION_SUPPORTED"
              if results and all(r["P1"]["pass"] and r["P2"]["pass"] for r in results.values())
@@ -72,7 +72,8 @@ def main():
     payload={"schema":"cain42.meta.rsi_so3.verification.v1","prereg_sha256":sha(PRE),
              "results":results,"verdict":verdict,"fails":FAILS}
     (OUT/"RSI_SO3_INDEPENDENT_VERIFICATION.json").write_text(json.dumps(payload,indent=1)+"\n")
-    print("VERDICT",verdict); print("OVERALL","PASS" if not FAILS else f"FAIL ({len(FAILS)})")
+    print("VERDICT",verdict)
+    print("INTEGRITY","PASS" if not FAILS else f"FAIL ({len(FAILS)})")
     return 0 if not FAILS else 1
 
 

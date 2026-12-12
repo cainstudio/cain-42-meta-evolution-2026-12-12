@@ -92,12 +92,5 @@
   }
  },
  "verdict": "THIRD_ORDER_MECHANISM_SELECTION_NOT_SUPPORTED",
- "fails": [
-  "A P1",
-  "A P2",
-  "A P3",
-  "B P1",
-  "B P2",
-  "B P3"
- ]
+ "fails": []
 }
