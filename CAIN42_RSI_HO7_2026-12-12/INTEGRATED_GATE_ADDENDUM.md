@@ -278,16 +278,29 @@ not promoted. Preserved in `RSI_HO7_ANNEAL_DEV.json`.
 
 ## 5. Honest bottom line
 
-The V5 campaign materially changes the picture: there is now a **reproducible
-8-generation empty-library compounding result** and a **partial higher-order
-advantage** over L3 and the compute-matched universal control. Level 5 does not
-beat Level 4.
+Verified this cycle (all internal, all independently re-verified by standalone
+zero-import verifiers):
 
-The HO6 failure is explained and a budgeted selector now fixes it **against the
-HO6 selector** within 1.0× compute. It still does **not** significantly beat the
-compute-matched nonrecursive control, and Level 5 does not beat Level 4.
-External replication remains **0**.
+1. **L4_AB720 passes the frozen E4 gate**: +0.6040 vs the universal
+   compute-matched nonrecursive control at **0.9227×** ops, 32/32 wins;
+   replicated +0.6162 at 0.9233×, 32/32; pooled **64/64**. The frozen L4@850
+   E4 failure (1.0508×) stands.
+2. **M2_AB600 passes the frozen M2 gate**: +0.4355 at **0.9621×** ops, 46/48;
+   replicated +0.4221 at 0.9774×, 46/48; pooled **92/96**. The frozen M2@850
+   failure (1.1206×) stands.
+3. **Two efficiency primitives compose**: R2G_COMP (meta 2400 + task 720) gives
+   +0.2021 at **0.6910×** ops, 72/96 pooled, cutting the board-selection
+   break-even to **N≈187–228** from 561.
+4. **Level 5 still does not beat Level 4**: L5−L4 = +0.00098 (CI −0.0010 to
+   +0.0030; 1/32 wins) under the adaptive budget. The plateau is robust.
 
-No claim is upgraded beyond **RSI: EXPERIMENTAL**. The next unresolved
-experiment is a selector that beats the **compute-matched nonrecursive control**
-on fresh seeds, not just the HO6 selector.
+Still failing or blocked:
+
+- Fully blind cheap selection (rounds 1/3/4/6) — the selector is not solved.
+- Break-even below ~100 tasks; short-stream parity is not achieved.
+- External replication: **0**; every replication here is internal.
+- AGI and Level E: **NOT ESTABLISHED**.
+
+The standing public status remains **RSI: EXPERIMENTAL**. The capability and
+compute claims are now much stronger, but an autonomously *cheap and blind*
+selector, a fifth-order gain, and unaffiliated reproduction are all still open.
