@@ -365,7 +365,10 @@ Two fixed meta-probe sets, 8 evaluation seeds each:
 | fixed 54321 | **0.0465** | 0.5565 | 0.3690 | 0.7202 | 0.4464 |
 
 Fixing the discovery set cuts the SD ~8.7×, but the ranking across the two
-discovery sets has **Spearman 0.0** (V_F 0.753→0.369; V_B 0.854→0.446).
+**distinct** discovery sets has **Spearman 0.0** (V_F 0.753→0.369; V_B
+0.854→0.446). Limitation: a third probe seed (67890) reproduced the 54321 lever
+maps exactly and is therefore not independent; the cross-set claim rests on two
+sets and should be read as a demonstrated flip, not a precise correlation.
 
 So the variance is a large **architecture × discovery-set interaction**. It is
 not removable by more tasks (exponent ≈0) or by fixing the probe set (rank

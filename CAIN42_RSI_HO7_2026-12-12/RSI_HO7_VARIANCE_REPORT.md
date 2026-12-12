@@ -96,12 +96,20 @@ So CRN makes *within-set* ranking precise but not *valid*: the winner depends on
 the discovery set. A selector that fixes the probes would confidently pick a
 successor that does not generalize to another discovery set.
 
+**Limitation (added after a third probe set was run):** probe seed 67890
+produced the *same* lever maps as 54321 (V_A 9, V_F 4, V_K 4, V_B 2) and therefore
+the same eval scores; it is not an independent discovery set. The rank-transfer
+claim therefore rests on **two** genuinely distinct discovery sets (12345 and
+54321), which is enough to show a large flip (V_F 0.753→0.369, V_B 0.854→0.446)
+but not enough to estimate a cross-set rank correlation precisely.
+
 ## 7. What this means
 
-The variance is a large **architecture × discovery-set interaction**. It cannot
-be removed by more evaluation tasks (exponent ≈ 0) or by fixing the discovery
-set (rank transfer = 0). It can only be averaged out by running many
-independent discovery sets — which is exactly the compute cost that the 1.10×
+The observed pattern is consistent with a large **architecture × discovery-set
+interaction**. It cannot be removed by more evaluation tasks (exponent ≈ 0) or
+by fixing the discovery set (the two distinct sets tested gave opposite
+rankings). It can only be averaged out by running many independent discovery
+sets — which is exactly the compute cost that the 1.10×
 gate forbids.
 
 This is a stronger statement than the earlier "measurement-power" result:
