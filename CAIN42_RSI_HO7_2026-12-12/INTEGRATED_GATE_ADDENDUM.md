@@ -815,6 +815,16 @@ selection reused. v2 (fresh seeds): **0.6667 (4/6), 19,440 ops, 0 FP**.
 
 So the rule works; **search budget and proposal grammar** are the remaining gaps.
 
+## 4ar. Hierarchical selection + offset grammar — 5/6; OMP negative
+
+- HO-38 (top-50 singles + exhaustive pairs, offset denominators): **0.8333 (5/6),
+  21,311 ops, 0 FP**. Offset grammar solved `pos_over_zero_plus1`
+  (`n_pos//(n_zero+1)`).
+- HO-39 (OMP): **0.7708, 1,229 ops** — cheaper but worse; greedy commitment and
+  spurious early picks.
+- Remaining failure: 2-term `n_pos - n_neg`, because `n_neg` is not in the top-50
+  singles by train residual. A coverage/order issue, not expressibility.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Hierarchical selection + offset grammar (2026-12-12):** top-50 singles followed by exhaustive pairs, plus offset denominators `f//(g+c)`, reach **5/6** (0.8333, 21,311 ops, 0 FP, 8 seeds). The offset grammar closed the `g+1` gap (`pos_over_zero_plus1` via `n_pos//(n_zero+1)`). OMP is cheaper but worse (**0.7708**, 1,229 ops). The last failure is the 2-term pair `n_pos − n_neg`, because `n_neg` is not in the top-50 singles — a coverage/order issue, not expressibility. External replication remains 0.
+>
 > **Vocabulary invention by duality (2026-12-12):** a complement rule (`n_pos`→`n_neg`,`n_zero`; `sum`,`sum_abs`→`sum_pos`,`sum_neg`) adds usable base features: **4/6** (0.6667, 19,440 ops, 0 FP, 8 seeds) → `DUALITY_VOCAB_PARTIAL`. New features are genuinely used (`zero_count` via `1*n_zero`, `mean_pos` via `1*sum_pos//n_pos`). The two misses are **beam-budget truncation** for a 2-term fit and a missing **offset-denominator** grammar (`g+1`). v1 (0.333) was a stale feature-list bug, preserved. External replication remains 0.
 >
 > **Scaled invention (2026-12-12):** 8 base features, 220 proposed terms, beam selection up to 3 terms, shifted validation → **5/6** (0.8333, 11,900 ops, 0 FP, 8 seeds) → `SCALED_INVENTION_PARTIAL`. Exact inventions include `len*sum_sq - sum^2` and `sum_abs//len`. The single miss (`pos_minus_neg`) is a **base-vocabulary gap** (`n_neg`/`n_zero` absent), not a search failure. The machinery scales; the base is the limit. External replication remains 0.
