@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Composition boundary (2026-12-12):** with the rich DSL but direct operators disabled, **6/8** novel tasks are expressible by composition (solve 0.7500, 3,692 ops, 0 FP). The two failures are `inv_count` and `lis_len`, both requiring order-dependent/stateful DP. Adding the two direct operators covers 8/8. The invention gap is exactly **stateful dynamic programming**, not general reasoning. External replication remains 0.
+>
 > **Algorithmic DSL extension (2026-12-12):** adding four predeclared atoms (`prime_flags`, `local_min_flags`, `inc_run_lengths`, `alt_signed`) plus three direct operators (`inversion_count`, `lis_length`, `fold_gcd`) covers the novel suite **8/8** at 3,344 ops, 0 FP (16 seeds) → `ALGO_DSL_COVERS`. **5 of 8 are solved by composition** of a new atom with an existing reducer (`sum(prime_flags)`, `longest_const_run(sort_asc)`, `max(inc_run_lengths)`, `sum(local_min_flags)`, `sum(alt_signed)`). The synthesis engine generalizes compositionally; the bottleneck is **primitive invention**, which remains hand-specified. External replication remains 0.
 >
 > **Order-atom DSL extension (2026-12-12):** five predeclared general order atoms (`sort_asc`, `sort_desc`, `rank_asc`, `prefix_max`, `prefix_min`) solve **1 of 8** novel tasks: `mode_freq` via **`longest_const_run(sort_asc(x))`** (solve 0.125, 3,488 ops, 0 FP) → `ORDER_ATOMS_PARTIAL`. This is genuine **compositional generalization inside the DSL** — a new order atom combined with an existing reducer — but it is **targeted coverage, not broad reasoning**; 7/8 novel tasks remain at zero. External replication remains 0.

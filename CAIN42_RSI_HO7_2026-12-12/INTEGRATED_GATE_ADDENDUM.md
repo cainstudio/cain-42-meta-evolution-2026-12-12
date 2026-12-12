@@ -688,6 +688,18 @@ by composing a new list->list atom with an existing reducer. The bottleneck is
 **primitive invention** (hand-specified), not composition. Loops/recursion are the
 missing DSL construct needed to invent the direct operators.
 
+## 4ah. Composition boundary — 6/8 novel tasks, two need DP
+
+With the rich DSL but direct operators disabled, 16 seeds:
+
+- **Solve 0.7500 (6/8), 3,692 ops, 0 FP.**
+- Unsolved: `inv_count` and `lis_len` — both require order-dependent/stateful DP.
+- Adding the two direct operators (HO-27) covers 8/8.
+
+So composition covers 6/8; the invention gap is exactly **stateful dynamic
+programming**, not general reasoning. This is the sharpest statement of the
+remaining primitive boundary.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
