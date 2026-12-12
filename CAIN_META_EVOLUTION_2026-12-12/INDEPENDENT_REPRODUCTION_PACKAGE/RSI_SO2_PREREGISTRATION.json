@@ -1,0 +1,339 @@
+{
+ "schema": "cain42.meta.rsi_so2.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study": "RSI-SO-2: does CAIN's meta-discovery mechanism improve across generations and transfer to held-out task families?",
+ "frozen_at": "2026-12-12T00:38:14Z",
+ "designer_disclosure": "The V3 operators, V5/V6 primitive families and the recurring-failure trigger were designed by Claude from development seeds only. The confirmatory seeds below did not exist before this freeze. No CAIN component rewrote its own verification criteria. This is an isolated research campaign; historical HDA-1 and V2 evidence is untouched.",
+ "development_disclosure": {
+  "dev_seeds": "cain42-meta-dev / 560000-649999 (6 seeds)",
+  "summary": {
+   "FULL_RECURSIVE_META_V3": {
+    "n": 6,
+    "final_process_solve": 0.8636,
+    "final_process_ops": 6870.7,
+    "process_gen1": 0.3636,
+    "process_gen_last": 0.6212,
+    "process_gain": 0.2576,
+    "v5_unlock_rate": 1.0,
+    "v6_unlock_rate": 0.667,
+    "final_fp": 0,
+    "library": 19.5
+   },
+   "FIRST_ORDER_STATIC_V3": {
+    "n": 6,
+    "final_process_solve": 0.6212,
+    "final_process_ops": 9741.0,
+    "process_gen1": 0.2727,
+    "process_gen_last": 0.2879,
+    "process_gain": 0.0152,
+    "v5_unlock_rate": 0.0,
+    "v6_unlock_rate": 0.0,
+    "final_fp": 0,
+    "library": 15.83
+   },
+   "HUMAN_DESIGNED_META": {
+    "n": 6,
+    "final_process_solve": 0.4697,
+    "final_process_ops": 10756.7,
+    "process_gen1": 0.0,
+    "process_gen_last": 0.0455,
+    "process_gain": 0.0455,
+    "v5_unlock_rate": 0.0,
+    "v6_unlock_rate": 0.0,
+    "final_fp": 0,
+    "library": 6.0
+   },
+   "FROZEN_META_NO_UPDATES": {
+    "n": 6,
+    "final_process_solve": 0.6364,
+    "final_process_ops": 9763.7,
+    "process_gen1": 0.2879,
+    "process_gen_last": 0.2879,
+    "process_gain": 0.0,
+    "v5_unlock_rate": 0.0,
+    "v6_unlock_rate": 0.0,
+    "final_fp": 0,
+    "library": 15.33
+   },
+   "NO_INHERITANCE": {
+    "n": 6,
+    "final_process_solve": 0.6818,
+    "final_process_ops": 9520.2,
+    "process_gen1": 0.3182,
+    "process_gen_last": 0.3939,
+    "process_gain": 0.0758,
+    "v5_unlock_rate": 0.333,
+    "v6_unlock_rate": 0.0,
+    "final_fp": 0,
+    "library": 3.0
+   },
+   "NO_FAILURE_MEMORY": {
+    "n": 6,
+    "final_process_solve": 0.8333,
+    "final_process_ops": 7322.2,
+    "process_gen1": 0.3636,
+    "process_gen_last": 0.6061,
+    "process_gain": 0.2424,
+    "v5_unlock_rate": 1.0,
+    "v6_unlock_rate": 0.667,
+    "final_fp": 0,
+    "library": 18.67
+   },
+   "NO_PRIMITIVE_INVENTION": {
+    "n": 6,
+    "final_process_solve": 0.4394,
+    "final_process_ops": 10024.7,
+    "process_gen1": 0.0,
+    "process_gen_last": 0.0455,
+    "process_gain": 0.0455,
+    "v5_unlock_rate": 0.0,
+    "v6_unlock_rate": 0.0,
+    "final_fp": 0,
+    "library": 5.5
+   },
+   "NO_META_DIAGNOSIS": {
+    "n": 6,
+    "final_process_solve": 0.8333,
+    "final_process_ops": 7349.8,
+    "process_gen1": 0.3636,
+    "process_gen_last": 0.6061,
+    "process_gain": 0.2424,
+    "v5_unlock_rate": 1.0,
+    "v6_unlock_rate": 0.667,
+    "final_fp": 0,
+    "library": 18.67
+   },
+   "RANDOM_META_UPDATES": {
+    "n": 6,
+    "final_process_solve": 0.6061,
+    "final_process_ops": 9512.3,
+    "process_gen1": 0.2879,
+    "process_gen_last": 0.2727,
+    "process_gain": -0.0152,
+    "v5_unlock_rate": 0.0,
+    "v6_unlock_rate": 0.0,
+    "final_fp": 0,
+    "library": 14.17
+   },
+   "COMPUTE_MATCHED_SEARCH_CONTROL": {
+    "n": 6,
+    "final_process_solve": 0.4545,
+    "final_process_ops": 10937.5,
+    "process_gen1": 0.0758,
+    "process_gen_last": 0.0152,
+    "process_gain": -0.0606,
+    "v5_unlock_rate": 0.0,
+    "v6_unlock_rate": 0.0,
+    "final_fp": 0,
+    "library": 6.5
+   },
+   "NO_V5_EVOLUTION": {
+    "n": 6,
+    "final_process_solve": 0.6515,
+    "final_process_ops": 8476.8,
+    "process_gen1": 0.2879,
+    "process_gen_last": 0.2879,
+    "process_gain": 0.0,
+    "v5_unlock_rate": 0.0,
+    "v6_unlock_rate": 0.0,
+    "final_fp": 0,
+    "library": 14.83
+   },
+   "V5_ALWAYS": {
+    "n": 6,
+    "final_process_solve": 0.8485,
+    "final_process_ops": 6959.3,
+    "process_gen1": 0.5455,
+    "process_gen_last": 0.5758,
+    "process_gain": 0.0303,
+    "v5_unlock_rate": 1.0,
+    "v6_unlock_rate": 0.0,
+    "final_fp": 0,
+    "library": 23.0
+   }
+  },
+  "selected_candidate": "FULL_RECURSIVE_META_V3 with recurring-failure V5 (WINDOW_SPAN, LATCH) and V6 (WINDOW_KTH) acquisition",
+  "selection_rule": "highest final_process_solve with zero false positives on development seeds; V5_ALWAYS retained as an oracle-acquisition control"
+ },
+ "definition": {
+  "first_order": "the system solves a task better with a procedure it invented",
+  "second_order_here": "the system adds a new primitive-invention mechanism (V5/V6 operator family) after diagnosing recurring failures, inherits it, and the improved mechanism raises empty-library process capability on fresh tasks",
+  "not_claimed": "third-order improvement of the mechanism that chooses improvement mechanisms; AGI; Level E"
+ },
+ "arms": [
+  "FULL_RECURSIVE_META_V3",
+  "FIRST_ORDER_STATIC_V3",
+  "HUMAN_DESIGNED_META",
+  "FROZEN_META_NO_UPDATES",
+  "NO_INHERITANCE",
+  "NO_FAILURE_MEMORY",
+  "NO_PRIMITIVE_INVENTION",
+  "NO_META_DIAGNOSIS",
+  "RANDOM_META_UPDATES",
+  "COMPUTE_MATCHED_SEARCH_CONTROL",
+  "NO_V5_EVOLUTION",
+  "V5_ALWAYS"
+ ],
+ "generations": 6,
+ "budget_ops_per_task": 1200,
+ "primary": [
+  {
+   "id": "P1",
+   "treatment": "FULL_RECURSIVE_META_V3",
+   "control": "NO_V5_EVOLUTION",
+   "metric": "final_process_solve",
+   "sesoi": 0.05,
+   "hypothesis": "The evolved mechanism (V5/V6 acquisition) beats the same policy without mechanism evolution."
+  },
+  {
+   "id": "P2",
+   "treatment": "FULL_RECURSIVE_META_V3",
+   "control": "FROZEN_META_NO_UPDATES",
+   "metric": "final_process_solve",
+   "sesoi": 0.05,
+   "hypothesis": "Recursive mechanism evolution beats a frozen meta-policy."
+  },
+  {
+   "id": "P3",
+   "treatment": "FULL_RECURSIVE_META_V3",
+   "control": "COMPUTE_MATCHED_SEARCH_CONTROL",
+   "metric": "final_process_solve",
+   "sesoi": 0.1,
+   "hypothesis": "The evolved mechanism beats compute-matched nonrecursive search."
+  },
+  {
+   "id": "P4",
+   "treatment": "FULL_RECURSIVE_META_V3",
+   "control": "HUMAN_DESIGNED_META",
+   "metric": "final_process_solve",
+   "sesoi": 0.1,
+   "hypothesis": "The evolved mechanism beats the human-designed meta procedure."
+  },
+  {
+   "id": "P5",
+   "treatment": "FULL_RECURSIVE_META_V3",
+   "control": "SELF_GEN1",
+   "metric": "process_gain_last_minus_first",
+   "sesoi": 0.1,
+   "hypothesis": "Within-run process capability rises across generations (gen6 minus gen1)."
+  }
+ ],
+ "secondary": [
+  {
+   "id": "S1",
+   "treatment": "FULL_RECURSIVE_META_V3",
+   "control": "FIRST_ORDER_STATIC_V3"
+  },
+  {
+   "id": "S2",
+   "treatment": "FULL_RECURSIVE_META_V3",
+   "control": "NO_INHERITANCE"
+  },
+  {
+   "id": "S3",
+   "treatment": "FULL_RECURSIVE_META_V3",
+   "control": "NO_FAILURE_MEMORY"
+  },
+  {
+   "id": "S4",
+   "treatment": "FULL_RECURSIVE_META_V3",
+   "control": "NO_META_DIAGNOSIS"
+  },
+  {
+   "id": "S5",
+   "treatment": "FULL_RECURSIVE_META_V3",
+   "control": "RANDOM_META_UPDATES"
+  },
+  {
+   "id": "S6",
+   "treatment": "FULL_RECURSIVE_META_V3",
+   "control": "V5_ALWAYS",
+   "kind": "non_inferiority",
+   "margin": 0.05,
+   "hypothesis": "Autonomous acquisition is not worse than being given V5 from generation 1."
+  }
+ ],
+ "decision_rule": {
+  "primary": "P1-P4 must each show mean paired difference >= SESOI, two-sided 95% t lower bound > 0, full-ledger total_ops ratio treatment/control <= 1.5 (P3/P4 <= 2.0), and zero treatment false positives, on BOTH independent seed sets. Holm correction across P1-P5 at family alpha 0.05.",
+  "p5": "P5 is a paired within-seed gen6-gen1 process gain; mean >= 0.10 and CI low > 0 on both salts.",
+  "secondary": "Holm correction across S1-S6 at alpha 0.05; reported, not gating.",
+  "pass_verdict": "SECOND_ORDER_MECHANISM_EVOLUTION_SUPPORTED",
+  "fail_verdict": "SECOND_ORDER_MECHANISM_EVOLUTION_NOT_SUPPORTED"
+ },
+ "rsi_so3": {
+  "status": "PREREGISTERED_NOT_EXECUTED",
+  "hypothesis": "A meta-level policy that selects the failure-recurrence trigger for V5/V6 improves process gain per compute over any fixed trigger.",
+  "reason_not_run": "Resource and time isolation: SO-2 confirmatory execution and independent verification take priority. No SO-3 claim will be made.",
+  "claim_if_unrun": "NONE"
+ },
+ "salts": {
+  "A": {
+   "drand_round": 6720161,
+   "randomness": "86b375aacf143eb4ec2e5f0b01c911eeda8807b2f93bf92f5c2df54ec1f3f635",
+   "seeds": [
+    861207,
+    870660,
+    827477,
+    825932,
+    816900,
+    833791,
+    821473,
+    862403,
+    877145,
+    887881,
+    851663,
+    854275,
+    813135,
+    803994,
+    841640,
+    866315,
+    845076,
+    860175,
+    808966,
+    833000
+   ]
+  },
+  "B": {
+   "drand_round": 6720162,
+   "randomness": "9a8c8a570e9669165558b0ef8e067f2fb9e460c11007b9951e5290ae33ad4168",
+   "seeds": [
+    925357,
+    899849,
+    859139,
+    858147,
+    862663,
+    875049,
+    912449,
+    853342,
+    854539,
+    889475,
+    857693,
+    850033,
+    879432,
+    925082,
+    901418,
+    918943,
+    889253,
+    903205,
+    915119,
+    862332
+   ]
+  }
+ },
+ "seed_derivation": "SHA256('so2' || drand_randomness || uint32_be(i))[:4] mod 90000 + offset (A:800000 B:850000)",
+ "stopping_rule": "every (arm, seed) runs exactly once; fixed n=20 per salt; no optional stopping; no exclusions",
+ "exclusion_rule": "none; errors are reported and counted",
+ "hashed_files": {
+  "cain/meta_v3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "cain/meta_v3/baseline.py": "ad9de6c7dc6467b9e775771adb40249e1f5b1b6de81ee527c104897a9098c1a1",
+  "cain/meta_v3/ops.py": "9399df43ba4f7b48ab0e5616de6b64fd50992774efbad98d353ef6d436650e0a",
+  "cain/meta_v3/policy.py": "67c2d6789dc605c5ff528768a9b4621ef6178558c0c94246731e6f4abb2f6707",
+  "cain/meta_v3/runner.py": "d572f80ea73c91a219817b6c75c85b52814588c5db958abcadb07e84ef49dff5",
+  "cain/meta_v3/newbench.py": "e87900c61d01f37ff0cfa95af8b331abc8eb1a7fee3ba129a21bcc9c1f8ae7d2",
+  "cain/meta_v3/ext3.py": "5461033be218d4d096b7cd713808266d5864d86b1f3a22bfb6da0f70031adb97",
+  "cain/meta_v3/inventor_v5.py": "f68712b61147dc7815fa296cd5d316254b01692ec53227ac62acb1e46241fe32",
+  "cain/meta_v3/run_experiment.py": "50aa65b1fd8fc6b74eccd991d728941e870041ad524350562115c9724aeeb27b",
+  "CAIN42_RSI_2026-12-12/CAIN_NEW_PRIMITIVE_REGISTRY.json": "311d946898ae3d2fcadb8e3de2320d659a322e928a0d6e0313914d5db0270fb1",
+  "CAIN_META_EVOLUTION_BASELINE/baseline.json": "a7e5d10992c49f46032b99b27d36f82bfa8108f9221063c5ed726cbab4824c9c"
+ }
+}

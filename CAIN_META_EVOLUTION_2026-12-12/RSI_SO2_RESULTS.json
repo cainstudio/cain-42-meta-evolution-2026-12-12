@@ -1,0 +1,659 @@
+{
+ "schema": "cain42.meta.rsi_so2.results.v1",
+ "generated_at": "2026-12-12T01:06:35Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "prereg_sha256": "1710fdda7fe1c3dfc5e0d20471bf7acfc9dbc3d2aa6b89d9a4868cdbc252fc32",
+ "verdict": "SECOND_ORDER_MECHANISM_EVOLUTION_SUPPORTED",
+ "salts": {
+  "A": {
+   "n": 20,
+   "summary": {
+    "FULL_RECURSIVE_META_V3": {
+     "n": 20,
+     "final_process_solve": 0.8773,
+     "final_process_ops": 6363.7,
+     "total_ops": 71627.4,
+     "process_gen1": 0.4364,
+     "process_gen_last": 0.6182,
+     "process_gain": 0.1818,
+     "trajectory": [
+      0.4364,
+      0.5636,
+      0.5773,
+      0.5955,
+      0.6182
+     ],
+     "v5_unlock_rate": 1.0,
+     "v6_unlock_rate": 0.75,
+     "false_positives": 0
+    },
+    "FIRST_ORDER_STATIC_V3": {
+     "n": 20,
+     "final_process_solve": 0.5955,
+     "final_process_ops": 10001.3,
+     "total_ops": 104232.0,
+     "process_gen1": 0.2909,
+     "process_gen_last": 0.2955,
+     "process_gain": 0.0045,
+     "trajectory": [
+      0.2909,
+      0.2909,
+      0.2955,
+      0.2909,
+      0.2955
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "HUMAN_DESIGNED_META": {
+     "n": 20,
+     "final_process_solve": 0.45,
+     "final_process_ops": 11107.8,
+     "total_ops": 117197.6,
+     "process_gen1": 0.0273,
+     "process_gen_last": 0.0273,
+     "process_gain": 0.0,
+     "trajectory": [
+      0.0273,
+      0.0318,
+      0.0318,
+      0.0455,
+      0.0273
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "FROZEN_META_NO_UPDATES": {
+     "n": 20,
+     "final_process_solve": 0.6591,
+     "final_process_ops": 9865.5,
+     "total_ops": 109220.1,
+     "process_gen1": 0.2864,
+     "process_gen_last": 0.2909,
+     "process_gain": 0.0045,
+     "trajectory": [
+      0.2864,
+      0.2909,
+      0.2955,
+      0.2818,
+      0.2909
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "NO_INHERITANCE": {
+     "n": 20,
+     "final_process_solve": 0.75,
+     "final_process_ops": 8757.2,
+     "total_ops": 100740.9,
+     "process_gen1": 0.4545,
+     "process_gen_last": 0.4455,
+     "process_gain": -0.0091,
+     "trajectory": [
+      0.4545,
+      0.4227,
+      0.4591,
+      0.4364,
+      0.4455
+     ],
+     "v5_unlock_rate": 0.55,
+     "v6_unlock_rate": 0.1,
+     "false_positives": 0
+    },
+    "NO_FAILURE_MEMORY": {
+     "n": 20,
+     "final_process_solve": 0.8909,
+     "final_process_ops": 7012.9,
+     "total_ops": 74015.4,
+     "process_gen1": 0.4455,
+     "process_gen_last": 0.6273,
+     "process_gain": 0.1818,
+     "trajectory": [
+      0.4455,
+      0.5636,
+      0.5909,
+      0.6045,
+      0.6273
+     ],
+     "v5_unlock_rate": 1.0,
+     "v6_unlock_rate": 0.8,
+     "false_positives": 0
+    },
+    "NO_PRIMITIVE_INVENTION": {
+     "n": 20,
+     "final_process_solve": 0.4273,
+     "final_process_ops": 9835.3,
+     "total_ops": 114708.4,
+     "process_gen1": 0.0182,
+     "process_gen_last": 0.0318,
+     "process_gain": 0.0136,
+     "trajectory": [
+      0.0182,
+      0.0364,
+      0.0409,
+      0.0364,
+      0.0318
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "NO_META_DIAGNOSIS": {
+     "n": 20,
+     "final_process_solve": 0.8909,
+     "final_process_ops": 7038.2,
+     "total_ops": 74040.2,
+     "process_gen1": 0.4455,
+     "process_gen_last": 0.6273,
+     "process_gain": 0.1818,
+     "trajectory": [
+      0.4455,
+      0.5636,
+      0.5909,
+      0.6045,
+      0.6273
+     ],
+     "v5_unlock_rate": 1.0,
+     "v6_unlock_rate": 0.8,
+     "false_positives": 0
+    },
+    "RANDOM_META_UPDATES": {
+     "n": 20,
+     "final_process_solve": 0.6182,
+     "final_process_ops": 9233.0,
+     "total_ops": 99120.6,
+     "process_gen1": 0.2864,
+     "process_gen_last": 0.2864,
+     "process_gain": 0.0,
+     "trajectory": [
+      0.2864,
+      0.2955,
+      0.2818,
+      0.2818,
+      0.2864
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "COMPUTE_MATCHED_SEARCH_CONTROL": {
+     "n": 20,
+     "final_process_solve": 0.4409,
+     "final_process_ops": 11297.2,
+     "total_ops": 117109.3,
+     "process_gen1": 0.0455,
+     "process_gen_last": 0.0364,
+     "process_gain": -0.0091,
+     "trajectory": [
+      0.0455,
+      0.0318,
+      0.0682,
+      0.0409,
+      0.0364
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "NO_V5_EVOLUTION": {
+     "n": 20,
+     "final_process_solve": 0.6455,
+     "final_process_ops": 8180.2,
+     "total_ops": 93472.6,
+     "process_gen1": 0.2818,
+     "process_gen_last": 0.2909,
+     "process_gain": 0.0091,
+     "trajectory": [
+      0.2818,
+      0.2818,
+      0.2864,
+      0.2773,
+      0.2909
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "V5_ALWAYS": {
+     "n": 20,
+     "final_process_solve": 0.8227,
+     "final_process_ops": 6698.1,
+     "total_ops": 71343.8,
+     "process_gen1": 0.5591,
+     "process_gen_last": 0.5591,
+     "process_gain": 0.0,
+     "trajectory": [
+      0.5591,
+      0.55,
+      0.5682,
+      0.5455,
+      0.5591
+     ],
+     "v5_unlock_rate": 1.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 1
+    }
+   },
+   "paired": {
+    "P1_FULL_vs_NO_V5": {
+     "n": 20,
+     "mean": 0.2318,
+     "sd": 0.0859,
+     "ci95": [
+      0.1916,
+      0.272
+     ]
+    },
+    "P2_FULL_vs_FROZEN": {
+     "n": 20,
+     "mean": 0.2182,
+     "sd": 0.0746,
+     "ci95": [
+      0.1833,
+      0.2531
+     ]
+    },
+    "P3_FULL_vs_CONTROL": {
+     "n": 20,
+     "mean": 0.4364,
+     "sd": 0.0633,
+     "ci95": [
+      0.4068,
+      0.466
+     ]
+    },
+    "P4_FULL_vs_HUMAN": {
+     "n": 20,
+     "mean": 0.4273,
+     "sd": 0.0728,
+     "ci95": [
+      0.3932,
+      0.4614
+     ]
+    },
+    "S1_FULL_vs_FIRST_ORDER": {
+     "n": 20,
+     "mean": 0.2818,
+     "sd": 0.0653,
+     "ci95": [
+      0.2513,
+      0.3124
+     ]
+    },
+    "S2_FULL_vs_NO_INHERITANCE": {
+     "n": 20,
+     "mean": 0.1273,
+     "sd": 0.1299,
+     "ci95": [
+      0.0665,
+      0.1881
+     ]
+    },
+    "S3_FULL_vs_NO_FAILURE_MEMORY": {
+     "n": 20,
+     "mean": -0.0136,
+     "sd": 0.0677,
+     "ci95": [
+      -0.0453,
+      0.0181
+     ]
+    },
+    "S4_FULL_vs_NO_DIAGNOSIS": {
+     "n": 20,
+     "mean": -0.0136,
+     "sd": 0.0677,
+     "ci95": [
+      -0.0453,
+      0.0181
+     ]
+    },
+    "S5_FULL_vs_RANDOM": {
+     "n": 20,
+     "mean": 0.2591,
+     "sd": 0.0796,
+     "ci95": [
+      0.2219,
+      0.2963
+     ]
+    },
+    "S6_FULL_vs_V5_ALWAYS": {
+     "n": 20,
+     "mean": 0.0545,
+     "sd": 0.0619,
+     "ci95": [
+      0.0256,
+      0.0835
+     ]
+    }
+   }
+  },
+  "B": {
+   "n": 20,
+   "summary": {
+    "FULL_RECURSIVE_META_V3": {
+     "n": 20,
+     "final_process_solve": 0.8818,
+     "final_process_ops": 6539.6,
+     "total_ops": 71906.2,
+     "process_gen1": 0.4091,
+     "process_gen_last": 0.6318,
+     "process_gain": 0.2227,
+     "trajectory": [
+      0.4091,
+      0.5636,
+      0.5545,
+      0.5909,
+      0.6318
+     ],
+     "v5_unlock_rate": 1.0,
+     "v6_unlock_rate": 0.7,
+     "false_positives": 0
+    },
+    "FIRST_ORDER_STATIC_V3": {
+     "n": 20,
+     "final_process_solve": 0.5955,
+     "final_process_ops": 9922.0,
+     "total_ops": 104368.6,
+     "process_gen1": 0.2818,
+     "process_gen_last": 0.3136,
+     "process_gain": 0.0318,
+     "trajectory": [
+      0.2818,
+      0.3091,
+      0.2909,
+      0.2818,
+      0.3136
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "HUMAN_DESIGNED_META": {
+     "n": 20,
+     "final_process_solve": 0.45,
+     "final_process_ops": 11068.5,
+     "total_ops": 117747.9,
+     "process_gen1": 0.0455,
+     "process_gen_last": 0.0545,
+     "process_gain": 0.0091,
+     "trajectory": [
+      0.0455,
+      0.0455,
+      0.0227,
+      0.0273,
+      0.0545
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "FROZEN_META_NO_UPDATES": {
+     "n": 20,
+     "final_process_solve": 0.65,
+     "final_process_ops": 9819.9,
+     "total_ops": 109281.9,
+     "process_gen1": 0.2773,
+     "process_gen_last": 0.3136,
+     "process_gain": 0.0364,
+     "trajectory": [
+      0.2773,
+      0.3136,
+      0.2909,
+      0.2818,
+      0.3136
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "NO_INHERITANCE": {
+     "n": 20,
+     "final_process_solve": 0.7227,
+     "final_process_ops": 9165.7,
+     "total_ops": 102844.5,
+     "process_gen1": 0.4091,
+     "process_gen_last": 0.4136,
+     "process_gain": 0.0045,
+     "trajectory": [
+      0.4091,
+      0.3864,
+      0.4091,
+      0.4364,
+      0.4136
+     ],
+     "v5_unlock_rate": 0.45,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "NO_FAILURE_MEMORY": {
+     "n": 20,
+     "final_process_solve": 0.8727,
+     "final_process_ops": 7248.2,
+     "total_ops": 75390.1,
+     "process_gen1": 0.4,
+     "process_gen_last": 0.6409,
+     "process_gain": 0.2409,
+     "trajectory": [
+      0.4,
+      0.5591,
+      0.5773,
+      0.5955,
+      0.6409
+     ],
+     "v5_unlock_rate": 1.0,
+     "v6_unlock_rate": 0.7,
+     "false_positives": 0
+    },
+    "NO_PRIMITIVE_INVENTION": {
+     "n": 20,
+     "final_process_solve": 0.4455,
+     "final_process_ops": 9816.6,
+     "total_ops": 115342.8,
+     "process_gen1": 0.0318,
+     "process_gen_last": 0.0591,
+     "process_gain": 0.0273,
+     "trajectory": [
+      0.0318,
+      0.0227,
+      0.0227,
+      0.0455,
+      0.0591
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "NO_META_DIAGNOSIS": {
+     "n": 20,
+     "final_process_solve": 0.8727,
+     "final_process_ops": 7248.2,
+     "total_ops": 75390.1,
+     "process_gen1": 0.4,
+     "process_gen_last": 0.6409,
+     "process_gain": 0.2409,
+     "trajectory": [
+      0.4,
+      0.5591,
+      0.5773,
+      0.5955,
+      0.6409
+     ],
+     "v5_unlock_rate": 1.0,
+     "v6_unlock_rate": 0.7,
+     "false_positives": 0
+    },
+    "RANDOM_META_UPDATES": {
+     "n": 20,
+     "final_process_solve": 0.6273,
+     "final_process_ops": 9269.5,
+     "total_ops": 100229.9,
+     "process_gen1": 0.2773,
+     "process_gen_last": 0.2864,
+     "process_gain": 0.0091,
+     "trajectory": [
+      0.2773,
+      0.2909,
+      0.2818,
+      0.2864,
+      0.2864
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "COMPUTE_MATCHED_SEARCH_CONTROL": {
+     "n": 20,
+     "final_process_solve": 0.4455,
+     "final_process_ops": 11106.1,
+     "total_ops": 118124.4,
+     "process_gen1": 0.0273,
+     "process_gen_last": 0.0455,
+     "process_gain": 0.0182,
+     "trajectory": [
+      0.0273,
+      0.0409,
+      0.0364,
+      0.0318,
+      0.0455
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "NO_V5_EVOLUTION": {
+     "n": 20,
+     "final_process_solve": 0.65,
+     "final_process_ops": 8164.1,
+     "total_ops": 91631.9,
+     "process_gen1": 0.2818,
+     "process_gen_last": 0.3182,
+     "process_gain": 0.0364,
+     "trajectory": [
+      0.2818,
+      0.2955,
+      0.2864,
+      0.2818,
+      0.3182
+     ],
+     "v5_unlock_rate": 0.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    },
+    "V5_ALWAYS": {
+     "n": 20,
+     "final_process_solve": 0.8318,
+     "final_process_ops": 6618.9,
+     "total_ops": 71225.2,
+     "process_gen1": 0.5545,
+     "process_gen_last": 0.5727,
+     "process_gain": 0.0182,
+     "trajectory": [
+      0.5545,
+      0.55,
+      0.5591,
+      0.55,
+      0.5727
+     ],
+     "v5_unlock_rate": 1.0,
+     "v6_unlock_rate": 0.0,
+     "false_positives": 0
+    }
+   },
+   "paired": {
+    "P1_FULL_vs_NO_V5": {
+     "n": 20,
+     "mean": 0.2318,
+     "sd": 0.0806,
+     "ci95": [
+      0.1941,
+      0.2696
+     ]
+    },
+    "P2_FULL_vs_FROZEN": {
+     "n": 20,
+     "mean": 0.2318,
+     "sd": 0.0999,
+     "ci95": [
+      0.1851,
+      0.2786
+     ]
+    },
+    "P3_FULL_vs_CONTROL": {
+     "n": 20,
+     "mean": 0.4364,
+     "sd": 0.0758,
+     "ci95": [
+      0.4009,
+      0.4718
+     ]
+    },
+    "P4_FULL_vs_HUMAN": {
+     "n": 20,
+     "mean": 0.4318,
+     "sd": 0.0773,
+     "ci95": [
+      0.3956,
+      0.468
+     ]
+    },
+    "S1_FULL_vs_FIRST_ORDER": {
+     "n": 20,
+     "mean": 0.2864,
+     "sd": 0.0796,
+     "ci95": [
+      0.2491,
+      0.3236
+     ]
+    },
+    "S2_FULL_vs_NO_INHERITANCE": {
+     "n": 20,
+     "mean": 0.1591,
+     "sd": 0.1348,
+     "ci95": [
+      0.096,
+      0.2222
+     ]
+    },
+    "S3_FULL_vs_NO_FAILURE_MEMORY": {
+     "n": 20,
+     "mean": 0.0091,
+     "sd": 0.1017,
+     "ci95": [
+      -0.0385,
+      0.0567
+     ]
+    },
+    "S4_FULL_vs_NO_DIAGNOSIS": {
+     "n": 20,
+     "mean": 0.0091,
+     "sd": 0.1017,
+     "ci95": [
+      -0.0385,
+      0.0567
+     ]
+    },
+    "S5_FULL_vs_RANDOM": {
+     "n": 20,
+     "mean": 0.2545,
+     "sd": 0.1047,
+     "ci95": [
+      0.2055,
+      0.3035
+     ]
+    },
+    "S6_FULL_vs_V5_ALWAYS": {
+     "n": 20,
+     "mean": 0.05,
+     "sd": 0.0859,
+     "ci95": [
+      0.0098,
+      0.0902
+     ]
+    }
+   }
+  }
+ }
+}

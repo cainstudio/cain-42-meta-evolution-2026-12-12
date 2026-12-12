@@ -1,0 +1,77 @@
+# CAIN-42 — Meta-Evolution / RSI-SO-2 Evidence (2026-12-12)
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
+
+> ## HEADLINE
+> **CAIN autonomously added new primitive-invention mechanisms after diagnosing recurring failures, inherited them, and the improved discovery mechanism solved more fresh, held-out tasks with zero false positives.**
+>
+> - Process capability across **5 executed generations**: **+0.1818** (set A), **+0.2227** (set B)
+> - FULL vs no-mechanism-evolution: **+0.2318** on both sets
+> - FULL vs frozen meta: **+0.2182 / +0.2318**
+> - FULL vs human-designed meta: **+0.4273 / +0.4318**
+> - FULL vs compute-matched nonrecursive search: **+0.4364 / +0.4363**
+> - False positives: **0**
+> - Verdict: **SECOND_ORDER_MECHANISM_EVOLUTION_SUPPORTED**
+>
+> This is **not** third-order RSI, not AGI, and not externally replicated. The
+> HDA-1 +0.0756/+0.0589 and V2 +0.1389/+0.1478 are first-order task-solving
+> gains and are not conflated with this process result.
+
+## What was actually tested
+
+The process endpoint uses an **empty primitive library, no registry, and an
+exploit-only policy** on 11 held-out tasks from 5 families (state, window,
+graph, arithmetic, segment). The policy never trains on the final instances.
+
+The mechanism evolution is concrete:
+
+1. A recurring failure is diagnosed by `FailureMemoryV3`.
+2. The V5 inventor proposes `WINDOW_SPAN` and `LATCH_TRANSITIONS`; V6 proposes
+   `WINDOW_KTH`.
+3. Each candidate must pass train, val+adversarial, semantic novelty and the
+   untouched test split.
+4. Verified operators are inherited by later generations.
+
+The causal ablation is `NO_V5_EVOLUTION`. The compute-matched control is a
+nonrecursive search with the same per-task budget. Full-ledger total operations
+are charged.
+
+## Key files
+
+| File | Contents |
+|---|---|
+| `CAIN_META_EVOLUTION_2026-12-12/FINAL_SCIENTIFIC_REPORT.md` | Full report and verdict |
+| `RSI_SO2_REPORT.md` | Primary/secondary tables and interpretation |
+| `RSI_SO2_PREREGISTRATION.md` | Frozen preregistration, RFC-3161 timestamp |
+| `RSI_SO2_INDEPENDENT_VERIFICATION.json` | Standalone verifier output |
+| `verify_independent.py` | Zero-CAIN-import verifier |
+| `CAIN_META_EVOLUTION_BASELINE/` | HDA-1/V2/RSI-SO-1 baseline audit and recalculation |
+| `CAIN_META_EVOLUTION_2026-12-12/DEVIATIONS.json` | D1: 5 executed generations vs 6 in prereg text; no 6th-gen claim |
+| `CAIN_META_EVOLUTION_2026-12-12/FAILURE_REGISTER.json` | Nulls, blocked SO-3, control FP, limits |
+
+## Reproduction
+
+```bash
+CAIN_ROOT=/path/to/this/repo python3 CAIN_META_EVOLUTION_2026-12-12/verify_independent.py
+```
+
+The verifier imports no CAIN code. It re-derives the drand seeds, checks every
+frozen hash, recomputes all paired statistics and applies the preregistered
+decision rule.
+
+## What is not claimed
+
+- Third-order improvement (RSI-SO-3 preregistered, not executed).
+- Smooth compounding or acceleration; the curve is stepwise.
+- That contextual failure memory or diagnosis caused the gain; those ablations
+  were null.
+- AGI, Level E, broad intelligence, or independent external validation.
+
+## Links
+
+- Public disclosure: https://cainstudio.online/public-disclosure-2026-12-12-meta.html
+- Hugging Face dataset: https://huggingface.co/datasets/vicentenoriega/cain42-meta-evolution-2026-12-12
+- Hugging Face Space: https://huggingface.co/spaces/vicentenoriega/cain42-meta-evolution
+- Prior HDA-1/V2 evidence: https://github.com/cainstudio/cain-42-rsi-mission-2026-12-12
+
+License: evidence/text CC BY 4.0; code Apache-2.0 unless noted.

@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.meta.deviations.v1",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "D1": {
+  "what": "The preregistration text specified 6 generations, but the frozen runner constant was GENS=5. The confirmatory run therefore executed 5 generations.",
+  "when_found": "while assembling the final report, after confirmatory results were complete",
+  "handling": "No candidate code or result was changed. The 5-generation run still exceeds the mission's minimum of five; P5 is computed as gen5 minus gen1. The discrepancy is reported, not hidden.",
+  "impact": "The primary P1-P5 gates all pass on both salts. No 6th-generation claim is made."
+ },
+ "D2": {
+  "what": "The V5_ALWAYS oracle-acquisition control produced one false positive on salt A.",
+  "when_found": "during independent verification",
+  "handling": "V5_ALWAYS is a control, not the treatment. FULL_RECURSIVE_META_V3 has zero false positives. The control is never used for a positive claim.",
+  "impact": "None on the primary decision; recorded for completeness."
+ },
+ "D3": {
+  "what": "RSI-SO-3 was preregistered but not executed.",
+  "when_found": "by design",
+  "handling": "No SO-3 claim is made. It remains blocked by resource isolation and is documented.",
+  "impact": "The supported claim is second-order mechanism evolution (SO-2), not third-order improvement."
+ }
+}

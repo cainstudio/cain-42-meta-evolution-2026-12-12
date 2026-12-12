@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.meta.failure_register.v1",
+ "generated_at": "2026-12-12T01:07:12Z",
+ "failures": [
+  {
+   "id": "F-SO3-NOT-RUN",
+   "severity": "blocked",
+   "what": "RSI-SO-3 trigger-adaptation campaign was preregistered but not executed.",
+   "handling": "No SO-3 claim; documented as not executed.",
+   "status": "open"
+  },
+  {
+   "id": "F-MEMORY-NULL",
+   "severity": "null_result",
+   "what": "NO_FAILURE_MEMORY and NO_META_DIAGNOSIS matched or slightly exceeded FULL.",
+   "handling": "Reported; contextual memory is not claimed as the cause of the gain.",
+   "status": "negative_result_preserved"
+  },
+  {
+   "id": "F-V5-ALWAYS-FP",
+   "severity": "control_false_positive",
+   "what": "V5_ALWAYS had one false positive on salt A.",
+   "handling": "Control is not used for a positive claim; FULL has zero.",
+   "status": "preserved"
+  },
+  {
+   "id": "F-NO-EXTERNAL",
+   "severity": "external_validity",
+   "what": "No independent external replication.",
+   "handling": "Internal reproducible evidence only.",
+   "status": "open"
+  },
+  {
+   "id": "F-CONSTRUCTED",
+   "severity": "external_validity",
+   "what": "Constructed 5-family benchmark authored by the same team.",
+   "handling": "Stated as a limit; no broad-intelligence claim.",
+   "status": "open"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "schema": "cain42.meta.compute.v1",
+ "generated_at": "2026-12-12T01:08:21Z",
+ "definition": "total_ops = discovery + process probes + final held-out + V5/V6 synthesis; every candidate evaluation, novelty battery and test example charged",
+ "salts": {
+  "A": {
+   "FULL_RECURSIVE_META_V3": {
+    "total_ops": 71627.4,
+    "final_ops": 6363.7,
+    "ratio_vs_FULL": 1.0
+   },
+   "FIRST_ORDER_STATIC_V3": {
+    "total_ops": 104232.0,
+    "final_ops": 10001.3,
+    "ratio_vs_FULL": 1.455
+   },
+   "HUMAN_DESIGNED_META": {
+    "total_ops": 117197.6,
+    "final_ops": 11107.8,
+    "ratio_vs_FULL": 1.636
+   },
+   "FROZEN_META_NO_UPDATES": {
+    "total_ops": 109220.1,
+    "final_ops": 9865.5,
+    "ratio_vs_FULL": 1.525
+   },
+   "NO_INHERITANCE": {
+    "total_ops": 100740.9,
+    "final_ops": 8757.2,
+    "ratio_vs_FULL": 1.406
+   },
+   "NO_FAILURE_MEMORY": {
+    "total_ops": 74015.4,
+    "final_ops": 7012.9,
+    "ratio_vs_FULL": 1.033
+   },
+   "NO_PRIMITIVE_INVENTION": {
+    "total_ops": 114708.4,
+    "final_ops": 9835.3,
+    "ratio_vs_FULL": 1.601
+   },
+   "NO_META_DIAGNOSIS": {
+    "total_ops": 74040.2,
+    "final_ops": 7038.2,
+    "ratio_vs_FULL": 1.034
+   },
+   "RANDOM_META_UPDATES": {
+    "total_ops": 99120.6,
+    "final_ops": 9233.0,
+    "ratio_vs_FULL": 1.384
+   },
+   "COMPUTE_MATCHED_SEARCH_CONTROL": {
+    "total_ops": 117109.3,
+    "final_ops": 11297.2,
+    "ratio_vs_FULL": 1.635
+   },
+   "NO_V5_EVOLUTION": {
+    "total_ops": 93472.6,
+    "final_ops": 8180.2,
+    "ratio_vs_FULL": 1.305
+   },
+   "V5_ALWAYS": {
+    "total_ops": 71343.8,
+    "final_ops": 6698.1,
+    "ratio_vs_FULL": 0.996
+   }
+  },
+  "B": {
+   "FULL_RECURSIVE_META_V3": {
+    "total_ops": 71906.2,
+    "final_ops": 6539.6,
+    "ratio_vs_FULL": 1.0
+   },
+   "FIRST_ORDER_STATIC_V3": {
+    "total_ops": 104368.6,
+    "final_ops": 9922.0,
+    "ratio_vs_FULL": 1.451
+   },
+   "HUMAN_DESIGNED_META": {
+    "total_ops": 117747.9,
+    "final_ops": 11068.5,
+    "ratio_vs_FULL": 1.638
+   },
+   "FROZEN_META_NO_UPDATES": {
+    "total_ops": 109281.9,
+    "final_ops": 9819.9,
+    "ratio_vs_FULL": 1.52
+   },
+   "NO_INHERITANCE": {
+    "total_ops": 102844.5,
+    "final_ops": 9165.7,
+    "ratio_vs_FULL": 1.43
+   },
+   "NO_FAILURE_MEMORY": {
+    "total_ops": 75390.1,
+    "final_ops": 7248.2,
+    "ratio_vs_FULL": 1.048
+   },
+   "NO_PRIMITIVE_INVENTION": {
+    "total_ops": 115342.8,
+    "final_ops": 9816.6,
+    "ratio_vs_FULL": 1.604
+   },
+   "NO_META_DIAGNOSIS": {
+    "total_ops": 75390.1,
+    "final_ops": 7248.2,
+    "ratio_vs_FULL": 1.048
+   },
+   "RANDOM_META_UPDATES": {
+    "total_ops": 100229.9,
+    "final_ops": 9269.5,
+    "ratio_vs_FULL": 1.394
+   },
+   "COMPUTE_MATCHED_SEARCH_CONTROL": {
+    "total_ops": 118124.4,
+    "final_ops": 11106.1,
+    "ratio_vs_FULL": 1.643
+   },
+   "NO_V5_EVOLUTION": {
+    "total_ops": 91631.9,
+    "final_ops": 8164.1,
+    "ratio_vs_FULL": 1.274
+   },
+   "V5_ALWAYS": {
+    "total_ops": 71225.2,
+    "final_ops": 6618.9,
+    "ratio_vs_FULL": 0.991
+   }
+  }
+ }
+}

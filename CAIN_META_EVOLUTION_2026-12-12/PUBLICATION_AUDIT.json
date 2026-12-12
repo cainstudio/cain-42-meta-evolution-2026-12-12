@@ -1,0 +1,27 @@
+{
+ "schema": "cain42.meta.publication_audit.v1",
+ "generated_at": "2026-12-12T01:08:21Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verified_artifacts": [
+  "RSI_SO2_PREREGISTRATION.json",
+  "RSI_SO2_CONFIRM_A.json",
+  "RSI_SO2_CONFIRM_B.json",
+  "RSI_SO2_INDEPENDENT_VERIFICATION.json",
+  "CAIN_META_EVOLUTION_BASELINE/baseline.json"
+ ],
+ "claims_allowed": [
+  "second-order mechanism evolution in the measured scope",
+  "autonomous V5/V6 primitive-family invention",
+  "held-out 5-family transfer in this benchmark"
+ ],
+ "claims_forbidden": [
+  "AGI",
+  "Level E",
+  "third-order RSI",
+  "external replication",
+  "unbounded compounding",
+  "broad intelligence"
+ ],
+ "external_surfaces": [],
+ "note": "Populated by the publication step after live URL checks."
+}
