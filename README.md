@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Bundle-aware selector (2026-12-12):** a 5-lever bundle derived by LOO on the 4 LODO dev domains, confirmed on the 8 unseen domains, scores **0.8594 vs ALL 0.9486** (Δ **−0.0892**, 95% CI −0.0961 to −0.0823; **0/24 wins**) at 0.9578× ops — it still beats CM (+0.4928) but does **not** recover the static catalog. The minimal sufficient lever set is domain-dependent. The recursive selection component remains unsupported on this benchmark. External replication remains 0.
+>
 > **Leave-one-lever-out (2026-12-12):** on 64 tasks, the all-lever baseline is 0.9570. Removing `two_stage_compositional_synth` costs **−0.5664**, `stage1_beam_abstraction` **−0.3594**, `three_stage_pipeline_synth` −0.1035, `dual_register_grammar` −0.0625; the other six are ~0 to −0.006, and removing `semantic_dedup` **improves** +0.0137. The trio is **complementary**, so marginal-utility selection cannot assemble it from small probes — this explains why the meta selector underperforms the static engine. A repaired selector must test composition levers as a bundle on a broad validation set. External replication remains 0.
 >
 > **All-lever transfer (2026-12-12):** on **4 never-probed domains** the static engine scores **0.7427 vs CM 0.2917** (+0.4510, 95% CI +0.4163 to +0.4858; **24/24 wins**) at **0.5318×** ops; on the **8-domain set** it scores **0.9440 vs CM 0.3835** (+0.5605, 95% CI +0.5332 to +0.5879; **24/24**) at **0.3020×**, 0 FP. The advantage is not in-distribution luck. Hand-specified configuration, first-order capability; it further weakens the recursive-component claim. External replication remains 0.

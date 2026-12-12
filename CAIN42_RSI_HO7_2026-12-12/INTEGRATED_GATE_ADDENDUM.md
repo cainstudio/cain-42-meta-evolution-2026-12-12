@@ -572,6 +572,26 @@ small probes. This explains why the meta search underperforms the static engine.
 A repaired selector must test composition levers as a bundle on a broad
 validation set.
 
+## 4aa. Dev-derived bundle does not recover the all-lever architecture
+
+Bundle derived on the 4 LODO dev domains (5 levers), confirmed on the 8 unseen
+domains, 24 fresh seeds:
+
+| Arm | Solve | Ops |
+|---|---:|---:|
+| ALL (10 levers) | **0.9486** | 11,698 |
+| BUNDLE (5) | 0.8594 | 11,204 |
+| CM | 0.3665 | 39,710 |
+
+- BUNDLE − ALL: **−0.0892** (95% CI −0.0961 to −0.0823), **0/24 wins**.
+- BUNDLE − CM: +0.4928.
+- **`BUNDLE_DOES_NOT_RECOVER`**.
+
+The minimal sufficient set is domain-dependent (`three_stage_pipeline_synth` was
+neutral on dev but matters on the unseen set). The full static catalog is more
+robust than any dev-derived subset tested, so bundle-aware selection does not
+repair the recursive component.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
