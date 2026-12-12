@@ -319,6 +319,23 @@ Interpretation: the capability advantage **generalizes across domain families**;
 compute parity on harder families needs the tighter cap. The 550 choice is
 post-hoc and disclosed as exploratory.
 
+## 4n. Placebo-lever control — the discovered levers are causal
+
+32 fresh seeds, count-matched random-lever placebo:
+
+| Arm | Solve | Levers | Full ops | FP |
+|---|---:|---:|---:|---:|
+| M2 (discovered) | **0.7783** | 5.38 | 25,501 | 0 |
+| PLACEBO (random, same k) | 0.4271 | 5.38 | 22,084 | 0 |
+| COMPUTE_MATCHED | 0.3586 | 0 | 26,071 | 0 |
+
+- M2 − PLACEBO = **+0.3512** (95% CI +0.2690 to +0.4334; **29/32 wins**).
+- PLACEBO − CM = +0.0685 (CI −0.0161 to +0.1530; **16/32**, a coin flip).
+- Verdict: **`DISCOVERED_LEVERS_CAUSAL`**.
+
+The capability is carried by **which** levers are discovered, not by lever
+count or extra meta compute. This closes the main causal gap in the M2 result.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
