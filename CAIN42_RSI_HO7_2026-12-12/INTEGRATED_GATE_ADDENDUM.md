@@ -905,6 +905,17 @@ Predeclared stateful/boolean feature class beneath the engine, 8 seeds:
 The suite is now **saturated (1.000)**; a new held-out family is required for
 further claims.
 
+## 4az. Graph-structured suite — 6/6, extractor-dominated
+
+Adjacency-list graphs, generic graph extractor + unchanged pair selection, 8 seeds:
+
+- **Solve 1.0000 (6/6), 300 ops, 0 FP → `GRAPH_SUITE_PASS`.**
+- Every target is a single extractor aggregate, so this confirms **procedure
+  transfer** to a fourth structural category, not composition power.
+
+A fair follow-up needs composition targets (density, average degree, tree
+condition, degree variance).
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Graph-structured suite (2026-12-12):** adjacency-list graphs with a generic graph extractor and the unchanged pair procedure solve **6/6** (1.0000, 300 ops, 0 FP, 8 seeds) → `GRAPH_SUITE_PASS`. The procedure transfers to a **fourth structural category**, but the suite is **extractor-dominated**: every target is a single aggregate the extractor already computes. A fair follow-up needs composition targets (density, average degree, tree condition, degree variance). External replication remains 0.
+>
 > **Automata/boolean primitives (2026-12-12):** a predeclared stateful/boolean feature class (period, transitions, 01/10 counts, xor/and/or adjacency, run statistics, n-grams, sum residues) beneath the all-lever engine raises the 8-domain solve from **0.9453 to 1.0000** (**+0.0547**, 95% CI +0.0407 to +0.0687; **8/8 wins**) at **1.0139×** ops, 0 FP → `AB_PRIMITIVES_SUPPORTED`. Gains: program_transformation +0.156, information_theory +0.141, automata +0.078, optimization +0.063. The 8-domain suite is now **saturated**; further claims need a new held-out family. External replication remains 0.
 >
 > **Feature layer beneath composition (2026-12-12):** adding the generic feature layer beneath the all-lever engine raises the 8-domain solve from **0.9316 to 0.9453** (+0.0137, 95% CI +0.0053 to +0.0220; 6 wins / 0 losses) at **1.0028×** ops, 0 FP. The effect is positive but **below the preregistered 2-point SESOI** → `BENEATH_NOT_SUPPORTED`. The threshold was not lowered. The layer is complementary but marginal. External replication remains 0.
