@@ -860,6 +860,15 @@ unchanged HO-40 selection, 8 seeds:
 The procedure now works on **three input domains** (lists, strings, grids). The
 feature library remains hand-written but domain-generic.
 
+## 4av. One recursive extractor over mixed values — 0.979
+
+Single recursive walker over ints/strings/ragged lists + unchanged pair selection,
+8 seeds:
+
+- **Solve 0.9792, 646 ops, 0 FP → `GENERIC_EXTRACTOR_PASS`.**
+- Five tasks at 1.00; `distinct_chars` at 0.875 (rare-input artifact).
+- No per-domain feature library: one generic extractor, one procedure.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
