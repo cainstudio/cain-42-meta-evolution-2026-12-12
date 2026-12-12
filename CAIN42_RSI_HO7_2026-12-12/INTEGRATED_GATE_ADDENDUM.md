@@ -892,6 +892,19 @@ for the weakest domains.
 The generic layer is complementary but marginal; composition already captures most
 of its signal.
 
+## 4ay. Automata/boolean primitives — 100% on the 8-domain suite
+
+Predeclared stateful/boolean feature class beneath the engine, 8 seeds:
+
+- ALL 0.9453 (11,662 ops) → **ALL_AB 1.0000 (11,824 ops)**, **+0.0547**
+  (95% CI +0.0407 to +0.0687), **8/8 wins**, ops **1.0139×**, 0 FP →
+  **`AB_PRIMITIVES_SUPPORTED`**.
+- Gains concentrated in program_transformation (+0.156), info_theory (+0.141),
+  automata (+0.078), optimization (+0.063).
+
+The suite is now **saturated (1.000)**; a new held-out family is required for
+further claims.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
