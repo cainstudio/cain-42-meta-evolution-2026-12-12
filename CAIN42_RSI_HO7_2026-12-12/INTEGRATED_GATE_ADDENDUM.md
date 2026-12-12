@@ -128,6 +128,24 @@ seeds.
 - Compute-constrained proxy candidate R2_G: **+0.1925 vs CM** (95% CI +0.1281 to +0.2568), **0.9674× ops**, 0 FP → **`PROXY_R2G_SUPPORTED`**.
 - Limitation: the compute constraint uses measured board ops, not a fully blind structural op-cost proxy. That is the next experiment.
 
+## 4e. Round-3 fully blind proxy — falsified
+
+A round-3 set of 10 new architectures tested a fully blind selector using a
+structural capability proxy plus a structural op-cost proxy (both frozen before
+the board):
+
+- Top-1 mismatch: proxy selected **R3_H**; board's best within budget was **R3_A**.
+- Capability-proxy Spearman: **−0.0927** (chance).
+- Ops-proxy Spearman: **0.5152** (weak).
+- No confirmatory run was performed (predeclared stop on Top-1 mismatch).
+
+**Conclusion:** the fully blind proxy did **not** generalize to the round-3
+architecture distribution. The round-2 success (ρ=0.813, Top-1 match) was not
+reproduced out-of-sample. The R2_G compute-constrained candidate remains
+supported on fresh seeds (+0.1925 at 0.9674×, 0 FP), but its selection used
+**measured board ops**, not a blind op-cost proxy. End-to-end blind selection is
+not established.
+
 ## 5. Honest bottom line
 
 The V5 campaign materially changes the picture: there is now a **reproducible
