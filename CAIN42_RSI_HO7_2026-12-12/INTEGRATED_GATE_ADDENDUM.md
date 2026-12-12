@@ -780,6 +780,16 @@ budget-charging artifact, preserved.
 
 **Fix:** include shifted examples (longer L, wider values) in the visible holdout.
 
+## 4ao. Reliable term selection — 4/4
+
+Shifted validation (hidden-matched L 24–40, ±50), bounded coefficients (|c|≤3),
+and **exhaustive** ≤2-term search (no correlation prefilter), 16 fresh seeds:
+
+- **Solve 1.0000 (4/4), 5,162 ops, 0 FP → `SHIFT_VALIDATION_ROBUST`.**
+- All four nested statistics invented and selected on every seed.
+- The decisive fix was removing the top-24 prefilter, which sometimes excluded the
+  true term on six train points (v1 0.797, v2 0.766, v3 1.000; all disclosed).
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
