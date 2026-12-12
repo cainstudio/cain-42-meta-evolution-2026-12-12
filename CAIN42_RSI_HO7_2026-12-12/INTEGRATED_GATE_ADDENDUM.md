@@ -420,6 +420,26 @@ diversification that found the good levers.
 cascade (1.095× ops, 1 FP), lever prior (−0.042 capability). No efficiency or
 capability gain this cycle.
 
+## 4s. Lever-family ablation — composition is load-bearing
+
+Modal map (4 levers) from 8 dev meta runs, evaluated on 24 fresh seeds:
+
+| Condition | Solve | Δ | Ops |
+|---|---:|---:|---:|
+| FULL | **0.5694** | — | 18,273 |
+| −abstraction | 0.5188 | −0.0506 | 8,035 |
+| **−composition** | **0.1617** | **−0.4077** | 5,698 |
+| −grammar | 0.5357 | −0.0337 | 19,216 |
+| EMPTY | 0.0903 | −0.4791 | 3,719 |
+
+Composition (two/three-stage synthesis) carries almost all of the capability;
+abstraction and grammar are marginal. This explains why random-lever placebos
+score near the floor: they rarely assemble a working composition chain.
+
+**Direction:** the next primitive must extend *compositional depth* (recursive
+composition, reuse of discovered sub-programs, depth-budgeted synthesis), not add
+another single-stage aggregator.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Lever-family ablation (2026-12-12):** on a fixed modal map, removing **composition** drops solve from **0.5694 to 0.1617** (Δ −0.4077), while removing abstraction or grammar costs only −0.0506 / −0.0337; the no-lever floor is 0.0903. Compositional depth is the load-bearing primitive. The next evolutionary step must extend composition (recursive / depth-budgeted synthesis), not add single-stage aggregators. External replication remains 0.
+>
 > **Learned lever prior (2026-12-12):** family priors estimated on 8 development seeds, applied at meta budget 1600, give **−0.0417** capability (95% CI −0.0845 to +0.0012; **1/32 wins**) for only **0.9576×** ops → `LEVER_PRIOR_NOT_SUPPORTED`. The prior does not transfer to fresh seeds. This closes the five-intervention efficiency search of this cycle: larger task suite, equal-budget ensemble, fixed discovery set, cascade, and lever prior all failed. External replication remains 0.
 >
 > **Anytime budget cascade (2026-12-12):** a cheap 300-op pass followed by a 600-op pass only on failures is a capability superset of the direct pass (+0.0089; 10 wins, 0 losses) but costs **1.0948×** its operations and produced **1 false positive** → `CASCADE_NOT_SUPPORTED`. Per-task cost is difficulty-dominated, so scheduling tricks do not create compute headroom; only better levers per meta op have done so. External replication remains 0.
