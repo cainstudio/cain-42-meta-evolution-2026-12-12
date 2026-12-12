@@ -916,6 +916,19 @@ Adjacency-list graphs, generic graph extractor + unchanged pair selection, 8 see
 A fair follow-up needs composition targets (density, average degree, tree
 condition, degree variance).
 
+## 4ba. Graph composition suite — 4/6, prohibitive compute
+
+Scaled-ratio grammar on graph composition targets, 8 seeds:
+
+- **Solve 0.6875 (4.125/6), 4,337,286 ops, 0 FP → `GRAPH_COMPOSE_PARTIAL`.**
+- Solved: average degree, edges-per-node %, degree variance, degree-sum/edges.
+- Failed: density (needs a **product in the denominator**), tree_flag
+  (**conditional**; one spurious fit).
+
+Coverage is real but the procedure is **not compute-viable**: the ~2,000-candidate
+grammar with an exhaustive pair loop costs 4.3M ops per seed. Grammar staging is
+required before scaling.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

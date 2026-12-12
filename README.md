@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Graph composition suite (2026-12-12):** scaled-ratio grammar on graph composition targets solves **4/6** (0.6875) at **4,337,286 ops per seed**, 0 FP → `GRAPH_COMPOSE_PARTIAL`. Solved: average degree, edges-per-node %, degree variance numerator, degree-sum/edges. Failed: density (needs a **product in the denominator**) and tree_flag (**conditional**). Coverage is real but the procedure is **not compute-viable** at this grammar size; staging/pruning is required. External replication remains 0.
+>
 > **Graph-structured suite (2026-12-12):** adjacency-list graphs with a generic graph extractor and the unchanged pair procedure solve **6/6** (1.0000, 300 ops, 0 FP, 8 seeds) → `GRAPH_SUITE_PASS`. The procedure transfers to a **fourth structural category**, but the suite is **extractor-dominated**: every target is a single aggregate the extractor already computes. A fair follow-up needs composition targets (density, average degree, tree condition, degree variance). External replication remains 0.
 >
 > **Automata/boolean primitives (2026-12-12):** a predeclared stateful/boolean feature class (period, transitions, 01/10 counts, xor/and/or adjacency, run statistics, n-grams, sum residues) beneath the all-lever engine raises the 8-domain solve from **0.9453 to 1.0000** (**+0.0547**, 95% CI +0.0407 to +0.0687; **8/8 wins**) at **1.0139×** ops, 0 FP → `AB_PRIMITIVES_SUPPORTED`. Gains: program_transformation +0.156, information_theory +0.141, automata +0.078, optimization +0.063. The 8-domain suite is now **saturated**; further claims need a new held-out family. External replication remains 0.
