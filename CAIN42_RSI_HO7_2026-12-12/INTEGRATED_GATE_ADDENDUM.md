@@ -296,6 +296,29 @@ So cheap selection is a **measurement-power problem**, not a selector-design
 problem. It explains rounds 1/3/4/6 and SBAB as one phenomenon. Reliable
 selection and a 1.10× compute overhead are in direct tension.
 
+## 4m. Cross-family transfer: capability holds, strict compute gate fails at 600
+
+M2_AB600 was evaluated on four domains never used in its meta probes
+(algebraic, graph, sequential, dynamic), 32 fresh seeds.
+
+Primary (task budget 600, preregistered):
+
+| Arm | Transfer solve | Full ops | FP |
+|---|---:|---:|---:|
+| M2_AB600 | **0.6016** | 29,750 | 0 |
+| COMPUTE_MATCHED | 0.2797 | 26,156 | 0 |
+
+- **+0.3219** (95% CI +0.2725 to +0.3713), **31/32 wins**.
+- Ops ratio **1.1374×** → compute gate misses → **`TRANSFER_FAIL`**.
+
+Exploratory adaptation (task budget 550, chosen after the 600 compute failure,
+confirmed on a disjoint seed family): **+0.3367** (CI +0.3050 to +0.3685),
+**32/32 wins**, ops **1.0688×**, 0 FP → **`TRANSFER_TB550_PASS`**.
+
+Interpretation: the capability advantage **generalizes across domain families**;
+compute parity on harder families needs the tighter cap. The 550 choice is
+post-hoc and disclosed as exploratory.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

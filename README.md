@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Cross-family transfer (2026-12-12):** `M2_AB600` was tested on four domains **never used in its meta probes** (algebraic, graph, sequential, dynamic). Primary (task budget 600): **+0.3219** (95% CI +0.2725 to +0.3713; **31/32 wins**) but **1.1374×** ops → `TRANSFER_FAIL` on compute. Exploratory adaptation (task budget 550, chosen after the 600 compute failure, fresh seeds): **+0.3367** (95% CI +0.3050 to +0.3685; **32/32**) at **1.0688×**, 0 FP → `TRANSFER_TB550_PASS`. Capability generalizes across domain families; strict compute parity needs the tighter cap. External replication remains 0.
+>
 > **Selection measurement-power limit (2026-12-12):** the cheapest staged board (SBAB) ran at **45.4%** of full board cost and still mis-selected (V_K 0.482 vs oracle V_A 0.574). Measured cause: within-arm across-seed SD **0.181**, median paired SD **0.156**, 95% CI half-width **0.250** at 2 seeds vs a between-arm spread of 0.247. Detecting a 0.05 gap needs **~205 seeds/arm**. Cheap selection fails because of measurement power, not selector design. This unifies rounds 1/3/4/6/SBAB. External replication remains 0.
 >
 > **Composed efficiency primitives (2026-12-12):** `R2G_COMP` = meta budget 2400 + task budget 720 beats the compute-matched control by **+0.1900** (95% CI +0.1145 to +0.2654; 33/48) at **0.6546×** ops, 0 FP; replication **+0.2143** (39/48) at **0.7274×**. Pooled 96 seeds: **+0.2021 at 0.6910×, 72/96 wins, 0 FP**. Selection break-even falls to **N≈187–228** (from 561). Annealed per-generation budgets gave no dev advantage and were not promoted. External replication remains 0.
