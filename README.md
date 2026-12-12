@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **RSI-HO-7 meta-budget cut (2026-12-12):** reducing the meta budget 5200→2400 preserves held-out capability at lower cost. `R2_G_2400` beats the compute-matched control by **+0.2877** (95% CI +0.2160 to +0.3594; 40/48) at **0.8138×** ops, 0 FP; an internal replication on 48 disjoint seeds gives **+0.2063** (95% CI +0.1274 to +0.2853) at **0.7421×**, 0 FP. Pooled 96 seeds: **+0.2470 at 0.7780×**, 74/96 wins. Selection break-even falls **639 → 292** tasks. This is internal replication only; external replication remains 0.
+>
 > **RSI-HO-7 round 4 + amortization (2026-12-12):** rule proxy Spearman **0.719** but **Top-1 mismatch**; board selection breaks even only at **N≈639** downstream tasks. R2_G remains **+0.1925 at 0.9674×** per-task, 0 FP. Short-stream compute parity and robust blind selection remain unresolved.
 >
 > **RSI-HO-7 fully blind proxy (round 3, 2026-12-12):** **FAILED** out-of-sample — Top-1 mismatch, capability proxy Spearman **−0.093** (chance), ops proxy **0.515**. No confirmatory run. R2_G remains supported (+0.1925 at 0.967×) but its selection used measured board ops.

@@ -158,6 +158,37 @@ not established.
 Thus capability selection works, but short-stream compute parity and robust
 blind proxy selection remain unresolved.
 
+## 4g. Meta-budget reduction — confirmed twice, break-even halved
+
+Hypothesis: the meta budget above ~2,400 ops buys no held-out generalization.
+
+Primary confirm (48 fresh drand seeds):
+
+| Arm | Unseen mean | Full ops | FP |
+|---|---:|---:|---:|
+| **R2_G_2400** | **0.6324** | 21,371 | 0 |
+| R2_G_5200 | 0.5704 | 24,986 | 0 |
+| COMPUTE_MATCHED | 0.3447 | 26,261 | 0 |
+
+- R2_G_2400 − CM: **+0.2877** (95% CI +0.2160 to +0.3594; 40/48 wins).
+- Ops ratio: **0.8138×**. Verdict: **`R2G_2400_SUPPORTED`**.
+- R2_G_2400 − R2_G_5200: +0.0620 (CI −0.0242 to +0.1482; not significant).
+
+Internal replication (48 disjoint seeds, fresh drand round, separate prereg):
+
+- R2_G_2400 − CM: **+0.2063** (95% CI +0.1274 to +0.2853; 34/48 wins).
+- Ops ratio: **0.7421×**, 0 FP. Verdict: **`R2G_2400_REPLICATED`**.
+- Pooled (96 seeds): **+0.2470 at 0.7780× ops, 74/96 wins, 0 FP**.
+
+Amortization (board cost 2,187,715 ops):
+
+| Architecture | Per-task ratio | Break-even N |
+|---|---:|---:|
+| R2_G_5200 | 0.9514× | 561 |
+| **R2_G_2400** | **0.8138×** | **292** |
+
+This is an internal replication only. External replication remains **0**.
+
 ## 5. Honest bottom line
 
 The V5 campaign materially changes the picture: there is now a **reproducible
