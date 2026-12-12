@@ -959,6 +959,16 @@ Subtract-inside-product construct + top-60 staging, 8 seeds:
 **`STABLE_PARTIAL`.** The simpler HO-50 selector remains the best measured
 configuration; no threshold was changed.
 
+## 4be. Bootstrap-ensemble selector — negative; selector line exhausted
+
+Collect exact fits, bootstrap-refit ×5, choose most stable: **0.7083, 14,314
+ops/task, 0 FP → `ENSEMBLE_PARTIAL`**. Worse than HO-50 (0.792).
+
+Five selector variants now measured (greedy 0.50, hierarchical 0.63–0.83, OMP
+0.77, agreement 0.73, bootstrap 0.71); the simplest top-60 first-fit (HO-50) is
+best at 0.79. **Selector tuning has reached diminishing returns under ~22 visible
+examples.**
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Bootstrap-ensemble selector (2026-12-12):** collecting exact fits and choosing the most coefficient-stable across 5 bootstrap refits gives **0.7083** at 14,314 ops/task (0 FP), **worse** than HO-50 (0.792). Five selector variants are now measured (greedy 0.50, hierarchical 0.63–0.83, OMP 0.77, agreement 0.73, bootstrap 0.71); the simplest top-60 first-fit is best. Selector tuning has reached diminishing returns under ~22 visible examples. External replication remains 0.
+>
 > **Selector stabilization attempt (2026-12-12):** ranking by holdout agreement plus tighter coefficients did **not** help. v1 exhausted the budget in the prefilter (0/6, 24k ops/task); v2 (top-200 shortlist) reached only **0.729** at 11,222 ops/task, below HO-50 (0.792), with `tree_flag` 1.00→0.75 and `deg_var` 0.25→0.00. **HO-50 remains the best measured configuration**; no threshold was changed. External replication remains 0.
 >
 > **Staged grammar v2 (2026-12-12):** adding the subtract-inside-product construct `f//(g*(h−1))` and widening staging to top-60 reaches **0.7917** on the graph composition suite at **9,982 ops/task** (**~430× cheaper** than the unpruned search) with 0 FP (8 seeds) → `STAGED2_PASS`. Density is now solved (`(deg_sum*100)//(n_nodes*(n_nodes-1))`) and tree_flag stabilizes at 1.00 via `EQ(...)`. Two tasks remain intermittent (deg-variance 0.25, deg-sum/edges 0.50). External replication remains 0.
