@@ -766,6 +766,20 @@ selection with train fit and holdout verification, 16 fresh seeds:
 Depth-2 proposal coverage works; **small-sample selection reliability** is the
 remaining limit. First run (0/4) was a budget-charging artifact, preserved.
 
+## 4an. Selection under shift — the holdout distribution is wrong
+
+Larger in-distribution holdout (28 examples) + MDL, 16 seeds:
+
+- **0.7500, 2,710 ops, 0 FP → `MDL_SELECTION_PARTIAL`.**
+- Forms are correct; one task solves only 0.125 of seeds.
+
+Diagnosis: the hidden split is **out-of-distribution** (longer sequences, wider
+values); a spurious in-distribution fit passes 28 visible examples and fails on
+shift. Selection is validated on the wrong distribution. v1's 0/4 was a
+budget-charging artifact, preserved.
+
+**Fix:** include shifted examples (longer L, wider values) in the visible holdout.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
