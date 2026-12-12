@@ -48,6 +48,13 @@ mechanism evolution in a bounded experimental scope.
   were null.
 - AGI, Level E, or independent external validation.
 
+## Gate-by-gate assessment
+
+See `GATE_ASSESSMENT.md` for gates A–J. Summary: first-order, bounded
+invention, narrow inheritance, bounded meta-discovery transfer and bounded
+second-order mechanism evolution are supported; compounding is partial;
+independent external reproducibility and AGI/Level E are not established.
+
 ## Distinction from HDA-1
 
 ## Execution deviation D1
@@ -57,6 +64,13 @@ executed **5 generations**. This was discovered after the confirmatory results
 were complete. No code or result was changed. Five generations exceeds the
 mission minimum, and P5 is computed as gen5 minus gen1. No sixth-generation
 claim is made.
+
+## Gate-by-gate assessment
+
+See `GATE_ASSESSMENT.md` for gates A–J. Summary: first-order, bounded
+invention, narrow inheritance, bounded meta-discovery transfer and bounded
+second-order mechanism evolution are supported; compounding is partial;
+independent external reproducibility and AGI/Level E are not established.
 
 ## Distinction from HDA-1
 

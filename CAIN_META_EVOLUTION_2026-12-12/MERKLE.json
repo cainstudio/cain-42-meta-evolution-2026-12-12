@@ -1,6 +1,6 @@
 {
  "schema": "cain42.meta.merkle.v1",
- "leaf_count": 48,
- "root": "66a0c5dbdb44408ca2b763d15156178cba141581a3a3845b00c9259ec47b3f95",
- "generated_at": "2026-12-12T01:11:31Z"
+ "leaf_count": 49,
+ "root": "41d7ed2e101b91405a0b8d3844a994f134f95bc1ba879d44ba85b4621da43b98",
+ "generated_at": "2026-12-12T01:13:15Z"
 }
