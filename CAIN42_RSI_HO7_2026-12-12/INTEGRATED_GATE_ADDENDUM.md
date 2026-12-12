@@ -752,6 +752,20 @@ Depth-1 candidate proposal (originals, squares, products, ratios) + greedy fit,
 Proposal works; **selection is the weak link**. Next: exhaustive small-subset
 selection with cross-validation, and depth-2 proposals for nested structures.
 
+## 4am. Selection v2 — depth-2 proposals, ~3.2/4
+
+Depth-2 proposals (`f//(g*g)`, `(f*f)//g`), correlation prefilter, exhaustive ≤2-term
+selection with train fit and holdout verification, 16 fresh seeds:
+
+- **Solve 0.7969, 11,490 ops, 0 FP → `SELECTION_V2_COVERS`.**
+- Nested statistics invented and selected: `sum_sq//(len*len)`, `(max*max)//len`,
+  `range*sum` (all 1.00).
+- `range^2 - sum` is found (correct form) but only 0.19 of seeds: a spurious
+  2-term fit passes the visible holdout and fails hidden on the rest.
+
+Depth-2 proposal coverage works; **small-sample selection reliability** is the
+remaining limit. First run (0/4) was a budget-charging artifact, preserved.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

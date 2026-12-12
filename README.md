@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Selection v2 (2026-12-12):** depth-2 proposals (`f//(g*g)`, `(f*f)//g`) plus correlation prefilter and exhaustive ≤2-term selection with train-only fit and holdout verification reach **0.7969** on a fresh held-out statistics suite (11,490 ops, 0 FP, 16 seeds) → `SELECTION_V2_COVERS`. Nested statistics are invented and selected (`sum_sq//(len*len)`, `(max*max)//len`, `range*sum` all at 1.00). One task (`range^2 - sum`) is found but intermittently fooled by a spurious visible fit (0.19). Depth-2 proposal coverage works; **small-sample selection reliability** is the remaining limit. External replication remains 0.
+>
 > **Basis invention (2026-12-12):** depth-1 candidate proposal (originals, squares, products, ratios) plus greedy least-squares fit scores **2/4** on a fresh held-out statistics suite (2,476 ops, 0 FP) → `BASIS_INVENTION_PARTIAL`. It invents `len*range` and `range*range`, but greedy selection misses `max*sum` (spurious visible fit) and cannot propose the nested ratio `sum_sq/(len*len)`. Proposal works; selection and proposal depth are the weak links. External replication remains 0.
 >
 > **Least-squares algebra (2026-12-12):** a 12-term predeclared nonlinear basis, fitted by least squares with integer rounding and exact verification, covers four held-out statistics **4/4** at 1,194 ops, 0 FP (16 seeds) → `LS_ALGEBRA_COVERS`. The learned programmes include a genuine quadratic variance form `1*len*sum_sq - 1*sum*sum`, plus `mean`, `range_per_len`, and `mean_sq`. The system learns the **coefficients**; the basis remains hand-specified. External replication remains 0.
