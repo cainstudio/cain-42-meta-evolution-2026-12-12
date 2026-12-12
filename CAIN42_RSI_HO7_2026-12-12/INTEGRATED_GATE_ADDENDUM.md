@@ -189,6 +189,31 @@ Amortization (board cost 2,187,715 ops):
 
 This is an internal replication only. External replication remains **0**.
 
+## 4h. HO5-E4 repaired by an adaptive per-task budget (new variant)
+
+The frozen HO5 endpoint E4 required `sesoi>=0.15`, `max_ops_ratio<=1.00`, 0 FP.
+Frozen L4@850 trailed: +0.5957 at **1.0508×** → **FAIL**, unchanged.
+
+New variant `L4_AB720` (same frozen L4 architecture, meta 5200, task budget 720):
+
+| Arm | Unseen-8 | Full ops | FP |
+|---|---:|---:|---:|
+| L4_AB720 | **0.9033** | 29,244 | 0 |
+| COMPUTE_MATCHED | 0.2993 | 31,692 | 0 |
+
+- **+0.6040** (95% CI +0.5559 to +0.6521), **32/32 wins**, ops **0.9227×**, 0 FP.
+- Internal replication, 32 disjoint seeds: **+0.6162** (CI +0.5894 to +0.6430),
+  **32/32 wins**, ops **0.9233×**, 0 FP.
+- Pooled: **+0.6101 at 0.9230× ops, 64/64 wins, 0 FP**.
+- Verdict: **`L4_AB720_E4_PASS`** and **`L4_AB720_E4_REPLICATED`**.
+
+Causal reading: a tighter per-task cap truncates search that the levers had
+already made unnecessary. Meta budget is an investment (lower meta → higher
+eval ops), so the efficiency lever is the search cap, not the meta cap.
+
+Boundary: the frozen L4@850 E4 failure stands; this is a new variant confirmed
+on fresh seeds. L5−L4 remains 0. External replication remains 0.
+
 ## 5. Honest bottom line
 
 The V5 campaign materially changes the picture: there is now a **reproducible
