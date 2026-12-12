@@ -82,7 +82,21 @@ unresolved gate.
 | N. Increasingly effective scientific discovery | **PASS (bounded)** | 0.6971 vs 0.4705 verified/10k ops |
 | O. Limits and failure prediction | **PARTIAL** | plateau accuracy 0.399; regime approximately linear |
 | P. HO6 selection-failure explanation | **PASS** | forensic selector analysis |
-| Q. HO7 selector within compute gate | **PASS vs HO6 / FAIL vs CM** | +0.1260 at 0.971× vs HO6; +0.0506 n.s. vs CM |
+| Q. HO7 selector within compute gate | **PARTIAL** | Budget3500: +0.1260 at 0.971× vs HO6; +0.0506 n.s. vs CM. Final Q1_META5200: **+0.0699 vs CM, CI +0.0022 to +0.1377, 0.997× CM** (P1 PASS), but 1.178× HO6 (P2 compute fail) |
+
+## 4b. HO7 FINAL — the CM comparison now passes
+
+Preregistered on 48 fresh seeds:
+
+| Contrast | Effect | 95% CI | Holm p | Ops | Result |
+|---|---:|---|---:|---:|---|
+| Q1_META5200 − CM | **+0.0699** | **+0.0022 to +0.1377** | **0.0379** | **0.997×** | **PASS** |
+| Q1_META5200 − HO6 | +0.1126 | +0.0235 to +0.2017 | 0.0167 | **1.178×** | capability pass, compute fail |
+
+The specific compute-matched comparison requested is now **supported** with
+zero false positives. The combined selector verdict remains
+`HO7_FINAL_SELECTOR_NOT_SUPPORTED` because the treatment costs 1.178× the HO6
+selector, above the 1.10× gate. The threshold was not lowered.
 
 ## 5. Honest bottom line
 
