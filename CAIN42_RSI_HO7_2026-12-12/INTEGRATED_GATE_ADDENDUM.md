@@ -398,6 +398,28 @@ mostly on tasks that fail; cheap-first adds a second attempt on the hardest
 tasks. Scheduling tricks do not create headroom. Real efficiency has only come
 from finding better levers per unit meta compute.
 
+## 4r. Learned lever prior — negative
+
+Family priors estimated on 8 development seeds, then a meta budget of 1600 with
+prior-ordered proposals vs a shuffled 2400 baseline, 32 fresh seeds:
+
+| Arm | Solve | Meta ops | Full ops | Levers | FP |
+|---|---:|---:|---:|---:|---:|
+| BASE (2400, shuffled) | **0.5580** | 10,667 | 25,760 | 3.25 | 0 |
+| PRIOR (1600, priors) | 0.5164 | 9,949 | 24,669 | 2.62 | 0 |
+
+- PRIOR − BASE: **−0.0417** (95% CI −0.0845 to +0.0012), **1/32 wins**.
+- Ops ratio **0.9576×**; verdict **`LEVER_PRIOR_NOT_SUPPORTED`**.
+
+The prior does not transfer to fresh seeds, consistent with the
+architecture×discovery-set interaction. Forcing family order starves the
+diversification that found the good levers.
+
+**Cycle ledger of interventions (all negative):** larger task suite (SD exponent
+≈0), equal-budget ensemble (collapse), fixed discovery set (rank flip, n=2),
+cascade (1.095× ops, 1 FP), lever prior (−0.042 capability). No efficiency or
+capability gain this cycle.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
