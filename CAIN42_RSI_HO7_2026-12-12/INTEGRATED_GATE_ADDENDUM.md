@@ -938,6 +938,17 @@ Top-40 staged search + `f//(g*h)`, `(f*m)//(g*h)`, `EQ(f,g)` constructs, 8 seeds
 - `tree_flag` solved via `EQ(n_components, n_nodes_minus_edges)` (7/8).
 - `density_pct` still needs a **subtract-inside-product** construct (`g*(h−1)`).
 
+## 4bc. Staged grammar v2 — 0.792 at ~10k ops/task
+
+Subtract-inside-product construct + top-60 staging, 8 seeds:
+
+- **Solve 0.7917 (4.75/6), 9,982 ops/task, 0 FP → `STAGED2_PASS`.**
+- Density closed (`(deg_sum*100)//(n_nodes*(n_nodes-1))`), tree_flag stabilized
+  via `EQ(...)`.
+- **~430× cheaper** than the unpruned search (4.34M → 10k ops/task), with higher
+  coverage (0.792 vs 0.687).
+- Two tasks remain intermittent (deg-variance 0.25, deg-sum/edges 0.50).
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

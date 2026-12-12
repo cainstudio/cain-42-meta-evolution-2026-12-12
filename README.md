@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Staged grammar v2 (2026-12-12):** adding the subtract-inside-product construct `f//(g*(h−1))` and widening staging to top-60 reaches **0.7917** on the graph composition suite at **9,982 ops/task** (**~430× cheaper** than the unpruned search) with 0 FP (8 seeds) → `STAGED2_PASS`. Density is now solved (`(deg_sum*100)//(n_nodes*(n_nodes-1))`) and tree_flag stabilizes at 1.00 via `EQ(...)`. Two tasks remain intermittent (deg-variance 0.25, deg-sum/edges 0.50). External replication remains 0.
+>
 > **Staged grammar (2026-12-12):** a top-40 correlation prefilter plus new constructs (`f//(g*h)`, `(f*m)//(g*h)`, `EQ(f,g)`) runs at **7,592 ops/task — 570× cheaper** than the unpruned search — with solve **0.625** (8 seeds, 0 FP) → `STAGED_PARTIAL`. The equality construct works: `tree_flag` solves via `EQ(n_components, n_nodes_minus_edges)` on 7/8 seeds. Coverage fell from 0.6875 to 0.625, and `density_pct` still needs a **subtract-inside-product** construct (`g*(h−1)`). External replication remains 0.
 >
 > **Graph composition suite (2026-12-12):** scaled-ratio grammar on graph composition targets solves **4/6** (0.6875) at **4,337,286 ops per seed**, 0 FP → `GRAPH_COMPOSE_PARTIAL`. Solved: average degree, edges-per-node %, degree variance numerator, degree-sum/edges. Failed: density (needs a **product in the denominator**) and tree_flag (**conditional**). Coverage is real but the procedure is **not compute-viable** at this grammar size; staging/pruning is required. External replication remains 0.
