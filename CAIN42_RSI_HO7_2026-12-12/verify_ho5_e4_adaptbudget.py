@@ -16,7 +16,7 @@ import subprocess
 import sys
 
 ROOT = pathlib.Path(os.environ.get("CAIN_ROOT", "/root/cain-studio-platform"))
-P = ROOT / "CAIN42_RSI_HO7_2026-12-12"
+P = pathlib.Path(os.environ.get("CAIN_EVIDENCE_OUT", str(ROOT / "CAIN42_RSI_HO7_2026-12-12")))
 CAFILE = "/etc/ssl/certs/ca-certificates.crt"
 F: list[str] = []
 

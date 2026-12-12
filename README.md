@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Reproduction kit v2 (2026-12-12, tested):** the earlier kit was non-functional (wrong paths, new seeds). v2 provides `verify_all.sh` (offline, zero CAIN imports → **ALL VERIFIERS PASS**) and `reproduce_strongest.sh` (re-executes E4 and M2 with the **frozen drand seeds** into a sandbox → **REPRODUCTION MATCH**: E4 +0.6040 at 0.9227×, M2 +0.4355 at 0.9621×). This makes the evidence independently runnable; it is **not** an external replication. Unaffiliated external replications remain **0**.
+>
 > **Ablation replication (2026-12-12):** on the broader 8-domain set with 16 fresh seeds, FULL 0.6387 → −composition **0.1250** (Δ **−0.5137**), EMPTY 0.0000. The load-bearing role of composition replicates with a larger effect; on these domains the no-lever arm has zero search candidates. The compositional-depth direction is being pursued in the parallel v9 lineage and is not claimed here.
 >
 > **Lever-family ablation (2026-12-12):** on a fixed modal map, removing **composition** drops solve from **0.5694 to 0.1617** (Δ −0.4077), while removing abstraction or grammar costs only −0.0506 / −0.0337; the no-lever floor is 0.0903. Compositional depth is the load-bearing primitive. The next evolutionary step must extend composition (recursive / depth-budgeted synthesis), not add single-stage aggregators. External replication remains 0.

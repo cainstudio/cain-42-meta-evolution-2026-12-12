@@ -446,6 +446,19 @@ composition, reuse of discovered sub-programs, depth-budgeted synthesis), not ad
 another single-stage aggregator. This direction is being pursued in the parallel
 v9 compositional lineage and is not claimed here.
 
+## 4t. Reproduction kit v2 — repaired and tested (not a replication)
+
+The previous kit was non-functional (wrong `src/` paths; re-drew seeds). v2:
+
+- `verify_all.sh` runs all standalone verifiers offline → **ALL VERIFIERS PASS**.
+- `reproduce_strongest.sh` re-executes E4 and M2 with the **frozen drand seeds**
+  into a sandbox, then compares metrics → **REPRODUCTION MATCH**
+  (E4 +0.6040 at 0.9227×; M2 +0.4355 at 0.9621×).
+
+This establishes that the evidence is independently runnable and re-executable.
+It does **not** establish external replication: no unaffiliated team has executed
+the kit. The external replication count remains **0**.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
