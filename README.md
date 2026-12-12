@@ -3,7 +3,7 @@
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
 > ## HEADLINE
-> **CAIN autonomously added new primitive-invention mechanisms after diagnosing recurring failures, inherited them, and the improved discovery mechanism solved more fresh, held-out tasks with zero false positives.**
+> **CAIN-42 demonstrated 8-generation empty-library compounding (0.0000 → 0.5990, 24/24 wins, 0 false positives) and a partial higher-order advantage (L4 − L3 +0.1172, p=0.017; L4 − compute-matched nonrecursive +0.5957 at 1.05× ops). Level 5 equals Level 4.**
 >
 > - Process capability across **5 executed generations**: **+0.1818** (set A), **+0.2227** (set B)
 > - FULL vs no-mechanism-evolution: **+0.2318** on both sets

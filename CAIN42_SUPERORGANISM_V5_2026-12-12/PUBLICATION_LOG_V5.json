@@ -1,0 +1,76 @@
+{
+  "schema": "cain42.superorganism_v5_publication_log.v1",
+  "generated_at": "2026-12-12T06:14:16Z",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "github": {
+    "status": "SUCCESS",
+    "repo": "cainstudio/cain42-superorganism-v5-supreme-rsi",
+    "url": "https://github.com/cainstudio/cain42-superorganism-v5-supreme-rsi",
+    "commit": "5de37d06ea07ba53703085892ba48be354698485",
+    "replication_issue": "https://github.com/cainstudio/cain42-superorganism-v5-supreme-rsi/issues/1"
+  },
+  "huggingface": {
+    "status": "SUCCESS",
+    "repo_id": "vicentenoriega/CAIN-42",
+    "url": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/tree/main/evidence/superorganism-v5-supreme-rsi-2026-12-12",
+    "commit_url": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/commit/dc6c100c3835ad91eaaadc8cd374d3c4ee50d5bc",
+    "root_pages_synced": true
+  },
+  "clawx_bundle": "https://clawx.click/evidence/superorganism-v5-supreme-rsi-2026-12-12/",
+  "live_http_checks": {
+    "cainstudio_v5_page": {
+      "url": "https://cainstudio.online/meta-evolution-v5.html",
+      "http": 200,
+      "ok": true,
+      "pin_count": null
+    },
+    "mcpgate_v5_page": {
+      "url": "https://mcpgate.online/meta-evolution-v5.html",
+      "http": 200,
+      "ok": true,
+      "pin_count": null
+    },
+    "clawx_v5_page": {
+      "url": "https://clawx.click/meta-evolution-v5.html",
+      "http": 200,
+      "ok": true,
+      "pin_count": null
+    },
+    "clawx_v5_bundle": {
+      "url": "https://clawx.click/evidence/superorganism-v5-supreme-rsi-2026-12-12/",
+      "http": 200,
+      "ok": true,
+      "pin_count": null
+    },
+    "cainstudio_v5_obs": {
+      "url": "https://cainstudio.online/meta-evolution-v5-observatory.json",
+      "http": 200,
+      "ok": true,
+      "pin_count": null
+    },
+    "clawx_v5_obs": {
+      "url": "https://clawx.click/meta-evolution-v5-observatory.json",
+      "http": 200,
+      "ok": true,
+      "pin_count": null
+    },
+    "cainstudio_home": {
+      "url": "https://cainstudio.online/?v5chk=1",
+      "http": 200,
+      "ok": true,
+      "pin_count": 1
+    },
+    "mcpgate_home": {
+      "url": "https://mcpgate.online/?v5chk=1",
+      "http": 200,
+      "ok": true,
+      "pin_count": 1
+    },
+    "clawx_home": {
+      "url": "https://clawx.click/?v5chk=1",
+      "http": 200,
+      "ok": false,
+      "pin_count": 0
+    }
+  }
+}

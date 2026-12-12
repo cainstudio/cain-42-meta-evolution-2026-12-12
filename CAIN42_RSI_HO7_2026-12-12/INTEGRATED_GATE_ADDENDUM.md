@@ -1,0 +1,101 @@
+# INTEGRATED GATE ADDENDUM — V5 + HO6 + HO7
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
+
+This addendum integrates three independently verified evidence packages. It
+does not overwrite any of them.
+
+## 1. V5 package — 17/17 verifier PASS
+
+`cain/meta_evo_v5/verify_superorganism_v5_offline.py` independently verifies:
+
+- RSI-HO-5 preregistration timestamp, provenance, 7 arms × 24 seeds, H1
+  recomputation, zero FP, verdict rule.
+- RSI-ELC-5 preregistration timestamp, provenance, 4 arms × 24 seeds, Gen8−Gen1
+  recomputation, verdict rule.
+- Scientist evaluator integrity, Merkle root, Ed25519 signature, SHA256SUMS,
+  status line and 0 external replications.
+
+**V5 8-generation empty-library compounding:** Gen 1 0.0000 → Gen 8 **0.5990**
+(+0.5990; 24/24 wins; Holm p≈0; 0 FP; 0.912× V4 ops; 0.691× compute-matched
+nonrecursive ops).
+
+**V5 higher-order:** L4 vs L3 **+0.1172** (95% CI 0.0213–0.2130; Holm
+p=0.017124; 0.984× ops); L4 vs V4 specialist +0.1725; L4 vs universal
+compute-matched nonrecursive **+0.5957** at **1.0508×** ops.
+
+**V5 Level-5:** L5−L4 = **+0.0000**; L5−L3 = +0.1172. Level 5 does not beat
+Level 4; it plateaus at Level 4.
+
+**V5 compositional:** 3-way superadditivity **+0.4688** on 8 unseen domains;
+2-way +0.5344; complementary Z +0.0906.
+
+**V5 memory:** under 40-distractor poisoned shift, hybrid causal memory
+0.9271 at 2276 ops vs permanent-inherit 0.9271 at 2478 ops (cap/1k 0.4092 vs
+0.3759).
+
+**V5 scientist:** M_SCI_1 0.8889 / 0.6971 verified per 10k ops vs M_SCI_0
+0.7778 / 0.4705.
+
+**V5 limits:** plateau predictor accuracy 0.399; growth regime approximately
+linear; 0 external replications.
+
+## 2. HO6 — selection failure, independently verified
+
+HO6 verifier **8/8 PASS**. HO6 selected `L4_V4_SPECIALIST_QSTAR`; on five
+untouched domains it scored 0.3274 vs static Q1 0.4464 (−0.1190; 17/24 wins).
+Forensic analysis shows validation solve/efficiency/lever count all favoured the
+specialist. A complexity penalty of ≈0.021 per lever flips the choice to Q1.
+This is a **selection-objective failure**, not a task-solving failure.
+
+## 3. HO7 — selector fixed in capability; compute gate
+
+| Selector | Unseen 5-domain | Ops | FP | Verdict |
+|---|---:|---:|---:|---|
+| HO6 validation (specialist) | 0.2956 | 20,972 | 0 | — |
+| Complexity 5200 (Q1) | 0.4816 | 22,957 | 0 | capability +0.1503; 1.165× ops → **FAIL** |
+| **Budget-3500 Q1** | **0.4216** | **20,373** | **0** | **+0.1260 vs HO6 at 0.971× ops; Holm p=0.0016 → SUPPORTED vs HO6** |
+| Compute-matched nonrecursive | 0.3710 | 25,750 | 0 | BUDGET3500 − CM = +0.0506, CI −0.016 to +0.118 → **not significant** |
+
+**HO7 budget-3500 verdict:** `HO7_BUDGET3500_SELECTOR_SUPPORTED` (48 fresh seeds,
+primary gate vs HO6 passes with 0.971× ops, 0 FP). It does **not** beat the
+compute-matched nonrecursive control significantly. That remains a separate,
+unresolved gate.
+
+## 4. Integrated gate table
+
+| Gate | Status | Evidence |
+|---|---|---|
+| A. Historical integrity | **PASS** | V4 20/20; V5 17/17; HO6 8/8 |
+| B. Empty-library compounding | **PASS** | V5 8 gens +0.5990, 24/24, 0 FP |
+| C. Improvement of improvement process | **PARTIAL** | V5 L4−L3 +0.1172, p=0.017; L5−L4=0 |
+| D. Higher-order cold-start transfer | **PARTIAL** | V5 2/4 criteria; L4 0.8906 vs L3 0.7734 vs CM 0.2949 |
+| E. Nonlinear composition | **PASS** | V5 3-way superadd +0.4688 |
+| F. Broad unseen-domain generalization | **PASS (bounded)** | V5 8 unseen domains 0.8906; not broad GI |
+| G. Independent adversarial evaluation | **PASS (internal)** | 6/6 reward-hacking; 12/12 tamper; 0 FP |
+| H. Autonomous scientific discovery | **PASS (bounded)** | M_SCI_1 0.8889 vs 0.7778 |
+| I. Adaptive memory / forgetting | **PASS (bounded)** | poisoned-shift hybrid 0.4092 vs 0.3759 cap/1k |
+| J. Compute-matched superiority | **PARTIAL** | V5 L4 vs CM +0.5957 at 1.0508×; HO7 selector vs CM +0.0506 n.s. |
+| K. Six-plus-generation recursive evolution | **PARTIAL** | V5 8 gens, 2/4 criteria |
+| L. Unaffiliated external replication | **BLOCKED** | 0 |
+| M. Level-5 successor of successor creators | **PARTIAL** | L5−L4 = 0; L5−L3 = +0.1172 |
+| N. Increasingly effective scientific discovery | **PASS (bounded)** | 0.6971 vs 0.4705 verified/10k ops |
+| O. Limits and failure prediction | **PARTIAL** | plateau accuracy 0.399; regime approximately linear |
+| P. HO6 selection-failure explanation | **PASS** | forensic selector analysis |
+| Q. HO7 selector within compute gate | **PASS vs HO6 / FAIL vs CM** | +0.1260 at 0.971× vs HO6; +0.0506 n.s. vs CM |
+
+## 5. Honest bottom line
+
+The V5 campaign materially changes the picture: there is now a **reproducible
+8-generation empty-library compounding result** and a **partial higher-order
+advantage** over L3 and the compute-matched universal control. Level 5 does not
+beat Level 4.
+
+The HO6 failure is explained and a budgeted selector now fixes it **against the
+HO6 selector** within 1.0× compute. It still does **not** significantly beat the
+compute-matched nonrecursive control, and Level 5 does not beat Level 4.
+External replication remains **0**.
+
+No claim is upgraded beyond **RSI: EXPERIMENTAL**. The next unresolved
+experiment is a selector that beats the **compute-matched nonrecursive control**
+on fresh seeds, not just the HO6 selector.
