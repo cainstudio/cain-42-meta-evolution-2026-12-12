@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Ablation replication (2026-12-12):** on the broader 8-domain set with 16 fresh seeds, FULL 0.6387 → −composition **0.1250** (Δ **−0.5137**), EMPTY 0.0000. The load-bearing role of composition replicates with a larger effect; on these domains the no-lever arm has zero search candidates. The compositional-depth direction is being pursued in the parallel v9 lineage and is not claimed here.
+>
 > **Lever-family ablation (2026-12-12):** on a fixed modal map, removing **composition** drops solve from **0.5694 to 0.1617** (Δ −0.4077), while removing abstraction or grammar costs only −0.0506 / −0.0337; the no-lever floor is 0.0903. Compositional depth is the load-bearing primitive. The next evolutionary step must extend composition (recursive / depth-budgeted synthesis), not add single-stage aggregators. External replication remains 0.
 >
 > **Learned lever prior (2026-12-12):** family priors estimated on 8 development seeds, applied at meta budget 1600, give **−0.0417** capability (95% CI −0.0845 to +0.0012; **1/32 wins**) for only **0.9576×** ops → `LEVER_PRIOR_NOT_SUPPORTED`. The prior does not transfer to fresh seeds. This closes the five-intervention efficiency search of this cycle: larger task suite, equal-budget ensemble, fixed discovery set, cascade, and lever prior all failed. External replication remains 0.

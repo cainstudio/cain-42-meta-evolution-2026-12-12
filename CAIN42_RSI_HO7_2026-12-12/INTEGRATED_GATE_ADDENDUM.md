@@ -436,9 +436,15 @@ Composition (two/three-stage synthesis) carries almost all of the capability;
 abstraction and grammar are marginal. This explains why random-lever placebos
 score near the floor: they rarely assemble a working composition chain.
 
+**Replication (8 unseen domains, 16 fresh seeds):** FULL 0.6387 → −composition
+0.1250 (**Δ −0.5137**), EMPTY 0.0000. The causal claim replicates with a larger
+effect; on these domains the no-lever arm has zero search candidates, so every
+solve depends on a discovered lever chain.
+
 **Direction:** the next primitive must extend *compositional depth* (recursive
 composition, reuse of discovered sub-programs, depth-budgeted synthesis), not add
-another single-stage aggregator.
+another single-stage aggregator. This direction is being pursued in the parallel
+v9 compositional lineage and is not claimed here.
 
 ## 5. Honest bottom line
 

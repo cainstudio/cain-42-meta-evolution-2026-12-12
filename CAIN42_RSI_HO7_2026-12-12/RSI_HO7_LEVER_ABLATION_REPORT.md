@@ -57,6 +57,19 @@ single-stage aggregators. A new primitive should therefore extend composition:
 Adding another single-stage operator is unlikely to move capability, because the
 ablation shows single-stage families contribute only ~0.03–0.05.
 
+## 4b. Internal replication (8 unseen domains, 16 fresh seeds)
+
+| Condition | Solve | Δ | Ops | Active |
+|---|---:|---:|---:|---:|
+| FULL | **0.6387** | — | 27,316 | 4 |
+| −composition | 0.1250 | **−0.5137** | 3,324 | 2 |
+| EMPTY (M0) | 0.0000 | −0.6387 | 0 | 0 |
+
+The composition ablation replicates with a larger effect on the broader 8-domain
+set. Note that on these domains the no-lever arm performs **zero** search
+candidates (the single-stage IR path is KSR-only), so every solve requires a
+discovered lever chain.
+
 ## 5. Status
 
 | Claim | Status |
@@ -69,6 +82,7 @@ ablation shows single-stage families contribute only ~0.03–0.05.
 ## 6. Evidence
 
 - `RSI_HO7_LEVER_ABLATION.json`
+- `RSI_HO7_LEVER_ABLATION_REPLICATION.json` (8 domains, 16 fresh seeds)
 - `RSI_HO7_LEVER_PRIOR_DEV.json` (modal-map source)
 - Code: `cain/meta_evo_v5/ho7_lever_ablation.py`
 - External replication: **0**
