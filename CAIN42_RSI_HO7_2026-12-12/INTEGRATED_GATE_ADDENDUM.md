@@ -592,6 +592,25 @@ neutral on dev but matters on the unseen set). The full static catalog is more
 robust than any dev-derived subset tested, so bundle-aware selection does not
 repair the recursive component.
 
+## 4ab. New primitive class closes the coverage gap
+
+Six predeclared run-length/stateful atoms, composed with frozen reducers, 16
+fresh seeds:
+
+| Arm | Solve | Ops | FP |
+|---|---:|---:|---:|
+| ALL | 0.9424 | 11,846 | 0 |
+| **ALL + new atoms** | **0.9980** | 11,955 | 0 |
+
+- **+0.0557** (95% CI +0.0482 to +0.0631), **16/16 wins**, ops **1.0092×**, 0 FP.
+- Replication (24 disjoint seeds): **+0.0475** (CI +0.0410 to +0.0540),
+  **24/24**, ops 1.0077×, 0 FP.
+- Pooled 40 seeds: **0.947 → 0.998, +0.0507 at ~1.008×**, 40/40 wins.
+
+The HO-17 residual gap was run-length/stateful structure. A small general atom
+class closes it at ~1% cost. First-order, hand-specified, disclosed. The 8-domain
+suite is now ~99.9% solved and therefore **saturated** for this architecture.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
