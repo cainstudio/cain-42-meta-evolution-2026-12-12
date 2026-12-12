@@ -726,6 +726,18 @@ This is a first step toward parameter-space invention: the system can build new
 scalar functions arithmetically from existing ones. The feature set and linear
 form remain hand-specified; nonlinear combinations are the next test.
 
+## 4ak. Least-squares algebra — learned combinations, quadratic variance form
+
+12-term predeclared nonlinear basis, least-squares coefficient fit, integer
+rounding, exact verification; 16 fresh seeds:
+
+- **Solve 1.0000 (4/4), 1,194 ops, 0 FP → `LS_ALGEBRA_COVERS`.**
+- `var_num = 1*len*sum_sq - 1*sum*sum` (quadratic form learned from two basis terms).
+- `mean = sum//len`, `range_per_len = (max-min)//len`, `mean_sq = sum_sq//len`.
+
+The system **learns the coefficients**; the basis remains hand-specified. This is
+learning the combination, not the basis.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
