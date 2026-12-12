@@ -515,6 +515,27 @@ Integrity boundary: the unreachable IDs are protected evaluation tasks; primitiv
 will **not** be designed to them. New atoms must follow public domain-level
 structure only.
 
+## 4x. Static all-lever engine dominates the recursive arms
+
+32 fresh seeds, 42 protected tasks:
+
+| Arm | Solve | Ops | FP |
+|---|---:|---:|---:|
+| **ALL (10 levers, budget 1000, no meta)** | **0.8534** | **10,027** | 0 |
+| M2 (meta 5200 + eval 600) | 0.7775 | 25,126 | 0 |
+| CM | 0.3713 | 25,691 | 0 |
+
+- ALL − M2: **+0.0759** (95% CI +0.0283 to +0.1234; 20/4), ops **0.3991×**.
+- ALL − CM: **+0.4821** (95% CI +0.4519 to +0.5124; **32/32**), ops **0.3903×**, 0 FP.
+- Internal replication (32 disjoint seeds): ALL−M2 **+0.0521**, ALL−CM **+0.4754 (32/32)**,
+  ops 0.4005×/0.3845×, 0 FP.
+- Pooled 64 seeds: **+0.479 at ~0.39× ops, 64/64 wins, 0 FP**.
+
+Interpretation: the meta phase prunes levers that are collectively necessary. A
+static, hand-specified rich catalog is more capable and ~2.5× cheaper than the
+recursive discovery arms. This is a first-order capability result and a direct
+negative for the recursive-selection component; it does not establish RSI or AGI.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
