@@ -475,6 +475,25 @@ Depth-4 does solve 54 instances, but the engine's curated depth-3 recipes are fa
 more efficient per op. "Composition is load-bearing" does not imply "more depth
 is better": the value is in **targeted** composition, not brute depth.
 
+## 4v. Learned sub-program library — negative, including equal-op top-up
+
+Mined 6 recurring compositions from 4 dev seeds; confirmed on 24 fresh seeds:
+
+| Arm | Solve | Ops | Cap/10k | Verdict |
+|---|---:|---:|---:|---|
+| A engine 1000 | **0.7599** | 24,820 | 0.3062 | — |
+| B engine 600 + library | 0.6290 | 18,341 | **0.3429** | NOT_SUPPORTED |
+| B' + engine top-up to 1000 | 0.7093 | 24,167 | 0.2935 | TOPOUT_NOT_SUPPORTED |
+
+- B: −0.1310 (0/22 wins) but +12% capability per 10k ops (exploratory).
+- B': −0.0685 (95% CI −0.0922 to −0.0447; 2/20 wins), ops 0.9882×.
+- Zero false positives in both.
+
+Even returning the saved ops to engine search does not recover parity: the mined
+compositions are largely redundant with the engine's own search, and a fresh
+top-up pass pays rediscovery cost. Learned abstraction, as implemented, is **not
+supported**.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

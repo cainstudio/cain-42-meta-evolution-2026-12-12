@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Learned sub-program library (2026-12-12):** mining 6 recurring compositions from 4 dev seeds and adding them as reusable atoms gives **0.6290** vs engine-1000 **0.7599** (Δ −0.1310) at 0.739× ops — higher capability per op (+12%) but lower absolute capability. Equal-op top-up (engine 600 + library + engine to 1000) still trails: **0.7093 vs 0.7778** (Δ −0.0685, 95% CI −0.0922 to −0.0447; 2/24 wins, ops 0.9882×) → `TOPOUT_NOT_SUPPORTED`. The mined compositions are largely redundant with the engine's own search. External replication remains 0.
+>
 > **Depth-4 composition (2026-12-12):** equal-budget test — engine budget 1000 vs engine 600 + depth-4 chains (400 ops). A scores **0.7688**, B **0.6131** (B − A **−0.1558**, 95% CI −0.1834 to −0.1281, **0/24 wins**, ops 0.9584×) → `DEPTH4_NOT_SUPPORTED`. Depth-4 solves 54 instances, but curated depth-3 search is more efficient per op. Composition is load-bearing; **brute depth is not** the answer. External replication remains 0.
 >
 > **Reproduction kit v2 (2026-12-12, tested):** the earlier kit was non-functional (wrong paths, new seeds). v2 provides `verify_all.sh` (offline, zero CAIN imports → **ALL VERIFIERS PASS**) and `reproduce_strongest.sh` (re-executes E4 and M2 with the **frozen drand seeds** into a sandbox → **REPRODUCTION MATCH**: E4 +0.6040 at 0.9227×, M2 +0.4355 at 0.9621×). This makes the evidence independently runnable; it is **not** an external replication. Unaffiliated external replications remain **0**.
