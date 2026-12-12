@@ -254,6 +254,28 @@ The adaptive per-task budget is now validated on two independent architecture
 families (HO5 L4 and HO7 M2). It is an efficiency primitive, not a capability
 invention: it removes redundant search.
 
+## 4k. Two efficiency primitives compose; break-even N ≈ 187–228
+
+R2G_COMP = meta budget 2400 + task budget 720 on R2_G.
+
+Primary (48 seeds): R2G_COMP 0.5437 vs CM 0.3537 → **+0.1900**
+(95% CI +0.1145 to +0.2654; 33/48 wins), ops **0.6546×**, 0 FP,
+break-even **N≈187**. Verdict **`R2G_COMP_PASS`**.
+
+Internal replication (48 disjoint seeds): **+0.2143** (CI +0.1430 to +0.2856;
+39/48), ops **0.7274×**, 0 FP, break-even **N≈228** → **`R2G_COMP_REPLICATED`**.
+
+Pooled 96 seeds: **+0.2021 at 0.6910× ops, 72/96 wins, 0 FP.**
+
+| Configuration | vs CM | Per-task ops | Break-even N |
+|---|---:|---:|---:|
+| R2_G_5200 tb850 | +0.1925 | 0.9674× | 561 |
+| R2_G_2400 tb850 | +0.2877 | 0.8138× | 292 |
+| R2G_COMP | +0.2021 | 0.6910× | 187–228 |
+
+Annealed per-generation budgets (850→720→600) gave no dev advantage and were
+not promoted. Preserved in `RSI_HO7_ANNEAL_DEV.json`.
+
 ## 5. Honest bottom line
 
 The V5 campaign materially changes the picture: there is now a **reproducible

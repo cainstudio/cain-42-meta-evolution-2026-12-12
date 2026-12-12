@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Composed efficiency primitives (2026-12-12):** `R2G_COMP` = meta budget 2400 + task budget 720 beats the compute-matched control by **+0.1900** (95% CI +0.1145 to +0.2654; 33/48) at **0.6546×** ops, 0 FP; replication **+0.2143** (39/48) at **0.7274×**. Pooled 96 seeds: **+0.2021 at 0.6910×, 72/96 wins, 0 FP**. Selection break-even falls to **N≈187–228** (from 561). Annealed per-generation budgets gave no dev advantage and were not promoted. External replication remains 0.
+>
 > **HO7-M2 repair (2026-12-12):** `M2_AB600` (task budget 600) beats the compute-matched nonrecursive control by **+0.4355** (95% CI +0.3874 to +0.4837; **46/48 wins**) at **0.9621×** ops, 0 FP. Internal replication on 48 disjoint seeds: **+0.4221** (95% CI +0.3824 to +0.4618; **46/48**) at **0.9774×**, 0 FP. Pooled 96 seeds: **+0.4288 at 0.9698×, 92/96 wins, 0 FP**. The frozen M2@850 failure (1.1206×) is preserved. External replication remains 0.
 >
 > **HO5 Level-5 check (2026-12-12):** under the same adaptive budget, L5 − L4 = **+0.00098** (95% CI −0.0010 to +0.0030; **1/32 wins**), ops 0.9869×. The Level-5 plateau is **robust**, not an artifact of the task budget. Higher-order gain beyond Level 4 remains **not established**.
