@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Vocabulary invention by duality (2026-12-12):** a complement rule (`n_pos`→`n_neg`,`n_zero`; `sum`,`sum_abs`→`sum_pos`,`sum_neg`) adds usable base features: **4/6** (0.6667, 19,440 ops, 0 FP, 8 seeds) → `DUALITY_VOCAB_PARTIAL`. New features are genuinely used (`zero_count` via `1*n_zero`, `mean_pos` via `1*sum_pos//n_pos`). The two misses are **beam-budget truncation** for a 2-term fit and a missing **offset-denominator** grammar (`g+1`). v1 (0.333) was a stale feature-list bug, preserved. External replication remains 0.
+>
 > **Scaled invention (2026-12-12):** 8 base features, 220 proposed terms, beam selection up to 3 terms, shifted validation → **5/6** (0.8333, 11,900 ops, 0 FP, 8 seeds) → `SCALED_INVENTION_PARTIAL`. Exact inventions include `len*sum_sq - sum^2` and `sum_abs//len`. The single miss (`pos_minus_neg`) is a **base-vocabulary gap** (`n_neg`/`n_zero` absent), not a search failure. The machinery scales; the base is the limit. External replication remains 0.
 >
 > **Reliable term selection (2026-12-12):** shifted validation (hidden-matched L 24–40, ±50), bounded coefficients (|c|≤3), and **exhaustive** ≤2-term search (no correlation prefilter) reach **1.0000 (4/4)** on 16/16 seeds at 5,162 ops, 0 FP → `SHIFT_VALIDATION_ROBUST`. All four nested statistics are invented and selected on every seed. Iterations disclosed: v1 0.797, v2 0.766, v3 1.000; the decisive fix was removing the top-24 prefilter, which sometimes excluded the true term on six train points. External replication remains 0.

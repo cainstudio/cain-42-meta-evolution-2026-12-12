@@ -801,6 +801,20 @@ and **exhaustive** ≤2-term search (no correlation prefilter), 16 fresh seeds:
   search failure. The invention machinery scales; the **base vocabulary** is the
   remaining limit.
 
+## 4aq. Vocabulary invention by duality — 4/6
+
+Complement/duality rule added `n_neg`, `n_zero`, `sum_pos`, `sum_neg`; HO-36
+selection reused. v2 (fresh seeds): **0.6667 (4/6), 19,440 ops, 0 FP**.
+
+- New features are **used**: `zero_count` solves via `1*n_zero`; `mean_pos` via
+  `1*sum_pos//n_pos`.
+- Failures: `pos_minus_neg` needs a 2-term fit beyond the beam budget;
+  `pos_over_zero_plus1` needs an offset denominator (`g+1`) absent from the
+  grammar.
+- v1 (0.333) was a stale feature-list bug, preserved.
+
+So the rule works; **search budget and proposal grammar** are the remaining gaps.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
