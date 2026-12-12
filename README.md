@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Order-atom DSL extension (2026-12-12):** five predeclared general order atoms (`sort_asc`, `sort_desc`, `rank_asc`, `prefix_max`, `prefix_min`) solve **1 of 8** novel tasks: `mode_freq` via **`longest_const_run(sort_asc(x))`** (solve 0.125, 3,488 ops, 0 FP) → `ORDER_ATOMS_PARTIAL`. This is genuine **compositional generalization inside the DSL** — a new order atom combined with an existing reducer — but it is **targeted coverage, not broad reasoning**; 7/8 novel tasks remain at zero. External replication remains 0.
+>
 > **Novel function class — zero coverage (2026-12-12):** on eight predeclared functions requiring sorting/selection, number theory, or DP (`inv_count`, `gcd_list`, `prime_count`, `lis_len`, `mode_freq`, `inc_run_longest`, `local_min_count`, `alt_sum`), the architecture solves **0.0000** (CM also 0.0000; 16 seeds; 0 FP) → `NOVEL_CLASS_LIMIT`. The ~100% template-suite result is **catalog coverage, not general synthesis**. Capability is a direct function of the primitive catalog; the recursive layer cannot compensate. External replication remains 0.
 >
 > **Atom transfer boundary (2026-12-12):** the six new atoms produce **0 new solves** on the four LODO domains: ALL 0.7385 vs ALL+atoms 0.7313 (Δ **−0.0073**, 95% CI −0.0285 to +0.0139; 9 wins / 10 losses; ops 1.0341×) → `ATOM_TRANSFER_FAIL`. The +5-point gain on the 8-domain suite is **suite-specific coverage**, not a general primitive improvement. External replication remains 0.

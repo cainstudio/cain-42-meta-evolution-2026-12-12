@@ -660,6 +660,20 @@ On a new function class the architecture has zero capability. This is the
 program's most important boundary: capability is a direct function of the
 primitive catalog; the recursive layer cannot compensate for a missing class.
 
+## 4af. Order atoms — one novel task solved by composition
+
+Five predeclared order atoms (`sort_asc`, `sort_desc`, `rank_asc`, `prefix_max`,
+`prefix_min`) on the novel suite, 16 seeds:
+
+- Solve **0.125** (1/8), 3,488 ops, 0 FP → **`ORDER_ATOMS_PARTIAL`**.
+- The only solved task is `mode_freq`, via **`longest_const_run(sort_asc(x))`** —
+  a genuine composition of a new order atom with an existing reducer.
+- The other seven novel tasks remain at 0.00; each needs its own algorithmic
+  construct (inversions/DP, gcd/prime folds, LIS).
+
+This is real compositional generalization inside the DSL, but targeted coverage,
+not broad reasoning. Capability remains catalog-dependent.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
