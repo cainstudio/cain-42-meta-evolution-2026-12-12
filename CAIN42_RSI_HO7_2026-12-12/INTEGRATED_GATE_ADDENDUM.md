@@ -738,6 +738,20 @@ rounding, exact verification; 16 fresh seeds:
 The system **learns the coefficients**; the basis remains hand-specified. This is
 learning the combination, not the basis.
 
+## 4al. Basis invention — 2/4; greedy selection unreliable
+
+Depth-1 candidate proposal (originals, squares, products, ratios) + greedy fit,
+16 seeds: **0.5000 (2/4), 2,476 ops, 0 FP → `BASIS_INVENTION_PARTIAL`**.
+
+- Solved: `len_times_range` (`1*len*range`), `range_sq` (`1*range*range`) —
+  genuinely new terms.
+- Failed: `max_times_sum` (greedy picked a spurious term that fit visible data and
+  failed hidden validation), `sum_sq_over_len_sq` (nested denominator beyond
+  depth-1 proposal).
+
+Proposal works; **selection is the weak link**. Next: exhaustive small-subset
+selection with cross-validation, and depth-2 proposals for nested structures.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
