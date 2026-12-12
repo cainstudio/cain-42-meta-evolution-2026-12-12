@@ -790,6 +790,17 @@ and **exhaustive** ≤2-term search (no correlation prefilter), 16 fresh seeds:
 - The decisive fix was removing the top-24 prefilter, which sometimes excluded the
   true term on six train points (v1 0.797, v2 0.766, v3 1.000; all disclosed).
 
+## 4ap. Scaled invention — 5/6; the miss is a base-vocabulary gap
+
+8 base features, 220 proposed terms, beam selection (≤3 terms), shifted validation,
+8 seeds:
+
+- **Solve 0.8333 (5/6), 11,900 ops, 0 FP → `SCALED_INVENTION_PARTIAL`.**
+- Five statistics invented exactly, including `len*sum_sq - sum^2`.
+- `pos_minus_neg` fails because `n_neg`/`n_zero` are absent from the base — not a
+  search failure. The invention machinery scales; the **base vocabulary** is the
+  remaining limit.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

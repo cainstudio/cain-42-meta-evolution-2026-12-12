@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Scaled invention (2026-12-12):** 8 base features, 220 proposed terms, beam selection up to 3 terms, shifted validation → **5/6** (0.8333, 11,900 ops, 0 FP, 8 seeds) → `SCALED_INVENTION_PARTIAL`. Exact inventions include `len*sum_sq - sum^2` and `sum_abs//len`. The single miss (`pos_minus_neg`) is a **base-vocabulary gap** (`n_neg`/`n_zero` absent), not a search failure. The machinery scales; the base is the limit. External replication remains 0.
+>
 > **Reliable term selection (2026-12-12):** shifted validation (hidden-matched L 24–40, ±50), bounded coefficients (|c|≤3), and **exhaustive** ≤2-term search (no correlation prefilter) reach **1.0000 (4/4)** on 16/16 seeds at 5,162 ops, 0 FP → `SHIFT_VALIDATION_ROBUST`. All four nested statistics are invented and selected on every seed. Iterations disclosed: v1 0.797, v2 0.766, v3 1.000; the decisive fix was removing the top-24 prefilter, which sometimes excluded the true term on six train points. External replication remains 0.
 >
 > **Selection under distribution shift (2026-12-12):** a larger in-distribution holdout (28 examples) plus MDL gives **0.7500** (2,710 ops, 0 FP) → `MDL_SELECTION_PARTIAL`. The forms are correct, but one task solves only 0.125 of seeds. Diagnosis: the hidden split is **out-of-distribution** (longer sequences, wider values), so a spurious in-distribution fit passes 28 visible examples and fails on shift — selection is validated on the wrong distribution. v1 (0/4) was a budget-charging artifact, preserved. The fix is shifted validation examples. External replication remains 0.
