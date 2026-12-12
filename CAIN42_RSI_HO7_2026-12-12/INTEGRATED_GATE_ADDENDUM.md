@@ -700,6 +700,18 @@ So composition covers 6/8; the invention gap is exactly **stateful dynamic
 programming**, not general reasoning. This is the sharpest statement of the
 remaining primitive boundary.
 
+## 4ai. Parameterized DP families — held-out coverage 4/4
+
+General combinators `pair_count(pred)` and `subseq_len(mode)`, tested on a
+held-out micro-suite using different parameter values, 16 seeds:
+
+- **Solve 1.0000 (4/4), 1,156 ops, 0 FP → `DP_FAMILY_COVERS`.**
+- Correct parameter selected every time: `eq`, `sum_gt_0`, `lt`, `dec`.
+
+A **parameterized** stateful combinator generalizes across parameter values and
+closes the HO-28 DP gap. The remaining question is invention of the parameter
+space itself, which is still hand-specified.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
