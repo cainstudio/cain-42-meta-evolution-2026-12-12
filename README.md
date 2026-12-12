@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **RSI-HO-7 (2026-12-12):** HO6's selection failure is causally explained: validation solve/levers favoured a specialist. A complexity-penalized selector fixes the capability (+0.1503, 95% CI +0.0751 to +0.2255) but costs **1.165×** compute, above the preregistered **1.10×** gate. Verdict: **HO7_COMPLEXITY_SELECTOR_NOT_SUPPORTED**. The threshold was not lowered.
+>
 > **RSI-SO-3 boundary:** the preregistered third-order test (adaptive selection of the improvement trigger) is **NOT SUPPORTED**. Adaptive used 3.6–3.8× the compute of fixed triggers and did not improve final process capability. No third-order claim is made.
 >
 > This is **not** third-order RSI, not AGI, and not externally replicated. The
