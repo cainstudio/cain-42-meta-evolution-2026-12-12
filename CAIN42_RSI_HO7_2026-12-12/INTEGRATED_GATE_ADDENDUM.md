@@ -929,6 +929,15 @@ Coverage is real but the procedure is **not compute-viable**: the ~2,000-candida
 grammar with an exhaustive pair loop costs 4.3M ops per seed. Grammar staging is
 required before scaling.
 
+## 4bb. Staged grammar — 570× cheaper, coverage 0.625
+
+Top-40 staged search + `f//(g*h)`, `(f*m)//(g*h)`, `EQ(f,g)` constructs, 8 seeds:
+
+- **Solve 0.625 (3.75/6), 7,592 ops/task, 0 FP → `STAGED_PARTIAL`.**
+- Compute **570× cheaper** than HO-48 (4.34M → 7.6k), but coverage fell 0.6875 → 0.625.
+- `tree_flag` solved via `EQ(n_components, n_nodes_minus_edges)` (7/8).
+- `density_pct` still needs a **subtract-inside-product** construct (`g*(h−1)`).
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
