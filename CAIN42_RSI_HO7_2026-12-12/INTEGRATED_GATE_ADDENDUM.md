@@ -674,6 +674,20 @@ Five predeclared order atoms (`sort_asc`, `sort_desc`, `rank_asc`, `prefix_max`,
 This is real compositional generalization inside the DSL, but targeted coverage,
 not broad reasoning. Capability remains catalog-dependent.
 
+## 4ag. Algorithmic DSL covers the novel class; 5/8 by composition
+
+Predeclared algorithmic extension (atoms + three direct operators), 16 seeds:
+
+- **Solve 1.0000 (8/8), 3,344 ops, 0 FP → `ALGO_DSL_COVERS`.**
+- Composition: `sum(prime_flags)`, `longest_const_run(sort_asc)`,
+  `max(inc_run_lengths)`, `sum(local_min_flags)`, `sum(alt_signed)`.
+- Direct: `inversion_count`, `fold_gcd`, `lis_length`.
+
+The synthesis engine **generalizes compositionally**: 5/8 novel tasks were solved
+by composing a new list->list atom with an existing reducer. The bottleneck is
+**primitive invention** (hand-specified), not composition. Loops/recursion are the
+missing DSL construct needed to invent the direct operators.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
