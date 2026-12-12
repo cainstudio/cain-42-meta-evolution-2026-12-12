@@ -848,6 +848,18 @@ The HO-40 procedure, applied to string inputs with a new base, 8 seeds:
 The procedure **transfers across input types**; the limit was a grammar construct
 (scaled ratios), not the domain. Base features remain hand-specified.
 
+## 4au. Automatic typed features on integer grids — 6/6
+
+Generic 2D extractor (counts, aggregates, rows/cols, diagonals, corners) with the
+unchanged HO-40 selection, 8 seeds:
+
+- **Solve 1.0000 (6/6), 2,718 ops, 0 FP → `GRID_AUTO_PASS`.**
+- Pairs solve `max-min`, `row_max-row_min`, `n_pos-n_neg`; singles solve `sum`,
+  `diag`, `corners`.
+
+The procedure now works on **three input domains** (lists, strings, grids). The
+feature library remains hand-written but domain-generic.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
