@@ -98,6 +98,28 @@ zero false positives. The combined selector verdict remains
 `HO7_FINAL_SELECTOR_NOT_SUPPORTED` because the treatment costs 1.178× the HO6
 selector, above the 1.10× gate. The threshold was not lowered.
 
+## 4c. HO7-M2 — strongest capability selector, 2.1% over the compute gate
+
+48 fresh seeds, 5 untouched domains:
+
+| Arm | Unseen mean | Ops | FP |
+|---|---:|---:|---:|
+| M2_FULL | **0.7956** | 28,788 | 0 |
+| HO6_SELECTED | 0.2867 | 22,018 | 0 |
+| COMPUTE_MATCHED | 0.3775 | 25,690 | 0 |
+
+- M2 − CM: **+0.4182** (95% CI +0.3844 to +0.4519; 48/48 wins; p≈1.9e-137).
+- M2 − HO6: **+0.5089** (95% CI +0.4468 to +0.5711; 47/48 wins).
+- Ops ratio vs CM: **1.1206×** (gate 1.10×) → **fails by 2.1%**.
+- Ops ratio vs HO6: **1.3075×** → fails.
+- Verdict: **`HO7_M2_BEATS_CM_NOT_SUPPORTED`** under the strict compute gate.
+
+This is the strongest capability selector result so far, and the compute gap is
+now only **2.1%** vs CM. It still fails the frozen gate. The exact next step is
+an M2 task-budget reduction (or amortized stream protocol) that cuts ≥2.1% of
+evaluation ops without losing the capability advantage, preregistered on fresh
+seeds.
+
 ## 5. Honest bottom line
 
 The V5 campaign materially changes the picture: there is now a **reproducible
