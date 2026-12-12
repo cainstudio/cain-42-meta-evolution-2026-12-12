@@ -120,6 +120,14 @@ an M2 task-budget reduction (or amortized stream protocol) that cuts ≥2.1% of
 evaluation ops without losing the capability advantage, preregistered on fresh
 seeds.
 
+## 4d. Out-of-sample structural-proxy validation
+
+- Round 1 (10 new architectures, blind naive proxy): Top-1 mismatch, Spearman **−0.006** → falsifier met.
+- Round 2 (10 new architectures, proxy learned from round 1, frozen): Top-1 **match**, Spearman **0.813** → capability ranking predicted out-of-sample.
+- Capability Top-1 R2_B: **+0.4013 vs CM**, but **1.1502× ops** → compute gate fails.
+- Compute-constrained proxy candidate R2_G: **+0.1925 vs CM** (95% CI +0.1281 to +0.2568), **0.9674× ops**, 0 FP → **`PROXY_R2G_SUPPORTED`**.
+- Limitation: the compute constraint uses measured board ops, not a fully blind structural op-cost proxy. That is the next experiment.
+
 ## 5. Honest bottom line
 
 The V5 campaign materially changes the picture: there is now a **reproducible
