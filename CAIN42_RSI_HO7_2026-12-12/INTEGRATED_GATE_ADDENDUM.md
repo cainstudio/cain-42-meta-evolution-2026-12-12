@@ -374,6 +374,27 @@ performance under one discovery set is not expected performance across sets.
 Averaging over discovery sets is the only unbiased route, and it is the compute
 cost the 1.10× gate forbids.
 
+## 4q. Anytime budget cascade — superset capability, no compute saving
+
+Cascade: cheap pass at task budget 300, full pass at 600 only on failures; the
+full pass reuses the direct arm's RNG, so outcomes are reproduced.
+
+| Arm | Solve | Eval ops | Full ops | FP |
+|---|---:|---:|---:|---:|
+| DIRECT600 | 0.8065 | 9,217 | 25,682 | 0 |
+| CASCADE | 0.8155 | 11,653 | 28,118 | **1** |
+| CM | 0.3862 | 25,472 | 41,937 | 0 |
+
+- Capability superset confirmed: **+0.0089** (10 wins, 0 losses).
+- Ops ratio CASCADE/DIRECT: **1.0948×** (gate ≤0.85) → **FAIL**.
+- One false positive in the cheap pass → **FAIL** the zero-FP gate.
+- Verdict: **`CASCADE_NOT_SUPPORTED`**.
+
+Cause: per-task ops are difficulty-dominated, not cap-dominated. The cap binds
+mostly on tasks that fail; cheap-first adds a second attempt on the hardest
+tasks. Scheduling tricks do not create headroom. Real efficiency has only come
+from finding better levers per unit meta compute.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
