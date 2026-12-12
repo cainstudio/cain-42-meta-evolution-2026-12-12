@@ -214,6 +214,25 @@ eval ops), so the efficiency lever is the search cap, not the meta cap.
 Boundary: the frozen L4@850 E4 failure stands; this is a new variant confirmed
 on fresh seeds. L5−L4 remains 0. External replication remains 0.
 
+## 4i. Level-5 plateau is robust to the adaptive budget (negative result)
+
+Question: does the efficiency fix unlock a fifth-order advantage?
+
+32 fresh drand seeds, task budget 720, meta 5200:
+
+| Arm | Unseen-8 | Levers | Ops | FP |
+|---|---:|---:|---:|---:|
+| L5_AB720 | 0.9077 | 5.59 | 29,107 | 0 |
+| L4_AB720 | 0.9067 | 5.66 | 29,493 | 0 |
+
+- L5 − L4: **+0.00098** (95% CI −0.0010 to +0.0030; 1 win, 0 losses).
+- Ops ratio: 0.9869×.
+- Verdict: **`L5_AB720_PLATEAUS_OR_BELOW`**.
+
+The Level-5 plateau is **not** an artifact of the 850 task budget. L5 discovers
+no more useful levers than L4 (5.59 vs 5.66) and does not transfer better.
+Higher-order gain beyond Level 4 remains **not established**.
+
 ## 5. Honest bottom line
 
 The V5 campaign materially changes the picture: there is now a **reproducible
