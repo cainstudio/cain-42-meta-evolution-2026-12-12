@@ -13,7 +13,7 @@ def main():
     chk("prereg sha256",res["prereg_sha256"]==hashlib.sha256(pre_p.read_bytes()).hexdigest())
     chk("rfc flag",bool(res["rfc3161_verified"]))
     rows=res["raw_rows"]; chk("seeds",len(rows)==pre["n_seeds"])
-    per={sp:round(st.fmean(r["per"][sp] for r in rows),3) for sp in pre["domains"]}
+    per={sp:round(st.fmean(r["per"][sp] for r in rows),4) for sp in pre["domains"]}
     chk("per-domain",all(abs(res["per_domain"][sp]-v)<1e-9 for sp,v in per.items()))
     solve=round(st.fmean(r["solve"] for r in rows),6)
     chk("solve",abs(res["arch"]["solve"]-solve)<1e-9)

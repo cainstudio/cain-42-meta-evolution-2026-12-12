@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Feature layer beneath composition (2026-12-12):** adding the generic feature layer beneath the all-lever engine raises the 8-domain solve from **0.9316 to 0.9453** (+0.0137, 95% CI +0.0053 to +0.0220; 6 wins / 0 losses) at **1.0028×** ops, 0 FP. The effect is positive but **below the preregistered 2-point SESOI** → `BENEATH_NOT_SUPPORTED`. The threshold was not lowered. The layer is complementary but marginal. External replication remains 0.
+>
 > **Generic features on the real suite (2026-12-12):** a type-generic sequence feature layer (prefix sums, diff statistics, run lengths, counts, aggregates) plus linear pair composition reaches **0.7852** on the original 8-domain suite (33,748 ops, 0 FP, 8 seeds, 64 tasks) → `REAL_UNIFY_PASS`. Strongest domains: causal 0.875, optimization/info-theory 0.859; weakest: automata and symbolic logic 0.641. It is **not compute-competitive** (33.7k vs 11.7k ops for the tuned all-lever engine) and does not replace composition for the weakest domains. External replication remains 0.
 >
 > **One recursive extractor (2026-12-12):** a single walker over ints/strings/ragged lists, with the unchanged pair-selection procedure, reaches **0.9792** (646 ops, 0 FP, 8 seeds) → `GENERIC_EXTRACTOR_PASS`. Five tasks solve at 1.00; `distinct_chars` at 0.875. No per-domain feature library. This is an order of magnitude cheaper than the domain-specific suites. External replication remains 0.

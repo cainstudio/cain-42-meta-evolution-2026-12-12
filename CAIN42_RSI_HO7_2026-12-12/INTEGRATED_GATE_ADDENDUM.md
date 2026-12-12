@@ -881,6 +881,17 @@ Automatic features reach ≥0.75 on the real suite without hand-crafted atoms, b
 are not compute-competitive (33.7k vs 11.7k ops) and do not replace composition
 for the weakest domains.
 
+## 4ax. Feature layer beneath composition — +1.37 pt, below SESOI
+
+8 seeds, 64 tasks:
+
+- ALL 0.9316 (11,690 ops) → ALL_FEAT 0.9453 (11,722 ops), **+0.0137**
+  (95% CI +0.0053 to +0.0220), 6/0 wins, ops 1.0028×, 0 FP.
+- **`BENEATH_NOT_SUPPORTED`**: below the preregistered 2-point SESOI. Threshold unchanged.
+
+The generic layer is complementary but marginal; composition already captures most
+of its signal.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
