@@ -553,6 +553,25 @@ strongest capability-per-op architecture in the program. The recursive discovery
 arms (0.78–0.80 at ~25k ops) are dominated. Hand-specified configuration,
 first-order result, not RSI; external replication 0.
 
+## 4z. Leave-one-lever-out — three composition levers are jointly necessary
+
+8 fresh seeds, 64 tasks, all-lever baseline 0.9570:
+
+| Removed | Δ |
+|---|---:|
+| el_two_stage_compositional_synth | **−0.5664** |
+| el_stage1_beam_abstraction | **−0.3594** |
+| el_three_stage_pipeline_synth | −0.1035 |
+| el_dual_register_grammar | −0.0625 |
+| others (cegis, prior, fail_fast, fixpoint, allocator) | −0.006 to 0.000 |
+| el_semantic_dedup | **+0.0137** (removal helps) |
+
+The trio (beam + two-stage + three-stage) is complementary: removing any one
+alone collapses capability, so marginal-utility selection cannot assemble it from
+small probes. This explains why the meta search underperforms the static engine.
+A repaired selector must test composition levers as a bundle on a broad
+validation set.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
