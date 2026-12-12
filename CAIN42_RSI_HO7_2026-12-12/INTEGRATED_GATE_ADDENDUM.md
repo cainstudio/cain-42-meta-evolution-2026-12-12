@@ -837,6 +837,17 @@ Explicit singles + all 66 base pairs before composite search, 8 fresh seeds,
 This closes the last measured selection gap; the invention machinery now covers
 the duality suite with guaranteed pair coverage.
 
+## 4at. Domain transfer to string inputs — 6/6
+
+The HO-40 procedure, applied to string inputs with a new base, 8 seeds:
+
+- v1 (floor ratios, degenerate): 0.667; HO-41b v1 (percentage targets, no scaled
+  ratio): 0.667; **v2 (+ scaled ratios `(f*m)//g`): 1.0000 (6/6), 4,734 ops, 0 FP**.
+- Solved forms include `(n_upper*100)//len` and `(n_digit*100)//len`.
+
+The procedure **transfers across input types**; the limit was a grammar construct
+(scaled ratios), not the domain. Base features remain hand-specified.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
