@@ -949,6 +949,16 @@ Subtract-inside-product construct + top-60 staging, 8 seeds:
   coverage (0.792 vs 0.687).
 - Two tasks remain intermittent (deg-variance 0.25, deg-sum/edges 0.50).
 
+## 4bd. Selector stabilization — negative; HO-50 remains best
+
+- v1 (agreement over all candidates): **0.000**, 24,190 ops/task — budget
+  exhaustion in the prefilter.
+- v2 (top-200 shortlist then agreement, |c|≤2): **0.729**, 11,222 ops/task —
+  worse than HO-50 (0.792); `tree_flag` 1.00→0.75, `deg_var` 0.25→0.00.
+
+**`STABLE_PARTIAL`.** The simpler HO-50 selector remains the best measured
+configuration; no threshold was changed.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone

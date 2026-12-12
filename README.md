@@ -15,6 +15,8 @@
 >
 > **RSI-SO-4:** `SUCCESSOR_IMPROVER_BEATS_PREDECESSOR` — all five primary gates pass on both salts with Holm correction, zero successor false positives.
 >
+> **Selector stabilization attempt (2026-12-12):** ranking by holdout agreement plus tighter coefficients did **not** help. v1 exhausted the budget in the prefilter (0/6, 24k ops/task); v2 (top-200 shortlist) reached only **0.729** at 11,222 ops/task, below HO-50 (0.792), with `tree_flag` 1.00→0.75 and `deg_var` 0.25→0.00. **HO-50 remains the best measured configuration**; no threshold was changed. External replication remains 0.
+>
 > **Staged grammar v2 (2026-12-12):** adding the subtract-inside-product construct `f//(g*(h−1))` and widening staging to top-60 reaches **0.7917** on the graph composition suite at **9,982 ops/task** (**~430× cheaper** than the unpruned search) with 0 FP (8 seeds) → `STAGED2_PASS`. Density is now solved (`(deg_sum*100)//(n_nodes*(n_nodes-1))`) and tree_flag stabilizes at 1.00 via `EQ(...)`. Two tasks remain intermittent (deg-variance 0.25, deg-sum/edges 0.50). External replication remains 0.
 >
 > **Staged grammar (2026-12-12):** a top-40 correlation prefilter plus new constructs (`f//(g*h)`, `(f*m)//(g*h)`, `EQ(f,g)`) runs at **7,592 ops/task — 570× cheaper** than the unpruned search — with solve **0.625** (8 seeds, 0 FP) → `STAGED_PARTIAL`. The equality construct works: `tree_flag` solves via `EQ(n_components, n_nodes_minus_edges)` on 7/8 seeds. Coverage fell from 0.6875 to 0.625, and `density_pct` still needs a **subtract-inside-product** construct (`g*(h−1)`). External replication remains 0.
