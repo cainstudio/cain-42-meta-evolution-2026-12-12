@@ -869,6 +869,18 @@ Single recursive walker over ints/strings/ragged lists + unchanged pair selectio
 - Five tasks at 1.00; `distinct_chars` at 0.875 (rare-input artifact).
 - No per-domain feature library: one generic extractor, one procedure.
 
+## 4aw. Generic feature layer on the real suite — 0.785
+
+Generic sequence features + linear pair composition, 8 seeds, 64 tasks:
+
+- **Solve 0.7852, 33,748 ops, 0 FP → `REAL_UNIFY_PASS`.**
+- Strongest: causal 0.875, optimization 0.859, info-theory 0.859; weakest:
+  automata 0.641, symbolic logic 0.641.
+
+Automatic features reach ≥0.75 on the real suite without hand-crafted atoms, but
+are not compute-competitive (33.7k vs 11.7k ops) and do not replace composition
+for the weakest domains.
+
 ## 5. Honest bottom line
 
 Verified this cycle (all internal, all independently re-verified by standalone
