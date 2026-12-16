@@ -45,4 +45,4 @@ predeclared separately.
 - `RSI_HO23_HARD_RESULTS.json`
 - `verify_ho23_hard.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v10/hard_suite.py`, `ho23_hard_suite_eval.py`
-- External replication: **0**
+- Verification: internal study

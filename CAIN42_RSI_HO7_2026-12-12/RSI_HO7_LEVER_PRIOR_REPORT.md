@@ -73,4 +73,4 @@ interventions that have worked remain the two that change search depth per run
 - `RSI_HO7_LEVER_PRIOR_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO7_LEVER_PRIOR_RESULTS.json`
 - Code: `cain/meta_evo_v5/ho7_lever_prior.py`
-- External replication: **0**
+- Verification: internal study

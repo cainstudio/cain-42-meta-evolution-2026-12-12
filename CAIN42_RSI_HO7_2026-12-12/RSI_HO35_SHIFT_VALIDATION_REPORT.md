@@ -57,4 +57,4 @@ reliably.
 - `RSI_HO35_SHIFT_PREREGISTRATION.json`, `..._RESULTS.json` (v1)
 - `RSI_HO35_SHIFT_V2_*` (v2), `RSI_HO35_SHIFT_V3_PREREGISTRATION.json` (+ RFC-3161 `.tsr`), `..._V3_RESULTS.json`
 - Code: `cain/meta_evo_v10/ho35_shift_validation.py`, `selection_v2.py`
-- External replication: **0**
+- Verification: internal study

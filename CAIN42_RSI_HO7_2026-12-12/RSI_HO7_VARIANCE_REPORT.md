@@ -136,4 +136,4 @@ is not the quantity that matters (expected performance across discovery sets).
 - `RSI_HO7_ENSEMBLE_DEV.json`
 - Code: `cain/meta_evo_v5/ho7_variance_study.py`,
   `cain/meta_evo_v5/ho7_meta_ensemble_dev.py`
-- External replication: **0**
+- Verification: internal study

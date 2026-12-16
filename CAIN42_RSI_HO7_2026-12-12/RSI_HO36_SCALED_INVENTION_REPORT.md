@@ -45,4 +45,4 @@ not expressible from the given vocabulary.
 - `RSI_HO36_SCALED_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO36_SCALED_RESULTS.json`
 - Code: `cain/meta_evo_v10/scaled_invention.py`, `ho36_scaled.py`
-- External replication: **0**
+- Verification: internal study

@@ -51,4 +51,4 @@ proper cross-validation) is required.
 - `RSI_HO32_BASIS_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO32_BASIS_RESULTS.json`
 - Code: `cain/meta_evo_v10/basis_invention.py`, `ho32_basis_eval.py`
-- External replication: **0**
+- Verification: internal study

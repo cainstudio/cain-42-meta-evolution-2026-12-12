@@ -45,4 +45,4 @@ features provide. Two domains remain weakest (automata, symbolic logic).
 - `RSI_HO45_BENEATH_RESULTS.json`
 - `verify_ho45_beneath.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v10/ho45_beneath.py`
-- External replication: **0**
+- Verification: internal study

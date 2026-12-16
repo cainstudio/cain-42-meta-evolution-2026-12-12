@@ -62,4 +62,4 @@ it validates the "new atoms" direction over deeper recomposition.
 - `RSI_HO22_NEWATOMS_REPLICATION_RESULTS.json`
 - `verify_ho22_newatoms.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v10/new_atoms.py`, `ho22_new_atoms_eval.py`
-- External replication: **0**
+- Verification: internal study

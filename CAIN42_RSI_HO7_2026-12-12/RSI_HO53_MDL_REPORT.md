@@ -57,4 +57,4 @@ selection cleverness.
 - `RSI_HO53_MDL_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO53_MDL_RESULTS.json`
 - Code: `cain/meta_evo_v10/ho53_mdl.py`
-- External replication: **0**
+- Verification: internal study

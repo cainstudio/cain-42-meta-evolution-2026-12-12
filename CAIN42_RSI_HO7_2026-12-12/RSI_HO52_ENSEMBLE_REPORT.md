@@ -54,4 +54,4 @@ The selector line is now exhausted across five variants:
 - `RSI_HO52_ENSEMBLE_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO52_ENSEMBLE_RESULTS.json`
 - Code: `cain/meta_evo_v10/ho52_ensemble.py`
-- External replication: **0**
+- Verification: internal study

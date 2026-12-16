@@ -46,4 +46,4 @@
 - `RSI_HO50_STAGED2_RESULTS.json`
 - `verify_ho50_staged2.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v10/ho50_staged2.py`
-- External replication: **0**
+- Verification: internal study

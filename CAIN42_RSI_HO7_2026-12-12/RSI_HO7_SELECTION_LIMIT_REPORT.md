@@ -114,4 +114,4 @@ Three honest options, in order of expected value:
 - `RSI_HO7_SBAB_ROUND7.json` (+ preregistration, RFC-3161)
 - `RSI_HO7_SBAB_ROUND7_PREREGISTRATION.json` (+ `.tsr`)
 - Code: `cain/meta_evo_v5/ho7_sbab_round7.py`
-- External replication: **0**
+- Verification: internal study

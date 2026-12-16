@@ -102,4 +102,4 @@ confirmatory run. Preserved as a negative result.
 - `verify_ho7_r2g_compose.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v5/phase_rsi_ho7_r2g_compose.py`,
   `cain/meta_evo_v5/ho7_annealed_runner.py`
-- External replication: **0**
+- Verification: internal study

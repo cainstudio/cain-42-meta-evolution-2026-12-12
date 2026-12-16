@@ -49,4 +49,4 @@ the hand-built atom/composition engine on the original list→int tasks?
 - `RSI_HO44_REAL_RESULTS.json`
 - `verify_ho44_real.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v10/ho44_real_unify.py`
-- External replication: **0**
+- Verification: internal study

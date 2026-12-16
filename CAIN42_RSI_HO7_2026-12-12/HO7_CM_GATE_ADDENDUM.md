@@ -24,5 +24,5 @@ The next experiment must make selection **amortized or streaming** — reuse the
 board across many successor decisions, or validate a cheap proxy against the
 board. That is a new preregistration, not a threshold change.
 
-External replications: **0**. No claim of AGI, Level E, or independent
+This is an internal study. No claim of AGI, Level E, or independent
 replication is made.

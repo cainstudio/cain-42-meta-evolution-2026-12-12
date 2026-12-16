@@ -50,4 +50,4 @@ real, but the procedure is **not compute-viable** in this form.
 - `RSI_HO48_GC_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO48_GC_RESULTS.json`
 - Code: `cain/meta_evo_v10/ho48_graph_compose.py`
-- External replication: **0**
+- Verification: internal study

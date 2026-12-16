@@ -70,4 +70,4 @@ scalar functions from existing ones.
 - `RSI_HO30_ALGEBRA_PREREGISTRATION.json` (+ `.tsr`), `RSI_HO30_ALGEBRA_RESULTS.json`
 - `RSI_HO30_ALGEBRA_BIG_PREREGISTRATION.json` (+ `.tsr`), `..._BIG_RESULTS.json`
 - Code: `cain/meta_evo_v10/result_algebra.py`, `ho30_algebra.py`
-- External replication: **0**
+- Verification: internal study

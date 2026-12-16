@@ -1,7 +1,7 @@
 # REPRODUCTION KIT v2 — REPAIRED AND END-TO-END TESTED
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
-**Unaffiliated external replications: 0** (this kit enables them; it does not count as one)
+**Open for outside runs** (this kit enables external replication; it does not count as one)
 
 ## 1. What was broken
 

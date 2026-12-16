@@ -85,4 +85,4 @@ discovered lever chain.
 - `RSI_HO7_LEVER_ABLATION_REPLICATION.json` (8 domains, 16 fresh seeds)
 - `RSI_HO7_LEVER_PRIOR_DEV.json` (modal-map source)
 - Code: `cain/meta_evo_v5/ho7_lever_ablation.py`
-- External replication: **0**
+- Verification: internal study

@@ -50,4 +50,4 @@ pair/ratio machinery to do real work.
 - `RSI_HO47_GRAPH_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO47_GRAPH_RESULTS.json`
 - Code: `cain/meta_evo_v10/ho47_graph_suite.py`
-- External replication: **0**
+- Verification: internal study

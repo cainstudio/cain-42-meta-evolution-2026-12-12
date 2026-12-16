@@ -48,4 +48,4 @@
 - `RSI_HO49_STAGED_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO49_STAGED_RESULTS.json`
 - Code: `cain/meta_evo_v10/ho49_staged.py`
-- External replication: **0**
+- Verification: internal study

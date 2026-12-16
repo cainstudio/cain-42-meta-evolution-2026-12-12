@@ -62,4 +62,4 @@ the identity of hidden failures.
 
 - `RSI_HO17_CEILING.json`
 - Code: `cain/meta_evo_v10/ho17_ceiling.py`
-- External replication: **0**
+- Verification: internal study

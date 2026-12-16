@@ -47,4 +47,4 @@ feature library rather than per-domain code.
 - `RSI_HO43_GENERIC_RESULTS.json`
 - `verify_ho43_generic.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v10/ho43_generic_extractor.py`
-- External replication: **0**
+- Verification: internal study

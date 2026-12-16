@@ -61,4 +61,4 @@ more search. The meta phase is selecting *useful* levers.
 - `RSI_HO7_PLACEBO_RESULTS.json`
 - `verify_ho7_placebo.py` → INTEGRITY PASS (15/15 checks)
 - Code: `cain/meta_evo_v5/phase_rsi_ho7_placebo.py`
-- External replication: **0**
+- Verification: internal study

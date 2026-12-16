@@ -57,4 +57,4 @@ tested.
 - `RSI_HO21_BUNDLE_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO21_BUNDLE_RESULTS.json`
 - Code: `cain/meta_evo_v10/ho21_bundle.py`
-- External replication: **0**
+- Verification: internal study

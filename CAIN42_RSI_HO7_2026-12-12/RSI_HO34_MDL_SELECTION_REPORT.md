@@ -49,4 +49,4 @@ distribution.
 - `RSI_HO34_MDL_PREREGISTRATION.json`, `..._RESULTS.json` (v1 artifact)
 - `RSI_HO34_MDL_V2_PREREGISTRATION.json` (+ RFC-3161 `.tsr`), `..._V2_RESULTS.json`
 - Code: `cain/meta_evo_v10/ho34_mdl_selection.py`, `selection_v2.py`
-- External replication: **0**
+- Verification: internal study

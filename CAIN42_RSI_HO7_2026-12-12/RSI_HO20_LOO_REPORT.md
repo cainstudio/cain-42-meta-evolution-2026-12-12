@@ -52,4 +52,4 @@ levers.
 
 - `RSI_HO20_LOO.json`
 - Code: `cain/meta_evo_v10/ho20_loo.py`
-- External replication: **0**
+- Verification: internal study

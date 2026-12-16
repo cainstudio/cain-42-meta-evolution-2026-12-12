@@ -62,4 +62,4 @@ This is the most important boundary result in the program:
 - `RSI_HO25_NOVEL_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO25_NOVEL_RESULTS.json`
 - Code: `cain/meta_evo_v10/novel_suite.py`, `ho25_novel_eval.py`
-- External replication: **0**
+- Verification: internal study

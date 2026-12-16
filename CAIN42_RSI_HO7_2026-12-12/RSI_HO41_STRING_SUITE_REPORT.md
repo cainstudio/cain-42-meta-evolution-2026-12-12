@@ -58,4 +58,4 @@ primitive semantics (string inputs)?
 - `RSI_HO41_STRINGS_*` (v1), `RSI_HO41B_STRINGS_*` (v1), `RSI_HO41B_STRINGS_V2_*` (+ RFC-3161 `.tsr`)
 - `verify_ho41b_strings.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v10/ho41_string_suite.py`, `ho41b_string_suite.py`
-- External replication: **0**
+- Verification: internal study

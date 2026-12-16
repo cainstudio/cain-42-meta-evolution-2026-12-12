@@ -85,4 +85,4 @@ confirmation-only; a full-lifecycle gate would have failed, and that is stated.
 - `HO7_CM_PILOT.json` (development 2-gen/3-gen/CM comparison)
 - `verify_ho7_cm.py` (zero CAIN imports)
 
-The 1.10× threshold was **not** lowered. External replications: **0**.
+The 1.10× threshold was **not** lowered. This is an internal study.

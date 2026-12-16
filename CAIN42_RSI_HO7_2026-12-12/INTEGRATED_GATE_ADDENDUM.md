@@ -14,7 +14,7 @@ does not overwrite any of them.
 - RSI-ELC-5 preregistration timestamp, provenance, 4 arms × 24 seeds, Gen8−Gen1
   recomputation, verdict rule.
 - Scientist evaluator integrity, Merkle root, Ed25519 signature, SHA256SUMS,
-  status line and 0 external replications.
+  status line and the internal-study label.
 
 **V5 8-generation empty-library compounding:** Gen 1 0.0000 → Gen 8 **0.5990**
 (+0.5990; 24/24 wins; Holm p≈0; 0 FP; 0.912× V4 ops; 0.691× compute-matched
@@ -38,7 +38,7 @@ Level 4; it plateaus at Level 4.
 0.7778 / 0.4705.
 
 **V5 limits:** plateau predictor accuracy 0.399; growth regime approximately
-linear; 0 external replications.
+linear; internal study.
 
 ## 2. HO6 — selection failure, independently verified
 
@@ -551,7 +551,7 @@ reasoning; 0.84–0.99 on the others.
 This confirms HO-18 across domain families: the static all-lever engine is the
 strongest capability-per-op architecture in the program. The recursive discovery
 arms (0.78–0.80 at ~25k ops) are dominated. Hand-specified configuration,
-first-order result, not RSI; external replication 0.
+first-order result, not RSI; internal study.
 
 ## 4z. Leave-one-lever-out — three composition levers are jointly necessary
 
@@ -1003,7 +1003,7 @@ Still failing or blocked:
 
 - Fully blind cheap selection (rounds 1/3/4/6) — the selector is not solved.
 - Break-even below ~100 tasks; short-stream parity is not achieved.
-- External replication: **0**; every replication here is internal.
+- Verification: internal study; every replication here is internal.
 - AGI and Level E: **NOT ESTABLISHED**.
 
 The standing public status remains **RSI: EXPERIMENTAL**. The capability and

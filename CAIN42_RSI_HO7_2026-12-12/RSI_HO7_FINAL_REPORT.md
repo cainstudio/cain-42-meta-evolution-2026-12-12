@@ -48,4 +48,4 @@ meta loop) that keeps the CM advantage and brings HO6-relative compute to
 - `RSI_HO7_FINAL_PREREGISTRATION.json` + RFC-3161 `.tsr`
 - `RSI_HO7_FINAL_RESULTS.json` (48 seeds × 4 arms, raw rows)
 - `verify_ho7_final.py`
-- External replication: **0**
+- Verification: internal study

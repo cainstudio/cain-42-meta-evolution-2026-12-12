@@ -74,4 +74,4 @@ and the placebo shows scheduling/count alone does nothing.
 - `RSI_HO7_CASCADE_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO7_CASCADE_RESULTS.json`
 - Code: `cain/meta_evo_v5/phase_rsi_ho7_cascade.py`
-- External replication: **0**
+- Verification: internal study

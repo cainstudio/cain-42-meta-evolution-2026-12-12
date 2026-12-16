@@ -86,4 +86,4 @@ rule, then confirmed on 48 fresh seeds and replicated on 48 more. The frozen
 - `RSI_HO7_M2_TASKBUDGET_DEV.json`, `…_DEV_LOW.json`
 - `verify_ho7_m2_adaptbudget.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v5/phase_rsi_ho7_m2_adaptbudget.py`
-- External replication: **0**
+- Verification: internal study

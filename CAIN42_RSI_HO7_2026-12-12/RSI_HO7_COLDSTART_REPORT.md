@@ -97,4 +97,4 @@ collapses capability. **Lever pruning is not a compute fix.**
 - `HO7_COLDSTART_PILOT.json`, `HO7_LEVERCAP_PILOT.json`
 - `verify_ho7_coldstart.py` (zero CAIN imports)
 
-External replications: **0**. The 1.10× threshold was **not** lowered.
+This is an internal study. The 1.10× threshold was **not** lowered.

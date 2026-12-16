@@ -51,4 +51,4 @@ alone nor the reducers alone could solve `mode_freq`; together they do.
 - `RSI_HO26_ORDER_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO26_ORDER_RESULTS.json`
 - Code: `cain/meta_evo_v10/order_atoms.py`, `ho26_order_eval.py`
-- External replication: **0**
+- Verification: internal study

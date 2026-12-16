@@ -77,4 +77,4 @@ That is the only path to short-stream compute parity without changing the gate.
 - `RSI_HO7_RULE_PROXY_ROUND4.json`
 - `RSI_HO7_PROXY_ROUND2.json` (board cost, R2_G selection)
 - `RSI_HO7_R2G_RESULTS.json` (confirmed +0.1925 at 0.9674×)
-- External replication: **0**
+- Verification: internal study

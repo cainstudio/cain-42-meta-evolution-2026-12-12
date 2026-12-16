@@ -76,4 +76,4 @@ direction as the HO5/HO7 repairs, now on a held-out family.
 - `RSI_HO7_TRANSFER_TB550_RESULTS.json`
 - `verify_ho7_transfer.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v5/phase_rsi_ho7_transfer.py`
-- External replication: **0**
+- Verification: internal study

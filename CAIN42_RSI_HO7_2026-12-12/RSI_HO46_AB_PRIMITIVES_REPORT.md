@@ -44,4 +44,4 @@ compute. The 8-domain suite is now **fully saturated** by the composed system.
 - `RSI_HO46_AB_RESULTS.json`
 - `verify_ho46_ab.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v10/ho46_ab_primitives.py`
-- External replication: **0**
+- Verification: internal study

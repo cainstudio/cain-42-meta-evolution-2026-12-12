@@ -75,4 +75,4 @@ does not maximize held-out capability.
 - `RSI_HO18_ALLLEVER_REPLICATION_RESULTS.json`
 - `verify_ho18_alllevers.py` → INTEGRITY PASS (both families)
 - Code: `cain/meta_evo_v10/ho18_alllevers.py`
-- External replication: **0**
+- Verification: internal study

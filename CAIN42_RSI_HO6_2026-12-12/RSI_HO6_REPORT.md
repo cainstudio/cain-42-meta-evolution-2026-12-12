@@ -1,7 +1,7 @@
 # RSI-HO-6 Confirmatory Report — New Validation Domain Family (`combinatorial_number_theory`)
 
 **Organization:** FIRME AI CORPORATION · **Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**  
-**Generated (UTC):** `2026-12-12T06:21:54Z` · **Sectigo RFC 3161:** `True` · **External Replications:** **0**
+**Generated (UTC):** `2026-12-12T06:21:54Z` · **Sectigo RFC 3161:** `True` · **Verification:** internal study
 
 ## Verdict: **`RSI_HO6_NOT_SUPPORTED`**
 

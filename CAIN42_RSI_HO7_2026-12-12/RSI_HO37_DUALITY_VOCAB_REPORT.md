@@ -55,4 +55,4 @@ and proposal grammar, not by the rule itself.
 - `RSI_HO37_DUALITY_PREREGISTRATION.json` (+ `.tsr`), `..._RESULTS.json` (v1)
 - `RSI_HO37_DUALITY_V2_PREREGISTRATION.json` (+ `.tsr`), `..._V2_RESULTS.json`
 - Code: `cain/meta_evo_v10/ho37_duality_vocab.py`
-- External replication: **0**
+- Verification: internal study

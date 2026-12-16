@@ -49,4 +49,4 @@ composition* are automatic.
 - `RSI_HO42_GRID_RESULTS.json`
 - `verify_ho42_grid.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v10/ho42_grid_auto.py`
-- External replication: **0**
+- Verification: internal study

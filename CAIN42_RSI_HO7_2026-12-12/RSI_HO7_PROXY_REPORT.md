@@ -99,4 +99,4 @@ end-to-end selection.
 - `RSI_HO7_R2G_RESULTS.json` — fresh 48-seed confirmation (+0.1925, 0.9674×)
 - `RSI_HO7_R2G_PREREGISTRATION.json` + RFC-3161 `.tsr`
 - `verify_ho7_r2g.py`
-- External replication: **0**
+- Verification: internal study

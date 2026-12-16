@@ -54,4 +54,4 @@ without backtracking, and spurious early picks lowered `zero_count` to 0.75 and
 - `RSI_HO38_HIER_PREREGISTRATION.json` (+ RFC-3161 `.tsr`), `..._RESULTS.json`
 - `RSI_HO39_OMP_PREREGISTRATION.json` (+ `.tsr`), `..._RESULTS.json`
 - Code: `cain/meta_evo_v10/ho38_hier.py`, `ho39_omp.py`
-- External replication: **0**
+- Verification: internal study

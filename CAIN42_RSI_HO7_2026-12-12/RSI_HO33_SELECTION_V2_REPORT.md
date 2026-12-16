@@ -51,4 +51,4 @@ So **small-sample selection remains the limit**, not proposal coverage.
 - `RSI_HO33_SELECTION_PREREGISTRATION.json`, `..._RESULTS.json` (v1, artifact)
 - `RSI_HO33_SELECTION_V2_PREREGISTRATION.json` (+ RFC-3161 `.tsr`), `..._V2_RESULTS.json`
 - Code: `cain/meta_evo_v10/selection_v2.py`, `ho33_selection.py`
-- External replication: **0**
+- Verification: internal study

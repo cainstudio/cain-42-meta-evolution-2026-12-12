@@ -50,4 +50,4 @@ construct.
 - `RSI_HO28_COMPOSITION_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO28_COMPOSITION_RESULTS.json`
 - Code: `cain/meta_evo_v10/ho28_composition_only.py`
-- External replication: **0**
+- Verification: internal study

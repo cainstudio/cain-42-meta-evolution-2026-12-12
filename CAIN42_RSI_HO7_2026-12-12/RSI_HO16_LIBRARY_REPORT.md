@@ -94,4 +94,4 @@ efficiency primitive. If B' still trails, the library is a niche tool.
 - `RSI_HO16_LIBRARY_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO16_LIBRARY_RESULTS.json`
 - Code: `cain/meta_evo_v10/ho16_learned_library.py`
-- External replication: **0**
+- Verification: internal study

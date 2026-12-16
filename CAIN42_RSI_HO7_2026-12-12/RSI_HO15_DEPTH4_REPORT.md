@@ -64,4 +64,4 @@ a general depth-3 synthesizer), which adds structure rather than brute depth.
 - Code: `cain/meta_evo_v10/depth4_wrapper.py`,
   `cain/meta_evo_v10/phase_ho15_depth4.py`
 - No edits to `cain/meta_evo_v4/`; the HO-13 code-hash seal is preserved.
-- External replication: **0**
+- Verification: internal study

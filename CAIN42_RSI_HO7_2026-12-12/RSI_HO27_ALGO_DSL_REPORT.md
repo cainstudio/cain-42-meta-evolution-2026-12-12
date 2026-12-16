@@ -60,4 +60,4 @@ run-length atoms.
 - `RSI_HO27_ALGO_RESULTS.json`
 - `verify_ho27_algo.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v10/algo_atoms.py`, `ho27_algo_eval.py`
-- External replication: **0**
+- Verification: internal study

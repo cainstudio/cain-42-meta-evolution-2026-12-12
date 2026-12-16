@@ -113,4 +113,4 @@ discovery about *where* meta compute stops paying off, not a threshold change.
 - `RSI_HO7_R2G_LOWMETA_REPLICATION_PREREGISTRATION.json` (+ `.tsr`)
 - `RSI_HO7_R2G_LOWMETA_REPLICATION_RESULTS.json`
 - `verify_ho7_lowmeta.py` → `python3 -I …` → INTEGRITY PASS, 30/30 checks
-- External replication: **0**
+- Verification: internal study

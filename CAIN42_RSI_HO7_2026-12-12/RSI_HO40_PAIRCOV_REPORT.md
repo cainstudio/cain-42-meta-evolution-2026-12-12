@@ -48,4 +48,4 @@ not a coverage gap.
 - `RSI_HO40_PAIRCOV_RESULTS.json`
 - `verify_ho40_paircov.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v10/ho40_paircov.py`
-- External replication: **0**
+- Verification: internal study

@@ -72,4 +72,4 @@ levers that are collectively necessary.
 - `RSI_HO19_ALL_E8_RESULTS.json`
 - `verify_ho19_alllevers_transfer.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v10/ho19_alllevers_transfer.py`
-- External replication: **0**
+- Verification: internal study

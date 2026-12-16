@@ -50,4 +50,4 @@ Basis: `1, sum, len, sum_sq, max, min, max-min, sum//len, sum_sq//len,
 - `RSI_HO31_LS_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO31_LS_RESULTS.json`
 - Code: `cain/meta_evo_v10/ls_algebra.py`, `ho31_ls_algebra.py`
-- External replication: **0**
+- Verification: internal study

@@ -56,4 +56,4 @@ the stateful-DP gap identified in HO-28.
 - `RSI_HO29_DP_RESULTS.json`
 - `verify_ho29_dp.py` → INTEGRITY PASS
 - Code: `cain/meta_evo_v10/dp_family.py`, `ho29_dp_family.py`
-- External replication: **0**
+- Verification: internal study

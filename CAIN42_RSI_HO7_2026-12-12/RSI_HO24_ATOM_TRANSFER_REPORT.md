@@ -43,4 +43,4 @@ targeted coverage fix, not general reasoning machinery.
 - `RSI_HO24_ATOMTRANSFER_PREREGISTRATION.json` (+ RFC-3161 `.tsr`)
 - `RSI_HO24_ATOMTRANSFER_RESULTS.json`
 - Code: `cain/meta_evo_v10/ho24_atom_transfer.py`
-- External replication: **0**
+- Verification: internal study

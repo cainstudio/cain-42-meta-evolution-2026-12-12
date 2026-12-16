@@ -42,4 +42,4 @@ family for another under small visible samples. No threshold was changed.
 
 - `RSI_HO51_STABLE_*` (v1), `RSI_HO51_STABLE_V2_*` (+ RFC-3161 `.tsr`)
 - Code: `cain/meta_evo_v10/ho51_stable.py`
-- External replication: **0**
+- Verification: internal study
